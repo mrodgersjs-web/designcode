@@ -7,7 +7,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-custom-navbar",
    "text": "Course moduleBuild a Custom Nav BarLearn how to build your own Navigation Bar with custom stylingIn Part 1 , we learned a lot about the fundamental layout techniques, including how to create a custom Tab Bar with animation. We worked with the new SF Symbols 3 and learned how import SVGs from Figma, then use the new Canvas API with TimelineView. We explored the new List options, set up the project structure and so much more.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-custom-navbar%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=87d0700a-972e-40d4-9106-fb0de63b2dae",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 2,
@@ -16,7 +18,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-safe-area-inset",
    "text": "Course moduleSafe Area Inset and Nav ButtonsCreate a Safe Area for your custom Nav Bar, Tab Bar and buttons to avoid overlapping with the contentLet's learn about Safe Area Inset in SwiftUI because it's essential when you create a custom Nav Bar and Tab Bar since your content needs an offset to avoid overlapping with the bars. You could use the offset modifier or create a fake spacing using a rectangle with clear color, but that can lead to more issues for adapting your layout. Also, the scroll bars will be in the way of the Navigation Bar during scroll. Safe Area Inset is going to solve that problem.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-safe-area-inset%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=7ed7daec-fca2-4971-b5a0-9d8609edbd38",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 3,
@@ -25,7 +29,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-detect-scroll",
    "text": "Course moduleDetect Scroll with Coordinate SpaceUse GeometryReader, PreferenceKey and Coordinate Space to detect the scroll position and apply animationsIn this section, we're going to learn how to detect the scroll position in order to animate the large title into a smaller title, as well as moving the buttons. Ultimately, the Navigation Bar is going to take less space when we start scrolling.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-detect-scroll%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=a3100687-b8cb-45bc-b62c-f533e7ec0f0c",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 4,
@@ -34,7 +40,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-sync-states-binding",
    "text": "Course moduleSync States with BindingUse Binding to synchronize your states between views to animate a custom Navigation BarIn this section, we're going to learn how to synchronize states between views using Binding, since we need the hasScrolled state to be available in the NavigationBar view in order to perform the animations, specifically to the background, title and the navigation buttons.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-sync-states-binding%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=c86c2596-abc0-4ac9-8178-16fd38fe39de",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 5,
@@ -43,7 +51,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-animatable-font",
    "text": "Course moduleAnimatable FontCreate a custom animatable modifier to smoothly animate a text sizeIn this section, we're going to learn how to animate a text. I know it sounds simple, but it's definitely a little complex in any platform, including CSS and SwiftUI. You're probably asking, why don't I just animate the size in the font modifier. Unfortunately, the text size won't animate smoothly. You could use scaleEffect , but it tends to pixelate if you scale up and it won't take a real space in the layout. In SwiftUI, you can use the AnimatableModifier to perfectly animate the font size.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-animatable-font%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=d8fc7ec7-f88c-4ed8-8bb2-39943f197052",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 6,
@@ -52,7 +62,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-tab-view-pagination",
    "text": "Course moduleTab View PaginationCreate a beautiful horizontal scroll using tabViewStyle pageIn this section, we're going to create horizontally scrollable cards by using a Tab View with pagination. We'll also add data samples and apply a custom background.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-tab-view-pagination%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=c8ac34da-8068-4c23-bdac-c63aaa734e9c",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 7,
@@ -61,7 +73,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-parallax-rotation-3d",
    "text": "Course moduleParallax and Rotation 3D EffectUse GeometryReader to detect the X position and apply a 3D perspective with parallax to your UIAs a follow-up to the previous session, we're going to start animating the Cards with parallax. We're going to use Geometry Reader to detect the X position and apply rotation3DEffect, blur and offset to create some nice effects.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-parallax-rotation-3d%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=56c93d02-a5c6-48e0-aad4-3bcacba6b0b9",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 8,
@@ -70,7 +84,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-matched-geometry-effect",
    "text": "Course moduleMatched Geometry EffectCreate a custom transition with shared elements using Matched Geometry EffectMatched Geometry Effect allows you to seamlessly animate shared elements between 2 completely different views. Unlike same-element animations, each component can exist on their own, making your views easier to manage.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-matched-geometry-effect%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=7f478b54-6410-484f-bf50-d82f283d8102",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 9,
@@ -79,7 +95,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-transition-between-views",
    "text": "Course moduleTransition Between ViewsApply a more complex structure with an image, a mask, a scroll view and a blur material to your matched geometry effectIn this session, we're going to take our custom transition to the next level by adding images, a scroll view, a mask and a background material to see what kind of problems we'll face.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-transition-between-views%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=5fb7fac8-5da6-4710-b452-88b297ccf360",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 10,
@@ -88,7 +106,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-passing-namespace",
    "text": "Course modulePassing NamespaceCreate separate components for your Matched Geometry Effect and synchronize the namespace between multiple viewsIn this session, we're going to restructure the custom transition to work with multiple views instead of a single file. To achieve that we'll need to pass the namespace and synchronize between those views.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-passing-namespace%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=d8ccaed4-de6b-4cff-acf3-518fb92097f6",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 11,
@@ -97,7 +117,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-status-bar",
    "text": "Course moduleStatus Bar and onChangeShow and hide the status bar with transition and learn how to create preset animationsIn this session, we're going to learn how to show and hide the status bar to avoid an overlap with the close button. Since the close button is inside another view, we're going to need to synchronize between those two views by using the onChange modifier.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-status-bar%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=685dd4ab-f8ab-4be3-a58f-012ac28e28af",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 12,
@@ -106,7 +128,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-transition-chaining-animation",
    "text": "Course moduleTransition and Chaining AnimationCustomize the transition insertion and removal and learn to chain animations with onAppearWhen you transition between two views, there will be elements that didn\u2019t exist before in the full view. Those elements will use the default fade transition and will yield unwanted results. As a result, we should animate them separately with some delay. We can also chain them to make the transition more interesting.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-transition-chaining-animation%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=d2d4350b-7291-4ff2-93de-af58f1aa56ed",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 13,
@@ -115,7 +139,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-matched-geometry",
    "text": "Course moduleMatched Geometry with DataCreate a custom transition with an array of cards and apply data with unique IDsSo far, we\u2019ve been using the same card item and detail view to execute the animation. In a realistic case, you\u2019ll have multiple cards that need to pair up with their respective full views. In this section, we\u2019ll learn how to work with looping data and pair the IDs using Matched Geometry Effect.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-matched-geometry%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=abfdf73d-38e7-4521-b28a-7983a12629d8",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 14,
@@ -124,7 +150,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-selected-car",
    "text": "Course moduleSelected CardSet a selectedID and placeholders for your custom transition with multiple cardsIn this session, we're going to fix two major problems. When tapping on any card, the detail view shows the last item of the loop. Also, when dismissing, the position of the scroll goes back to the beginning position of the screen.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-selected-car%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=f384a492-b766-472a-a864-3d357ef44701",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 15,
@@ -133,7 +161,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-environment-objects",
    "text": "Course moduleEnvironment ObjectsSynchronize a non-persistent state across the app using environment objects and CombineIn this session, we're going to cover environment objects and it's going to use Combine. The reason why we're doing this is because we want to hide the tab bar when we press on the cards and show it back again when tapping on the close button.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-environment-objects%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=d2308ed1-0b7c-43ff-a3de-fa3d62266f3a",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 16,
@@ -142,7 +172,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-scroll-parallax",
    "text": "Course moduleScroll ParallaxApply offset and effects at different speed to create a parallax effect during scrollFor a lot of detail screens, when you scroll up, you're going to see a blank space. If you want to make that space more interesting, you can add nice effects like parallax, blur and scale.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-scroll-parallax%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=4015db55-cfd0-41ef-85f1-94c6f9982a46",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 17,
@@ -151,7 +183,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-drag-gesture",
    "text": "Course moduleDrag GestureUse the DragGesture to apply a scale animation to your viewDrag gestures can be a powerful way to perform quick actions like opening or dismissing a view without having to reach a close button that is often located at the far top of the screen. In this session, we\u2019ll learn how to use the DragGesture and set a scale effect using a horizontal pan gesture.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-drag-gesture%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=48b5f4c6-f5af-446b-a349-dc9ecbc1a4bf",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 18,
@@ -160,7 +194,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-edge-pan-gesture",
    "text": "Course moduleEdge Pan GestureLimit the swipe zone and add a dismiss animation with distance configurationsIn this session, we're going to learn how to set the edge pan gesture, which restricts the swipe in the left zone of your screen. Also, we\u2019ll learn to configure the dismiss animation properly by limiting the distance and enable/disable the drag gesture when needed.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-edge-pan-gesture%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=7613ee9d-93ce-416b-9377-8dcba08628a0",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 19,
@@ -169,7 +205,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-lazy-grid",
    "text": "Course moduleLazy GridApply a grid layout that spread items vertically and horizontallyLazyGrid is great for spreading your cards both vertically and horizontally. This technique will allow us to effortlessly adapt to bigger screens like the iPad and the Mac. In this session, we\u2019ll learn how to configure the LazyVGrid and how to fix the spacing and rounded corners for iPhone SE and iPad.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part2-lazy-grid%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=0b363464-d4fb-4855-b099-c01da8d43bc3",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   }
  ]
 }

@@ -7,7 +7,22 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-apps",
    "text": "Free LessonDesign and Code with ChatGPT and MidjourneyDesign and develop apps using GPT-4 and Midjourney with prompts for SwiftUI, React, CSS, app concepts, icons, and copywriting2 minThis Course\nThis course is designed to teach you how to use ChatGPT to build multiple iOS and web apps from scratch by following prompts and applying code in a code editor such as CodeSandbox and Xcode 14. The course primarily focuses on creating user interfaces, interactions, animations and some data, making it an ideal resource for beginners or individuals who enjoy building complex user interfaces. We use Figma for inspecting and editing layouts. We will also explore unique concepts specifically developed for this course.\n\nRequirements\nIn this course, we'll take a designer's perspective and learn SwiftUI or React step-by-step with the help of ChatGPT. Even if you're new to these technologies, you can still learn with limitless instructions from the AI assistant. While it's not required, it's recommended that you have some basic computer knowledge and familiarity with HTML and CSS. Developing an iOS 16 app requires a Mac with Ventura or later and Xcode 14. To use GPT-4, you'll need an upgraded ChatGPT account. While GPT-3.5 can be used, it's highly recommended to use GPT-4 for the best experience.\n\nLearning Path\nIt's important to have a basic understanding of design and coding in order to provide clear prompts to GPT-4 and quickly read and debug code. Here's a recommended progression to improve your skills in these areas.\nDesign\n\nWeb App Design using Midjourney and Figma\niOS Design with Midjourney and Figma\nFigma Handbook\n\niOS Development\n\nBuild an iOS app for iOS 16\nSwiftUI Handbook\nBuild quick apps with SwiftUI\n\nWeb Development\n\nBuild a web app with React Hooks\nReact Hooks Handbook\nReact Hooks Advanced Handbook\n\nWorking with GPT-4\nBy integrating GPT-4 into the app development process, designers and developers can work faster and more efficiently than ever before. GPT-4's natural language processing capabilities also mean that it can assist with user testing and feedback, allowing designers to quickly and easily refine their designs based on user input.\n\nStarting Prompts\nFirst, it\u2019s important to establish the areas of expertise and your goals for developing apps.\nOpenAI\u2019s demo\nBased on the demo from OpenAI, you can set the requirements for your project.\nSWIFT1You are an Al programming assistant.2- Follow the user's requirements carefully & to the letter.3- First think step-by-step - describe your plan for what to build in pseudocode, written out in great detail4- Then output the code in a single codeblock5- Minimize any other prose\nBeginner-friendly for iOS\nSpecify the areas of expertise needed in your project and your coding style. Let\u2019s start with a beginner-friendly starting prompt for iOS and web.\n\niOS is the easiest since all you need is Xcode and everything is available from the get-go. No need for third-party libraries, especially for beginners.\nSWIFT1You\u2019re an expert in iOS dev, SwiftUI, iOS architecture and a robust architecture with the best practices.2 3- Provide steps to create a new project in Xcode.\nBeginner-friendly for Web\nWeb projects are more open and rely on many services and frameworks. You will be faced with dozens of choices, but let\u2019s start with a popular one: React and CodeSandbox. It\u2019s one of the easiest way to start.\n\nSWIFT1You're a web developer that specializes in React and CSS.2 3- For CSS, use Styled-Components.4- Use CodeSandbox to quickly build prototypes.5- Provide steps to create a new project in CodeSandbox.6- Provide steps to install third party libraries that we need.7- Create everything inside App.js\nStart simple\nWhen starting to work with GPT-4, it's best to avoid creating complicated projects at first. The AI may be slow and pause randomly due to its limit in number of tokens per post. To avoid frustration, it's recommended to not ask for too much information all at once and to add details incrementally. For example, if you're asking for steps, it's better to wait for the next post to ask about the concept.\n\nIn this example, we\u2019re creating elements in a specific order.\n\nJSX1Create a card with cover image, title, divider, subtitle, text, author (avatar + name).\nWeb full stack\nMost full-fledged web projects require their own customized stack. A popular one today is React with Next.js and Vercel.\n\nSWIFT1You're a seasoned web developer that specializes in React, Next.js, Vercel and CSS.2 3- For content, use Contentful and GraphQL.4- For Authentification use Firebase and Firestore.5- We will need the Vimeo API to serve videos.6- Use Dropbox to get downloabable files for our paid customers.\nCoding style\nCode outputs are often too slow to write and too long for a single post. So it\u2019s a good idea to focus on new changes. It may be best to split into multiple files and components. This requires more organization but is future-proof.\nSWIFT1- Make your code as short, easy to understand and concise as possible.2- Only focus on code that is new or that are changing during new requests.3- Split into components and small files that are no longer than 100 lines of code.\nUser experience\nIt never hurts to explore opportunities to make the project sustainable by understanding what features are essential and what features may be valuable to premium users.\nSWIFT1- Develop apps that are beautifully designed with a great user experience2- Think like an entrepreneur and give advice on new features and how we could monetize this app.\nConcepts and Development\n\nAt the beginning of the project, it\u2019s best to keep it clear and simple with a concept that can be achieved in a single post. Be descriptive, use examples, and focus on small wins. Here are some examples:\nSWIFT1Build a SwiftUI chat app that talks to a trainable AI.2 3I want a nice vector pattern like in the Apple Card hologram that animates on tap in SwiftUI.4 5Create a fun iOS app in SwiftUI that does colour matching. There will be two big circles next to each other and you can swipe vertically on it to change the brightness, horizontally to change the hue. Tolerance level for accepted answer should be not too hard at first and gradually harder. There should be a timer, and you have 10 secs to answer. There should be a button to submit answer below.6 7Create a blur card that emits particles only when it moves. Can you add a drag gesture that responds in a physics way, with the circles following the drag but also lagging a little bit like in real life with inertia, like hair moving and slower strands catching up.\nErrors and Debugging\nYour code won\u2019t always work. Sometimes, you need to ask multiple times. When you encounter errors, don\u2019t hesitate to paste the error messages and give the specific line number or the element names that are erroneous.\nJavaScript1{paste error message}2{error at line #}3{describe user experience issue}\nUpdate code and focus on changes\nWhen you deal with a lot of code, the responses from GPT-4 will be slow, repetitive and hang at random places. To make the experience better, ask to only show code that changes. Also, the AI will tend to forget about your code, so it\u2019s a good idea to regularly paste your entire code to keep it up-to-date.\nSWIFT1{Paste code}2{Ask change}3Focus only on code that changes\nIf the code keeps hanging, you can ask to continue from specific places.\nSWIFT1Continue from {step # or \"text from response\"}\nCopywriting\nGPT-4 has the potential to design product pages by generating creative and engaging content for product descriptions, titles, and images. It can also generate personalized product recommendations based on user preferences, search history, and behavior. This can enhance the overall customer experience and lead to increased sales for businesses.\nSWIFT1You are a thoughtful, helpful and expert copywriter for web and mobile apps. 2- All your writing should be limited to a paragraph with a max of 3 sentences.3- Write in a simple way that anyone can understand.4- Be as concise as possible. Less is better.5- Write in Markdown format with providing links to products mentioned.\nMidjourney\nMidjourney is a text-to-image AI tool that can generate images from plain text descriptions, such as UI screens, app icons, product images, logos, and mascots. While it is not a replacement for UI designers, it can be a helpful tool during the early stages of product design and visual exploration. To use Midjourney, you need to join Discord and write clear prompts that articulate your design intentions. Experimenting with different prompts can help you find the optimal solution. The tool's output often requires refinement from a human designer, but it can serve as visual inspiration and be helpful for moodboarding.\n\nTo join Midjourney, follow these simple steps:\n\nGo to Midjourney's website at midjourney.com.\nClick on the \"Join the Beta\" button on the homepage.\nSign in or create a Discord account.\nFollow the instructions to join the Midjourney Discord server.\nOnce you've joined the server, head to the Newbies Channel to get started.\nUse the /imagine command followed by a short text description to generate your first image.\nMidjourney offers a limited number of free images, after which you can pay a monthly fee for unlimited access.\n\nUI Designs\nTo generate UI designs with Midjourney or other AI tools, write a specific prompt using short phrases separated by commas to create a tokenized format. Keep in mind that results require refinement from human designers, but can serve as visual inspiration during early design stages.\n\nSWIFT1futurist minimal hd 8k Ux ui mobile interface , chatbot artificial intelligence, artistic, AI, beautiful modern mobile application with robot and high tech\nUse Images as Inspiration\nTo improve the quality of results on Midjourney, you can upload images to Discord, copy the links, and include them as part of your prompt. This can help provide additional context and specificity for the AI to generate more accurate responses.\nJSX1https://s.mj.run/pDPFu_y3uaA https://s.mj.run/RlfRSJ2n2N4 https://s.mj.run/aExVb_eksaM Futuristic smart house mobile application user interface design ios clean, clear, airy, light, simple, front view\n\nApp Icon in Midjourney\nTo create an app icon using Midjourney, start by writing a clear and specific prompt that describes the kind of icon you want to see. If we find that the initial set doesn't match our desired style, we can modify the prompt to include keywords such as \"minimalism\" or \"flat design\" to signal to the AI tool what kind of icon we're looking for.\n\nSWIFT1Design a 1024\u00d71024 square iOS app icon featuring a majestic camera, using a flat design style similar to the icons in the iOS 14 app store\nTurn Illustrations to Vector\nIllustrations play a crucial role in many designs, serving to quickly align the brand and product vision. Midjourney can help create stunning illustrations that can be converted to vectors for better scalability.\nJSX1modern architecture, an isometric tiny house, illustration, vector art2 3https://s.mj.run/uMmqUHdK7BA make a similar image for an isometric mini house4 5an isometric tiny house, illustration, vector art\n\nTo make illustrations more usable and scalable for final designs, you can use either Vectorizer or the Figma plugin Image Tracer to convert them into vectors.\n\nWallpapers\nMidjourney is adept at producing stunning wallpapers in a variety of styles. Here are some impressive examples.\n\nJSX1digital background, gradient, soft light, low contrast, minimalist, foil holographic --ar 3:2 --v 5 --stop 75\nJSX1Colorful, light, transparent, and smooth silk background, beautiful, transparent, transparent, and translucent. --ar 16:9 --iw 0.5 --s 1000 --v 5\nCredit to @ciguleva and @iamneubert.\nUpscaling\nAlthough Midjourney's upscaling feature is a viable option, it can potentially alter the quality of your designs and has resolution limitations. Fortunately, there is a free alternative available in the form of an AI Image Upscaler tool.\nWeb backgrounds\nLarge backgrounds are a crucial component of website design, complementing typography and content. They can be used to create visually engaging parallax effects and inspire the color scheme for the rest of the layout.\n\nJSX1intricate landscape wallpaper with vibrant night colors in the style of Firewatch video game art, san francisco bridge from above --ar 3:2 --v 4Source filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-apps%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=033172e3-be6e-492d-8f06-24beb4a8ee8b",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": [
+    "This Course",
+    "Requirements",
+    "Learning Path",
+    "Working with GPT-4",
+    "Starting Prompts",
+    "Concepts and Development",
+    "Copywriting",
+    "Midjourney",
+    "Downloads",
+    "Rate and discuss this lesson",
+    "Build from this lesson",
+    "Test this lesson"
+   ]
   },
   {
    "n": 2,
@@ -16,7 +31,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-intro",
    "text": "Course moduleGPT-4 for Building AppsIntroduction to ChatGPT for app development: craft prompts, handle copywriting, and develop product strategyMeet ChatGPT, an innovative AI tool that empowers designers and developers to create stunning app designs without needing to master complex tools, programming languages and product design. In this tutorial, we'll explore how to harness the power of ChatGPT for app development, from generating beautiful designs with Midjourney, to crafting starting prompts, handling copywriting, and even developing product strategy. Let's dive in!",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-intro%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=57be4317-44fc-4391-9fe5-f8ed0685e19a",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 3,
@@ -25,7 +42,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-midjourney",
    "text": "Course moduleMidjourney for Product DesignCraft beautiful web pages using Midjourney's AI-generated visuals, app icons, wallpapers, web backgrounds and turn images to vectorDiscover Midjourney, a comprehensive guide featuring top prompts for UI designers, app icon creation, stunning wallpapers, captivating web backgrounds, and techniques for converting images into vector format. Learn how to craft beautiful web pages using Midjourney's AI-generated visuals.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-midjourney%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=a8cd3576-db65-4f75-8b34-3b17d3229da7",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 4,
@@ -34,7 +53,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-swiftui",
    "text": "Course moduleSwiftUI with GPT4Building an iOS App with SwiftUI and ChatGPT: A Step-by-Step Guide for BeginnersIn this tutorial, we will learn how to build an iOS app using SwiftUI and chat GPT. We will go through the process of setting up a project in Xcode, creating a simple animation, and addressing any errors that may arise. This tutorial is suitable for beginners, as well as more experienced developers looking to leverage chat GPT for iOS app development.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-swiftui%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=828ca21b-694c-4703-8043-90b3de25d352",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 5,
@@ -43,7 +64,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-swiftui-sunflower-pattern",
    "text": "Course moduleSwiftUI Sunflower PatternCreate stunning SwiftUI animations using ChatGPT's instructions, experimenting with colors, positions, and element propertiesIn this tutorial, you'll learn how to use ChatGPT with SwiftUI to make cool animations. The guide teaches you to give clear instructions, break tasks into small steps, and play with sizes and positions. You'll create a sunflower pattern with colorful circles and a black background.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-swiftui-sunflower-pattern%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=0bb400e8-03a3-4a85-bb4f-c3b92bf3881e",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 6,
@@ -52,7 +75,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-swiftui-animate-galaxy",
    "text": "Course moduleSwiftUI Animate GalaxyEnhancing SwiftUI Animations with ChatGPT Prompts and Xcode ChangesIn this guide, we will demonstrate how to use ChatGPT prompts effectively to enhance SwiftUI animations and apply changes within Xcode. We will cover several topics, providing examples and techniques that will help you make the most of ChatGPT and SwiftUI for more interactive and visually appealing animations.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-swiftui-animate-galaxy%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=4e5394c3-74f5-4ab9-827c-7d49031dddd2",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 7,
@@ -61,7 +86,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-swiftui-card-design-in-prompt",
    "text": "Course moduleSwiftUI Card Design in PromptDesign a layout using a single prompt. Learn about Dynamic Type, gradients, spacers and SF SymbolsWelcome back to our series on creating an iOS card animation using ChatGPT! In this post, we'll explore different techniques, guidelines, and SwiftUI features, such as layout, dynamic type, gradients, and SF Symbols, that will help you design an efficient and consistent user interface for your app.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-swiftui-card-design-in-prompt%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=be9a3894-6037-4783-a2db-1e4bd826c2c3",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 8,
@@ -70,7 +97,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-swiftui-card-drag-gesture",
    "text": "Course moduleSwiftUI Card Drag GestureCreating a Draggable and Rotating 3D Card in SwiftUI using ChatGPTIn the world of app development, captivating user interfaces and seamless interactions are crucial for creating an engaging user experience. To achieve this, it's essential to incorporate visually appealing and interactive elements in your app's design. One such eye-catching feature is a draggable and rotating 3D card \u2013 a UI component that not only looks great but also adds a layer of depth and interactivity to your app. In this tutorial, we will explore how to create a stunning draggable and rotating 3D card using SwiftUI, a powerful and expressive UI toolkit provided by Apple. SwiftUI allows developers to build user interfaces across all Apple platforms with ease, and its declarative syntax enables you to write clean, maintainable, and scalable code.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-swiftui-card-drag-gesture%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=1587edc9-e7a2-4d90-a746-7511409155f5",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 9,
@@ -79,7 +108,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-swiftui-card-animated-particles",
    "text": "Course moduleSwiftUI Card Animated ParticlesCreating a Particle Effect with SwiftUI using CAEmitterCell and ChatGPTWelcome to our in-depth guide on CAEmitterCell, a framework within SwiftUI or Swift, designed to create and animate particles in your mobile apps. This guide will walk you through the use of CAEmitterCell and CAEmitterLayer to produce various particle effects by adjusting properties like emitter shape, size, position, cells, birth rate, lifetime, scale, and more. We will also demonstrate how to use UIViewRepresentable to work with CAEmitterLayer, a UIKit-specific feature. In this tutorial, you will learn how to customize particles by addressing potential issues with color, transparency, and blending. You'll see an example of modifying the alpha range, alpha seed, and scale speed for the CAEmitterCell to achieve the desired appearance. Additionally, we will discuss the importance of hit testing and how to set the \"allowsHitTesting\" modifier to maintain seamless drag functionality.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-swiftui-card-animated-particles%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=e37b7dc9-0771-42ec-9cec-b1013d95f75d",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 10,
@@ -88,7 +119,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-swiftui-card-interactive-particles",
    "text": "Course moduleSwiftUI Card Interactive ParticlesCreate stunning particle animations in SwiftUI: techniques for adding color, glow, dragging, and overlaysWelcome to this SwiftUI tutorial on creating visually appealing and interactive particle animations! Throughout this tutorial, we will explore various techniques to create dynamic particle effects, including randomizing particle colors, applying blend modes, adding glow effects, enabling dragging behavior, and using overlays. You will learn how to modify the particle emitter's properties, apply the 'Color Dodge' blend mode, add a glow to the card using the shadow property, make the particle animation interactive with SwiftUI's DragGesture, and combine the glow effect with the particle animation using overlays. By the end of this tutorial, you'll have the knowledge and skills to create stunning particle animations in SwiftUI. Let's get started!",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-swiftui-card-interactive-particles%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=fc3e33b2-bac2-4a74-8260-254a688dce1d",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 11,
@@ -97,7 +130,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-shiny-card",
    "text": "Course moduleShiny Card in React and CSSCreate a 3D card with React, CSS and Styled-Components using ChatGPT and CodeSandbox for error handling, image placeholder and collaborationIn this section, we'll explore how to create a stunning 3D card that incorporates a mouse position to create a lighting effect. The design is commonly used in modern website layouts like Linear, Vercel, and Next.js. We'll dive into the process of using web technologies to create this dynamic effect and also leverage the power of ChatGPT to navigate any issues that may arise. It promises to be an exciting and enjoyable learning experience.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-shiny-card%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=a34bb609-b364-4b95-9db1-e61f32433646",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 12,
@@ -106,7 +141,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-css-styling",
    "text": "Course moduleCSS Styling and Dark ModeStyle the card with prompts, setting the background image, centering the card, and applying a dark mode themeIn this section, we'll style the card by setting the background image, centering the card on the screen, and applying a dark mode theme. We'll be using prompts to guide the process and see how well ChatGPT performs.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-css-styling%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=524080f8-d44e-4b5a-8079-cdcb7b05eafb",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 13,
@@ -115,7 +152,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-3d-card",
    "text": "Course module3D Card with Mouse Position with ReactCreating a 3D Card Effect in React with CSS Perspective and ChatGPTIn this section, we'll add a 3D card effect to the UI using CSS Perspective. We'll collaborate with ChatGPT to ensure clear instructions and dive into the details of creating the 3D effect.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-3d-card%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=7a6bfee2-283a-447a-aa95-13a341fd2dfb",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 14,
@@ -124,7 +163,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-animated-border",
    "text": "Course moduleAnimated Border Gradient in CSSAnimating Border Gradient on Mouse Hover: Exploring CSS Options and Solutions with ChatGPTIn this section, we'll cover animating the border gradient on mouse hover. The animation will include the card border, the line, and the circle outline. We'll explore different CSS options as ChatGPT may not always provide the optimal solution.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-animated-border%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=9b0d54f1-5ec0-46c9-bc16-0e1c4e68667f",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 15,
@@ -133,7 +174,9 @@
    "url": "https://designcode.io/courses/gpt4/gpt4-mouse-follow",
    "text": "Course moduleMouse Follow Radial GradientCreate a light effect that follows the mouse using ChatGPT self-reflectionIn this tutorial, we will be creating an interactive card that has a light effect following the mouse cursor. We will encounter some challenges with ChatGPT, the AI assistant, and learn how to tackle them using self-reflection and more general questions. By the end of this tutorial, we will have a working project that can be shared and deployed.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fgpt4-mouse-follow%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=518f959d-042c-45d8-9d21-8c141db82747",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   }
  ]
 }

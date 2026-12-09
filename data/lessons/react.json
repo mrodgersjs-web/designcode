@@ -7,7 +7,38 @@
    "url": "https://designcode.io/courses/react/react-for-designers",
    "text": "Free LessonReact for DesignersLearn to design and code a Website using React22 minProject\nFeel free to use your own designs and apply your own styling. You can also use my Figma design if you wish to follow exactly what I have. You can access all the React files.\nAbout this Course\nIn this course, you\u2019ll learn React as a designer, starting with styling your layout using CSS Grid, animating your user interface and creating a full-blown React site that can be deployed on Netlify in seconds. You\u2019ll also work with dynamic data and charge customers with Stripe. The techniques taught here can help you build a beautiful page selling your product, or create a personal portfolio with a dynamic blog. Most importantly, you\u2019ll gain valuable insights into how developers work, and how you can build too, making your job even more essential to your team.\nThis is a course for visual learners. It focuses on learning by building a real product, which is my personal approach to learning new things quickly and efficiently. I highly recommend applying your own logos, images, colors and content to make your site completely unique. At any time during your progress, I suggest clicking on the resources provided to learn more in-depth about the frameworks that we use. \nWhy designers should learn React\nUsing React components is a perfect way to translate your Libraries of UI elements to code and affect change in the final product. For example, instead of creating a button that exists in a single place, and that needs to be re-built in code by another person, you create a React component that is perfectly consistent with your Sketch Symbol or Figma Component, and that your developer can use without needing to do the visual implementation.\nThis can extend to Headers, Footers, Modals, Cells, etc. All of these elements can be referenced in an organic, code-connected style guide that everyone can contribute to. This system is commonly known as a Design System. It\u2019s essentially a style guide on steroids.\nLearning React allows you not only to collaborate better with your co-workers, but also build your own site in a way that is powerful, maintainable and flexible. You\u2019ll never get stuck again by the limitations of your design tool. Instead, you\u2019ll invent new ways that a product can be designed.\n\nThe Workflow\nWe\u2019ll pick the latest and greatest tools to create the site. We\u2019ll use Gatsby as a starting template for React, which allows us to have a number of features at our fingertips, like Router for multiple pages, GraphQL for database, Helmet for SEO. Then, we\u2019ll work with CSS Grid, the most flexible way to implement your layout. We\u2019ll learn to create fully customizable React components for buttons, the header, footer, navigation bar and more. Finally, we\u2019ll put all of our content in a content management system (CMS) called Contentful, create a payment system using Stripe Checkout and deploy to Netlify by just dragging and dropping our site folder.\n\nTerminal\nTo install pretty much any library or system such as Git or React, you\u2019ll need to use the Terminal. It\u2019s essentially a place you can write commands to run programs for you, such as installing new frameworks or updating your libraries. To open the Terminal, run Spotlight (Command + Space) and type Terminal.\n\nInstalling Node\nBefore installing React, you\u2019ll need Homebrew, which makes it easy to install libraries for your Mac. Please note that this installation process requires a Mac. If you\u2019re on a PC, you\u2019ll just need to install Node another way.\nTo install Homebrew, go to brew.sh and copy and paste this command from their site in Terminal.\nBash1/usr/bin/ruby -e \"$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)\"\nInstalling Node.\nBash1brew install node\n\nInstalling Gatsby\nWe\u2019re going to use Gatsby for this course. It comes with a fantastic template that has essential features such as multiple pages, database, caching and SEO from the start.\nhttps://www.gatsbyjs.org/docs/\nBash1npm install --global gatsby-cli\nIf you experience a permission error while installing gatsby, run\nBash1sudo npm install --global gatsby-cli\nThis should fix it.\nCreate your first React App using Gatsby\nCreate your new site in your Documents folder.\nBash1cd Documents2gatsby new my-app https://github.com/mengto/gatsby-starter-default/\n\nYour app folder\nBash1cd my-app2gatsby develop\nPreviewing your app\nWait a few  seconds for your development environment to run. Open your main browser and type this in your address bar.\nBash1http://localhost:8000\nVoila! This is your site and it\u2019s fully functional. Now, let\u2019s start editing your code.\n\nInstalling Visual Studio Code\nYou\u2019ll need a code editor to start working on the site. Go to https://code.visualstudio.com\n\nOpen Project\nAfter you install and open VSCode, press Command + O to open your app project. Go to your Documents folder and select my-app. Click Open.\n\nGatsby Template\nYour files in VSCode will look like this. Next to it is your site, started with a default template provided by Gatsby. Gatsby also provides dozens of other templates, such as Blog or the community-provided Material or Bootstrap. But for simplicity\u2019s sake, we\u2019ll stick to default, since templates tend to be more complex and may require knowledge of their respective platform.\n\nSite Folder\nAt the beginning of this course, you won\u2019t touch anything else than what\u2019s in the src folder. If you open it, you\u2019ll find 3 folders.\n\ncomponents: this is where we\u2019ll create those re-usable elements such as buttons, the header and footer.\nlayouts: this is mainly for global styles and scripts.\npages: when the content is vastly different, you\u2019ll want to create a new page. For example, you\u2019ll need a page for index (home), about, contact.\n\nMultiple Pages\nGatsby comes with a router that automatically maps URLs to pages with the same name. For example, clicking on Go to page 2 goes to the URL /page-2, which automatically loads page-2.js. This auto-routing technique drastically simplifies the process of creating new pages and making sure that they\u2019re perfectly linked using beautiful URLs.\n\nSite Title\nYou can change the site title by going to gatsby-config.js file and edit the title property.\nJavaScript1// gatsby-config.js2 3module.exports = {4  siteMetadata: {5    title: 'Design+Code 3',6  },7  plugins: ['gatsby-plugin-react-helmet'],8}\nVSCode theme\nIf you\u2019d like to change your theme, click on Extensions tab and type Material. Look for Material Theme and click Install, wait a sec and then, click on Reload. Do Command + Shift + P and type theme and select Preferences: Color Theme. Finally, select Material Theme Palenight.\n\nIntegrated Terminal (optional)\nThis allows you to do your commands without having to leave VSCode. To enable the Integrated Terminal, press Control + backslash. This step is optional because it's a convenience rather than a requirement. Terminal works perfectly fine and it is already running your brand new site, so let's leave it alone.\n\nVSCode Shortcuts\n\nCommand + O: open a project.\nCommand + B: toggle the side navigator. Good when you lack real estate.\nCommand + Shift + P: quick open and command. It\u2019s like Runner for Sketch. Extremely useful.\nOption + Z: toggle word wrap. Also good when you have limited space and the code lines are too long to be visible.\nControl + backslash: toggle the integrated terminal. Note that you have multiple terminals at once. Typically, you'll have one running the environment, and another for commands, such as installing new libraries.\nCommand + Click: goes to component or definition.\nOption click: edit multiple places.\nCommand + D: edit multiple selected text.\n\nEditing the Code\nLet\u2019s start editing the code and give this new thing a test run. Open pages/index.js. Change the h1 and p content to the following.\nHTML1<h1>Learn to <br />design and code React apps</h1>2<p>Complete courses about the best tools and design systems. Prototype and build apps with React and Swift.</p>\nAs soon as you press Command + S, it\u2019ll save your file and it\u2019ll automatically update your site! Nifty, right?\nOf course, feel free to put your own site content. I highly encourage trying to implement your own design and share it on Twitter by tagging @MengTo! I love retweeting beautiful projects made from the techniques taught in my courses!\nReal-time Errors\nOne of the important things to learn in programming is to debug.  Let\u2019s delete the following line\nHTML1<p>Now go build something great.</p>2<p> // gives an error because the tag isn't closed.\n\nWhen you code in React and make errors, it\u2019ll give you the errors in your browser. A common error that a lot of designers make is that they forget to close their tags. For example, if you open a bracket, always make sure to close it later. Same for HTML tags. Errors can happen during this course, so make sure to read the line number carefully. Google if you can\u2019t figure it out, or send us a ticket.\nFix the error by deleting the remaining p tag.\nCommitting to Git (optional)\nIt\u2019s good practice to commit your files to Git, so that you have version control of every change that you make. If you\u2019re not familiar with Git, I suggest skipping this step for now as it won\u2019t really affect your project.\nCreate a new Repository on GitHub and paste these commands in the integrated terminal (Control + backslash). These commands are provided to you by GitHub. Replace YOURGITADRESS with your own.\nBash1git init2git add README.md3git commit -m \"first commit\"4git remote add origin YOURGITADRESS5git push -u origin master\nThen, do Command + Shift + P, type commit all and press enter. Finally, type the text for your first commit, such as initial commit.\nDo Command + Shift + P again and type git push, then enter. At this point, this version of your site will exist on Github and you may return to it any time in the future.\n\nCommon HTML Tags\nThese are the most common tags you\u2019ll use for setting up the skeleton for your site. Think of them as layers in Sketch or Figma.\n\nimg for images\nh1, h2, h3 for titles\np for paragraph\na for links\nbutton\ndiv for everything else.\n\nConclusion\nUp until now, we\u2019ve managed to get our development environment ready and functional. We can start designing our layout and slowly learn React to build a full-fledged site.Source filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-for-designers%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=df05f080-c8f2-4e5f-8bfe-346a6687eede",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": [
+    "Project",
+    "About this Course",
+    "Why designers should learn React",
+    "The Workflow",
+    "Terminal",
+    "Installing Node",
+    "Installing Gatsby",
+    "Create your first React App using Gatsby",
+    "Your app folder",
+    "Previewing your app",
+    "Installing Visual Studio Code",
+    "Open Project",
+    "Gatsby Template",
+    "Site Folder",
+    "Multiple Pages",
+    "Site Title",
+    "VSCode theme",
+    "Integrated Terminal (optional)",
+    "VSCode Shortcuts",
+    "Editing the Code",
+    "Real-time Errors",
+    "Committing to Git (optional)",
+    "Common HTML Tags",
+    "Conclusion",
+    "Downloads",
+    "Rate and discuss this lesson",
+    "Build from this lesson",
+    "Test this lesson"
+   ]
   },
   {
    "n": 2,
@@ -16,7 +47,9 @@
    "url": "https://designcode.io/courses/react/basic-styling-with-css",
    "text": "Course moduleBasic Styling with CSSCreating your first design using basic HTML and CSSLearn to implement your design and apply basic styling using powerful CSS techniques. Additionally, you\u2019ll be able to use custom fonts from Google fonts and set up the structure for your images and CSS.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fbasic-styling-with-css%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=f60316ac-c7c6-46bc-b75d-9f553157789d",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 3,
@@ -25,7 +58,9 @@
    "url": "https://designcode.io/courses/react/react-adaptive-layout-css",
    "text": "Course moduleAdaptive Layouts with CSS GridDesign a page that adapts to any screen sizeWith an unlimited amount of screen sizes and browser customizations, it\u2019s important to implement and test your layout using CSS Grid and Media Queries.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-adaptive-layout-css%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=79683c2d-a360-4182-9b37-9833b05cdd6a",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 4,
@@ -34,7 +69,9 @@
    "url": "https://designcode.io/courses/react/react-interactions-animations",
    "text": "Course moduleInteractions and AnimationsTimeline-based animation using keyframesSimple animations can really delight your users. Using simple techniques like hover, transition and keyframes animation can really elevate your site, making it stand out from all the rest.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-interactions-animations%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=90c9bcd3-e365-490c-855c-ce86bd3d8864",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 5,
@@ -43,7 +80,9 @@
    "url": "https://designcode.io/courses/react/react-animation",
    "text": "Course moduleSVG AnimationMorph vector shapes using SVG codeToday, the most popular design tools can output SVG code by clicking on Copy SVG Code. We\u2019re going to use that to animate a shape that morphs into another. It\u2019s a fantastic and fresh way to get super creative with how your elements can animate, instead of doing the usual transforms.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-animation%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=7eeaa36f-d0c1-4447-9b01-c28e985f3b80",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 6,
@@ -52,7 +91,9 @@
    "url": "https://designcode.io/courses/react/react-components",
    "text": "Course moduleComponents and PropsCreate a reusable layout element using ReactJust like Symbols and Components in design tools, a React component is really useful for making your design more dynamic and more maintainable. They\u2019re like lego blocks for building your site. A component can be a single tiny element or can be a group of smaller components, leading to nesting for maximum reusability and customization.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-components%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=8e598d8e-bc1c-4abf-b301-151cdc761b82",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 7,
@@ -61,7 +102,9 @@
    "url": "https://designcode.io/courses/react/react-states-events",
    "text": "Course moduleStates and EventsAdd scroll interactions to your React siteLearn to show and hide your header bar and add animation to it. So far, we\u2019ve played with stateless components that are only responsible for receiving props and rendering the component.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-states-events%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=4d4908c2-e495-419b-9389-16d92248e7ba",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 8,
@@ -70,7 +113,9 @@
    "url": "https://designcode.io/courses/react/react-styled-components",
    "text": "Course moduleStyled ComponentsTake your CSS to the next levelStyled components allow you to take your CSS to the next level. Not only does it allow you to nest your CSS like in SCSS, but it also gives you the power to use javascript and transfer Props to your CSS, making it super customizable.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-styled-components%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=58489a14-7ea6-49f2-9be5-3c595339de1b",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 9,
@@ -79,7 +124,9 @@
    "url": "https://designcode.io/courses/react/react-static-data-json",
    "text": "Course moduleStatic Data with JSONAdd basic data to your appWorking with data is so essential to making your app more dynamic and maintainable. In the design tool, we\u2019re used to Lorem Ipsum and UIFaces, and we create most content manually. That\u2019s not very efficient because the data has to be manually updated all the time. Using a JSON file, we can store that data outside, which allows us to separate the structure from the content.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-static-data-json%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=5cbb4739-26c8-409e-b17f-a5db4ec59c01",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 10,
@@ -88,7 +135,9 @@
    "url": "https://designcode.io/courses/react/react-contentful",
    "text": "Course moduleGraphQL with ContentfulAdding dynamic data that can be updated outside of the siteDatabases are typically extremely hard to query, let alone start one from scratch or deal with the content management system (CMS). That\u2019s where Contentful and GraphQL come in. Contentful is a CMS that serves almost like a database, especially for rich content like blog posts, languages and even trivial things like links or images. GraphQL allows you to query that content is the simplest way possible.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-contentful%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=f7477591-f1e5-43d9-8bea-716077bc4a94",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 11,
@@ -97,7 +146,9 @@
    "url": "https://designcode.io/courses/react/react-netlify",
    "text": "Course modulePublish to NetlifyDeploy your site for everyone to seeNow that we have a fully functional with a custom-made design, we\u2019re ready to publish it for the world to see! With Netlify, can basically just drag and drop your site folder and it will deploy to a unique URL that you can share. Furthermore, you can make automatic deploys if it\u2019s connected to Git or to your Contentful. Pretty neat, right?",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-netlify%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=0250a3a3-de4d-477f-b515-497c40f3b98a",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 12,
@@ -106,7 +157,9 @@
    "url": "https://designcode.io/courses/react/react-stripe",
    "text": "Course modulePayments with StripeStart selling your product easily and efficientlyStripe is one of the most popular payment platform in the world, next to PayPal. Since they accept credit cards and debit cards, you can reach buyers from most of the world! Typically, setting a payment system is a monumental task, but we\u2019ve figured an easy way to make it happen without a server! We\u2019ll go server-less using Netlify Functions.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-stripe%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=b05cd5fb-24cd-4c91-9a58-479592f78a6f",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   }
  ]
 }

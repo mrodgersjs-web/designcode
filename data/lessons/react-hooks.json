@@ -7,7 +7,28 @@
    "url": "https://designcode.io/courses/react-hooks/build-a-web-app-with-react-hooks",
    "text": "Free LessonBuild a web app with React HooksDesign and code a web app using React, Gatsby, Contentful, Netlify and advanced CSS techniques with Styled Components19 minThis Course\nIn this course, you'll learn step-by-step how to build parts of Design+Code 4 from scratch. Everything you'll code exists on the live site, using exactly the same tech stack. You'll use the bleeding edge techniques in React and CSS 3 that will prepare you for your next job, or to make your developers' lives a little easier. The UI templates, source code will be provided along with text content, videos and chat support for better understanding. You don't need programming experience since it'll be explained visually from a designer's perspective, but having minimal knowledge of HTML, CSS will help you tremendously. Finally, you can take a test after completing the course to gain a certificate.\n\nReact Hooks\nReact is by far the most popular javascript framework for modern web development. Hooks make React even simpler by allowing you to create functional components using states without writing complex classes. Think of Hooks as plugins, where you can update your states with a single line of code. The main ones provided are useState and useEffect for controlling the lifecycle of your component, replacing the componentDidMount and componentDidUpdate altogether.\nNote: other useful Hooks are useRef for referencing an element and useInView for detecting if an element is visible. There are also hundreds created by the community, such as in react-use. Most importantly, you can create your own reusable Hooks, like for Auth and Theme.\nJSX1const [state, setState] = useState(\"default value\")\nThis replaces componentDidMount:\nJSX1useEffect(() => {2\t// code3}, [])\nThis replaces componentDidUpdate for state:\nJSX1useEffect(() => {2\t// code3}, [state])\nStyled Components\nCSS by itself is the simplest way to create layouts. But with the components approach where you want things to be reusable and adaptive, it becomes hard not to rely on frameworks like Sass and javascript inline styling. That's where Styled Components come in. With it, you can write cleaner, reusable CSS, without extremely long class names or a dedicated css file for each component, and with the power of nesting in Sass and scripting with React Props.\nJSX1<Wrapper>Content</Wrapper>2 3const Wrapper = styled.div`4\tdisplay: grid;5`6 7// Replaces this8<div className=\"long-class-name\">Content</div>9 10// Another CSS file11.long-class-name {12\tdisplay: grid;13}\nFigma Design System\nThis course comes with a design file made in Figma that includes the entire design system that I use for referencing the layout, colors, text styles and user interface elements. You'll be able to download this and see how our site was designed from the ground up.\n\nInstall NodeJS\nIn order to install all the javascript libraries, including React, Styled Components, Gatsby and run your local web project, you'll need NodeJS. The most reliable way to install it is using their download file.\nhttps://nodejs.org/en/\nInstall VSCode Code Editor\nTo write your code, it is essential to use a code editor. The best and most loved out there is Visual Studio Code, which has a plethora of awesome extensions like Prettier for code formatting, Styled Components for code highlighting.\nhttps://code.visualstudio.com/download\n\nInstall VSCode Extensions\n\nPrettier - formats your code in a consistent way. This is important for staying in sync with teammates and while following the course. As a bonus, Prettier will make it easier to find problems in your code.\nStyled Components - code highlights, auto-completes your css when using Styled Components.\nGraphQL - code highlights your graphql queries.\nMaterial Theme (optional) - themes for VSCode. The one I'm using is called Ocean.\nMaterial Icon Theme (optional) - theme for your VSCode icons.\nGitLens (optional) - shows the author of the code. This is great for collaboration. And blaming. ;)\nLive Share (optional) - lets you code in real-time with other people. Great for code pairing.\n\nVSCode Built-in Terminal\nVSCode comes with an extremely useful terminal where you can run your commands for install libraries and start your local web enviroment in order to preview your site. The keyboard shortcut is Control `\nVSCode Keyboard Shortcuts\n\nControl `: toggle terminal.\nCmd Shift P: go to Command Palette to run commands.\nCmd P: open file in project.\nCmd B: toggle left Side Bar.\n\nInstall Gatsby\nGatsby is a framework built on top of React with essential features such as pages, templates, search engine optimization, etc. Think of it as a Wordpress for React where you can easily pick pre-made templates and plugins if you choose to. It has useful plugins for Contentful and Netlify.\nhttps://www.gatsbyjs.com\nWe'll use Gatsby mainly for its performance, routing and SEO. To install, type this command in the terminal.\nSWIFT1npm install -g gatsby-cli\nTo create a new project for Gatsby using the default starter template.\nSWIFT1cd Downloads2gatsby new designcodeweb https://github.com/mengto/gatsby-starter-designcode\nWe're using a simplified Gatsby default starter, without complex code and all in Typescript, which will be taught later in the course. Having our own Gatsby starter also ensures that the steps will consistent in the future, avoiding confusion if for example, Gatsby decides to change their template.\nStart your site!\nFrom your Downloads folder, drag and drop to the top portion of VSCode. This will open your project files. Then, start your local environment with the following command in the terminal.\nSWIFT1gatsby develop\nCongrats, you've just started your site! If you Command click the http://localhost:8000, it'll preview your site in your favorite browser.\nGatsby Site Structure\nFor any site, you'll need 3 main folders:\n\ncomponents: put all the re-usable elements such as buttons, sections, layout and styles. It is best to organize into subfolders for their respective category. That's because you'll most likely end up with hundreds of components. In components/layout: you'll find the header and footer as well as the layout.css. This is where you can set your global font, links and reset your CSS if needed.\npages: every file here will create a new page automatically. For example, pricing.tsx will route to /pricing. The only exception is that index.tsx will route to the main page.\nimages: to simplify the implementation of local images, we made a folder at the root, in /static/images. These images will automatically be included in the public site using the url /images/your-image.svg.\n\nSite Title\nYou can change the site title by going to\u00a0gatsby-config.js\u00a0file and edit the title property.\nJSX1// gatsby-config.js2 3module.exports = {4  siteMetadata: {5\t  title: `Design+Code`,6\t  description: `Don\u2019t skip design. Learn design and code by building real apps with React and Swift. Complete courses about the best tools.`,7\t  author: `@mengto`,8\t},9}\nSemantic HTML and SEO\nWhen you build a site, it is important to respect the correct structure for your texts, images and buttons. That's because search engines will read your content and index it based on your structure. Some basic rules are:\n\nEvery page needs an h1 for title.\nEvery page needs meta tags specifically for search engines: title, description, keywords, etc.\nEvery image needs an alt properties to explain what the image is about. This is also great for accessibility.\n\nJSX1<img src=\"/images/logos/logo.svg\" alt=\"logo\" />2<h1>Design and code React apps</h1>3<p>4  Don\u2019t skip design. Learn design and code by building real apps with5  React and Swift. Complete courses about the best tools.6</p>\nGithub setup\nUsing git is essential to work in a team environment. This will create a version control of all the changes packaged in commits and if there are conflicts, you'll be able to compare and modify appropriately.\nJavascript errors\nVSCode and React does a good job at telling you if there's something wrong with your code. In VSCode, you'll see a red underline if you forgot to close your brackets or tags for example. Finally, if you try to save and preview with broken code, your site will show the error and at which line number it is situated.\nHomework\n\nBuild another site using another Gatsby starter template.\nImport images and replace the logo with your logo.\nMake the logo link to Home page.\nSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fbuild-a-web-app-with-react-hooks%2Fvariants%2Ffirst-frame-1600w.webp?alt=media&token=74ba2b70-69fc-4805-888e-387c50368ea0",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": [
+    "This Course",
+    "React Hooks",
+    "Styled Components",
+    "Figma Design System",
+    "Install NodeJS",
+    "Install VSCode Code Editor",
+    "Install Gatsby",
+    "Start your site!",
+    "Gatsby Site Structure",
+    "Site Title",
+    "Semantic HTML and SEO",
+    "Github setup",
+    "Javascript errors",
+    "Homework",
+    "Downloads",
+    "Rate and discuss this lesson",
+    "Build from this lesson",
+    "Test this lesson"
+   ]
   },
   {
    "n": 2,
@@ -16,7 +37,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-css-styling-and-best-practices",
    "text": "Course moduleCSS Styling and Best PracticesReset your CSS, set up your fonts and create your first React componentIn this section, we'll set the default CSS for the application. You can download the assets and the source files at the bottom of this page.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-css-styling-and-best-practices%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=d8b7dd80-7838-4bbf-86b2-ab3a0481a788",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 3,
@@ -25,7 +48,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-styled-components-and-section-structure",
    "text": "Course moduleStyled Components and Section StructureStructure your Section component and install the Styled Components React librarystyled-components is a library for React as well as React Native that makes it easy to add styling to your components. This section starts with installing the library and then, using it to add styles.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-styled-components-and-section-structure%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=d5cc2c29-3ff8-4fea-898f-a6617b269609",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 4,
@@ -34,7 +59,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-text-styles-color-variables-and-global-style",
    "text": "Course moduleText Styles, Color Variables and Global StyleSet your text styles and light/dark mode themes based on your design systemDefining global styles for text and color ensures reusability. This leads to a more consistent design overall. In this section, we'll do just that. Futhermore, we'll also be defining styles for light and dark mode.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-text-styles-color-variables-and-global-style%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=bff3dd8a-9261-4d0c-8313-ab81c48a8f81",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 5,
@@ -43,7 +70,9 @@
    "url": "https://designcode.io/courses/react-hooks/button-component-and-props",
    "text": "Course moduleButton Component and PropsCreate a reusable button component and receive React propsButtons are used repeatedly in any application. This section involves creating a reusable button component. Additionally, you'll also learn how to destrcuture props.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fbutton-component-and-props%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=dd3fcdc9-d834-495c-b01e-6e5b779c36d8",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 6,
@@ -52,7 +81,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-css-grid-and-position-absolute",
    "text": "Course moduleCSS Grid and Position AbsoluteLearn to position and align elements in a flexible layoutCSS Grids are extremely useful when it comes to creating flexible layouts. This section covers grids extensively. Towards the end, you'll also learn how to use absolute positioning effectively.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-css-grid-and-position-absolute%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=6f8bc61c-b20a-4aa3-ab7a-ebeb0f57134e",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 7,
@@ -61,7 +92,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-css-hover-transition-and-2d-transform",
    "text": "Course moduleCSS Hover, Transition and 2D TransformCreate a beautiful mouse over interaction using CSS transform propertiesAnimations enhance the visual elements of your application. In this section, we'll go through the process of adding CSS animations to our elements.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-css-hover-transition-and-2d-transform%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=e137da0f-67be-4837-a203-ebb0fcd22f7c",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 8,
@@ -70,7 +103,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-css-selectors-and-filter-effect",
    "text": "Course moduleCSS Selectors and Filter EffectPowerful tricks to select elements, components and apply CSS filter effectsIn this section, you'll learn how to use selectors in styled-components. Furthermore, you'll also learn how to work with CSS filter effect.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-css-selectors-and-filter-effect%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=f208c3ea-80e1-49b5-b373-76d784bdb51f",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 9,
@@ -79,7 +114,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-backdrop-filter-blur",
    "text": "Course moduleBackdrop-Filter BlurLearn how to create a beautiful frosted glass effect in CSSLearn how to create a frosted glass effect in this section! You'll also be adding images to the hero section, similar to what we've in the design file.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-backdrop-filter-blur%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=5a76f737-f8a0-4ebb-ba5c-bec89e971120",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 10,
@@ -88,7 +125,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-perspective-3d-transforms",
    "text": "Course modulePerspective 3D TransformsUse CSS transform properties to apply perspective 3D effectsTime to add in more animations! This section will teach you about CSS properties such as tranform, perspective, transform-origin and perspective-origin. In the end, you'll end up with a really beautiful animations for when you hover on any of the images in the hero section.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-perspective-3d-transforms%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=ab795f10-5d69-409d-816a-5fe4f4467700",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 11,
@@ -97,7 +136,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-static-data-with-arrays",
    "text": "Course moduleStatic Data with ArraysLearn how to loop with the map function using arrays and objectsEvery application requires working with data. In this section, we'll use the .map() method to iterate over a list of items and then, display an element for every element.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-static-data-with-arrays%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=cb763bb0-5d6c-4227-bb40-f806957f757e",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 12,
@@ -106,7 +147,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-grid-repeat-and-data",
    "text": "Course moduleGrid Repeat and DataWork with your static data and apply repeatable grid columnsIn the previous section, we learned how to work with data and display said data. This section will teach you how to use repeatable grid columns for a more flexible layout.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-grid-repeat-and-data%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=b12f3b66-57bd-4a0a-af57-dc141764dfd9",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 13,
@@ -115,7 +158,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-styled-component-props",
    "text": "Course moduleStyled Component PropsPass props to your Styled Components and use conditions to apply interesting effectsWe've added a lot of styling until now but what about when you'd like to apply a certain style based on a condition? This section goes through the process of doing just that by passing props to styled-components.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-styled-component-props%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=1ec39ad0-5bdc-430b-9e6f-f58f99321307",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 14,
@@ -124,7 +169,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-toggle-menu-with-usestate",
    "text": "Course moduleToggle Menu with useStateShow and hide a floating menu using React useStateIn this section, we'll be adding a floating menu. Once it's added, we'll use React hooks to toggle its display when the user clicks on it.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-toggle-menu-with-usestate%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=5577bc1e-97e8-44f1-8257-878a6ee8209e",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 15,
@@ -133,7 +180,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-visibility-and-loop-condition",
    "text": "Course moduleVisibility and Loop ConditionApply a CSS transition on your toggle interaction and show React components based on a conditionNow, that we're done adding the tooltip menu, we'll be applying a CSS transition for when the user clicks on it. Lastly, we'll also set its visibility by passing props to the styled-components.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-visibility-and-loop-condition%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=74b61222-f98f-4918-9001-1360ef574a4d",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 16,
@@ -142,7 +191,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-function-event-and-preventdefault",
    "text": "Course moduleFunction Event and PreventDefaultHandle the click event and prevent links from their default behaviorIn this section, we'll add a function that will run when the user clicks on the button. You'll also learn how to prevent the default behavior of an element.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-function-event-and-preventdefault%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=359ef55b-7235-4399-b04b-2350e554c684",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 17,
@@ -151,7 +202,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-wave-component-and-inline-styling",
    "text": "Course moduleWave Component and Inline StylingCreate a wave background and use inline styling for quick CSS propertiesIn the design file, we've a wavey background! This section will teach you how to go about achieving exactly that.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-wave-component-and-inline-styling%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=757e6a1a-dd83-425d-8ce1-2d975709e8ea",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 18,
@@ -160,7 +213,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-css-keyframes-animation-with-delay",
    "text": "Course moduleCSS Keyframes Animation with DelayCreate a beautiful start animation in CSS using delaysIn this section, you'll learn how to add a start animation using delays. Additonally, you'll also learn more about selectors.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-css-keyframes-animation-with-delay%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=271fd29c-a2bd-46c4-baae-61f3e3c44aa9",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 19,
@@ -169,7 +224,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-text-gradient-and-media-queries",
    "text": "Course moduleText Gradient and Media QueriesApply a gradient to your texts and use media queries to make your layout adaptiveAn application must always be adaptive. This section uses media queries to make the layout adaptive to all screen sizes.In addition to this, you'll also learn how to add gradients to text elements.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-text-gradient-and-media-queries%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=9e012324-4865-4dcc-8360-affe98c05369",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 20,
@@ -178,7 +235,9 @@
    "url": "https://designcode.io/courses/react-hooks/react-hooks-auto-deploy-to-netlify",
    "text": "Course moduleuseEffect and Deploy to NetlifyControl the lifecycle of your app and publish your site onlineOne of the most commonly used hooks is the useEffect hook. In this section, you'll be learning about this hook. The final step involves deploying the application.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Freact-hooks-auto-deploy-to-netlify%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=84a889ef-bfad-4a0e-9aae-2fb3299d2200",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   }
  ]
 }

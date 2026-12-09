@@ -7,7 +7,23 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-for-developers",
    "text": "Free LessonUI Design for DevelopersLearn just enough visual design  to be dangerous as a developer4 minThis Course\nAs a developer, your goal should be to create designs that are as objectively good as possible, using design systems, well-established principles and techniques that translate well to code. You should work on your speed, since you don\u2019t want to steal away from your coding time. My goal is to get you to be satisfied with your designs and to find a system to consistently improve over time by not only explaining the foundations of UI design, but my personal insights on how it's feasible to divide your time between design and code. We'll be using free icons and illustrations from shape.so and mockups from angle.sh.\n\nWhat you'll design\nStarting from the dreaded blank page, we'll work our way through UI patterns, inspiration, colors, typography and practice in the design tool for every step. In this course, you'll design an entire app from scratch, from the landing page to the mobile version and we'll create a design system that will bring everything together.\n\nDesign System\nUltimately, at the end of this course, we'll build a design system that connects designers, coders and stakeholders. This is an effort that has become increasingly popular in teams for the past few years. A design system is a language that bridges design and code, and is a perfect starting point for developers learning more about design and vice versa.\n\nAdapting for iPad and Mobile\nWe'll learn how to set up break points and typography, spacing, navigation and size rules for adapting to the iPad and mobile web versions.\n\nFigma Design Tool\nI believe that practice is key and it's important to get context from the current state of design tools. While the techniques will be performed in Figma, most of the steps can translate to other design tools like Sketch, XD and Framer. Figma has a bunch of really useful resources, plugins and Auto Layout techniques that will make your experience designing extremely efficient. On top of that, you'll have access to all the design files to compare your progress, downloadable from section 2.\n\nWireframe and UI Patterns\nStarting a design from scratch is one of the most daunting things for developers. But just like code, you don't have to think of it like an art canvas. Rather, you can use known patterns to solve user experience problems. I will be sharing my own process for searching for the right inspiration and designing user interfaces in a pragmatic way.\n\nIcons and Illustrations\nOften times, teams have to rely on pre-made icon sets and illustrations to speed up the design process. As developers, this is key for starting on the right foot and build on top of the expertise of designers. It's important to learn how to customize the icons, illustrations and mockups properly to fit your product. We'll be using a free version of Shape.so  -  you won't need to purchase anything and it's all in this course's source files.\n\nApp Mockups\nOne of the sure way to get your audience excited is to show your product in action, or in a context. App screenshots can be useful for landing pages, submitting to the app store, keynote presentations and promotional materials. We'll use a free version of Angle.sh, included in the asset files.\n\nApp Flow and Prototyping\nIn the design tool, you can quickly prototype app flow and interactions in minutes. Before even getting into the code, I'll show you how to you can set things up and to avoid complicating your design file.\nSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-for-developers%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=2575edf0-c903-4ef0-a355-3fd734691ade",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": [
+    "This Course",
+    "What you'll design",
+    "Design System",
+    "Adapting for iPad and Mobile",
+    "Figma Design Tool",
+    "Wireframe and UI Patterns",
+    "Icons and Illustrations",
+    "App Mockups",
+    "App Flow and Prototyping",
+    "Downloads",
+    "Rate and discuss this lesson",
+    "Build from this lesson",
+    "Test this lesson"
+   ]
   },
   {
    "n": 2,
@@ -16,7 +32,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-patterns-and-inspiration",
    "text": "Course moduleUI Patterns and InspirationDesign from scratch using known patterns and create wireframesWireframing is an important aspect of designing webpages. A wireframe is like a blueprint of how the application's structure will look like. In this section, we'll create a wireframe and then add elements to it.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-patterns-and-inspiration%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=3011e35d-6926-43f3-b568-fdce02102a64",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 3,
@@ -25,7 +43,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-colors-and-branding",
    "text": "Course moduleColors and BrandingCreate your color palette using monochromatic, analogous and complimentary colorsChoosing a color theme for your web application can be daunting. This section starts off with going through some amazing resources that make the task of selecting colors easier. Then, we move on to applying said colors to the wireframes we added previously.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-colors-and-branding%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=b7bc33df-55df-4536-9575-2d2d917606ef",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 4,
@@ -34,7 +54,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-gradients-and-backgrounds",
    "text": "Course moduleGradients and BackgroundsDesign backgrounds from simple shapes and apply gradients from analogous colorsGradients enable your design to leave a better impression compared to solid colors. These are mainly used for buttons and backgrounds but you can also use them for text layers. In this section, we'll add a gradient to the hero section of the web page and then, create multiple variations so that we can play around with different gradient combinations.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-gradients-and-backgrounds%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=717d0f08-784b-4a4c-ad84-8431536974ec",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 5,
@@ -43,7 +65,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-stroke-and-blobs",
    "text": "Course moduleStroke and BlobsCustomize the stroke and generate new designs with LooperBlob shapes are added to a design to make it more visually appealing. It usually acts as a backdrop for other elements such as illustrations or texts which means that most of the times it is the lowest layer in a design. In this section, you'll learn how to create a blob using a plugin. Futhermore, we'll also use Looper to generate stunning graphics.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-stroke-and-blobs%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=2fb8c065-36ce-445d-bf16-c905022915d8",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 6,
@@ -52,7 +76,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-illustrations-and-mockups",
    "text": "Course moduleIllustrations and MockupsElevate your presentation with mockups and illustrationsIllustrations and mockups make a design more visually pleasing.There are several free and paid resources that provide illustrations and mockups such as Shape for the former and Angle for the latter. In this section, we'll go through the process of adding illustrations as well as mockups and then customizing the same.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-illustrations-and-mockups%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=7f1a1752-0c82-4ea7-aa80-ccf2acbe56e2",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 7,
@@ -61,7 +87,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-typography-and-accessibility",
    "text": "Course moduleTypography and AccessibilityBasic rules and system for type design for maximum legibilityBoth accessibility and typography are important aspects of design. This section provides instructions on creating text elements and then using the Stark plugin to test the constrast ratio of the texts to the background.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-typography-and-accessibility%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=956c968d-2c33-4c39-a737-67b6ce02ff13",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 8,
@@ -70,7 +98,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-text-styles-and-buttons",
    "text": "Course moduleText Styles and ButtonsSet consistent font styles and create buttons with auto layoutFigma gives us the ability to save styles, colors and other components that can be re-used at a later time. This ensures consistency for when multiple designers work on the same design file.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-text-styles-and-buttons%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=3c59d2c7-4e2a-440b-8ac8-e42fbd9e0b21",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 9,
@@ -79,7 +109,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-grid-and-spacing",
    "text": "Course moduleGrid and SpacingLearn about layout grid, rulers and auto layout spacingLayout grids in Figma allows one to create easily adapable and responsive layouts. In this section, we'll learn how to create layout grids. Towards the end, we'll add in constraints which help define the resizing behaviour of elements.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-grid-and-spacing%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=80f57bc0-804e-4e20-b133-9ad9e2124d44",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 10,
@@ -88,7 +120,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-navigation-and-components",
    "text": "Course moduleNavigation and ComponentsCreate reusable UI elements across multiple screensLet's create a menu component now! Since, the menu will be reused multiple times, we'll learn how to make it a reusable component.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-navigation-and-components%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=34bb7afe-c41d-4460-a54a-205435c9ad73",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 11,
@@ -97,7 +131,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-visual-hierarchy-and-depth",
    "text": "Course moduleVisual Hierarchy and DepthApply colors, shadows and background blur to give priority and increase clarityNow, that we've added a navigation bar at the top, let's also add a menu for smaller screens. Before we do that, we'll add a drop shadow effect to the text as well as the button.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-visual-hierarchy-and-depth%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=4de050af-7ddb-472a-9923-ed1ed0685476",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 12,
@@ -106,7 +142,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-cards-and-content",
    "text": "Course moduleCards and ContentDesign the content using a flexible card UIAfter adding navigation bar and the hero section, it's now time to add in more content to the desgin. In this section, we'll add more text content and then, create a card layout that will contain information about a particular course.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-cards-and-content%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=810170e7-8e0d-43f9-9e05-b29c03674f47",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 13,
@@ -115,7 +153,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-flexible-list-layout",
    "text": "Course moduleFlexible List LayoutCreate list rows and columns that are flexible and reusableIn the previous section, we added a card that displays information about a particular course. In this section, we'll add a list layout next to the card. Each of the list items will have title, a subtitle, a timestamp and lastly, a progress bar to track the progress of the user.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-flexible-list-layout%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=5b7b8fe2-3fee-46e6-9de4-4355cc06210c",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 14,
@@ -124,7 +164,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-icons-and-customizations",
    "text": "Course moduleIcons and CustomizationsCustomize complex icons and font icons like SF SymbolsIn this section, we'll work on adding more text content to the layout. We'll also customize the layers and add a background as well as a separator.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-icons-and-customizations%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=4162ddf0-b514-470f-9941-29465c777994",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 15,
@@ -133,7 +175,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-vectors-and-booleans",
    "text": "Course moduleVectors and BooleansCreate icons from scratch using the shape and drawing toolsIcon Design refers to creating symbols that represent something. While designing an icon, we need to keep in mind that it provides a sense of clarity. In this section, we'll go through the process of designing icons using the tools provided by Figma.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-vectors-and-booleans%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=ac6e9c2d-c7ed-489d-9d2d-85f3ceffc541",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 16,
@@ -142,7 +186,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-design-transformations",
    "text": "Course moduleDesign TransformationsQuickly rearrange existing components into new designsAfter adding text sections, it's time to work on creating pricing cards. In this section, we'll add in a pricing card and customize it. Additionally, we'll also learn how to use the SkewDat plugin.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-design-transformations%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=bbf8bb69-45ca-4091-a419-6a8f7f1c96d8",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 17,
@@ -151,7 +197,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-forms-and-modals",
    "text": "Course moduleForms and ModalsDesign a sign up layout with inputs and a buttonModals can be used to relay messages as well as forms such as the login form or the sign up form. In this section, we'll be adding in a sign up modal that has an illustration on the left and a form on the right.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-forms-and-modals%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=4650424c-98ba-46da-89a0-c329a3f36ec6",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 18,
@@ -160,7 +208,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-ui-states-and-background-blur",
    "text": "Course moduleUI States and Background BlurDesign button states and error messagesUI states are very important as these highlight the action a user is performing. While designing it's important to keep in mind to design iterations of buttons or inputs fields that specify how an elements looks like in different states.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-ui-states-and-background-blur%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=f0777d13-aaca-4921-b05a-5e5e98b9bbd5",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 19,
@@ -169,7 +219,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-success-modal-and-confetti",
    "text": "Course moduleSuccess Modal and ConfettiDesign a floating modal with a success message and confettiOnce a user is done filling a form such as the sign up form or once they've made a payment, it's good to show them a message either thanking them or showing them how to proceed next. In this section, we'll be adding a success modal that shows up when a user completes the sign up form.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-success-modal-and-confetti%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=a7775c28-58d2-4e6d-afe3-eb75549ce08c",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 20,
@@ -178,7 +230,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-redesign-and-iterations",
    "text": "Course moduleRedesign and IterationsRevisiting backgrounds, content and design systemIn this section, we'll work on editing the existing iterations as well as the elements such as the course cards. Furthermore, we'll be creating specific pages like the tutorials page.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-redesign-and-iterations%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=72249cfe-d44a-4786-bd3f-6b0271215b73",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 21,
@@ -187,7 +241,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-organizing-your-layers",
    "text": "Course moduleOrganizing your LayersOrganizing your LayersOrganizing your design file makes it easier for other people who'll be working in the same file. Having components also makes the overall design more consistent.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-organizing-your-layers%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=191326be-bd79-497a-9443-3380d1f738e5",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 22,
@@ -196,7 +252,9 @@
    "url": "https://designcode.io/courses/ui-design/ui-design-pages-and-nested-components",
    "text": "Course modulePages and Nested ComponentsSetting components inside components and creating pagesIn this section, we'll take organizing the design file one step further and create pages as well as add in nested components to make the design system even more systematic.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fui-design-pages-and-nested-components%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=89d6453f-d4c6-4f7f-9e14-261ff9ad263a",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   }
  ]
 }

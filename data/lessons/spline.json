@@ -7,7 +7,24 @@
    "url": "https://designcode.io/courses/spline/spline-react",
    "text": "Free LessonCreate 3D site with Spline and ReactDesign and code a landing page with an interactive 3D asset using Spline and CodeSandbox4 minMeet Spline\nSpline is a full-fledged 3D tool that is widely considered the Figma of 3D tools. It has everything you\u2019d expect in a modern design tool: simple interface, real-time collaboration, a library of sample files and it works in the browser which means compatible with Mac, Windows and Tablets. It even has interactions and code export directly to CodeSandBox.\n\nThis Course\nYou will learn how to recreate your UI in 3D, from Figma to Spline. You\u2019ll also get a crash course on how Spline works and I\u2019ll explain how to export your 3D asset to implement on a React site.\nFinal React Site: https://r1ul0z.csb.app/\nSpline URL : https://my.spline.design/untitled-338d3c59fdc1cc3719473c1f3a14915f/\n\nGetting Started\nIn order to follow this course, you need to download the assets file which includes the Figma template, Spline file and the PNG files to recreate the D\u2019accord UI.\nInteractions\nWhat sets spline apart is the ability to add interactions like mouse events, scroll wheel, keyboard shortcuts, start and drag gesture to any 3D element. For each event, there are a number of options like transition, duration and states to compose your perfect interaction. Most importantly, this makes your 3D asset usable on a website, inside a promo video or an interactive prototype. I can definitely see a future where 3D prototyping can be a viable skill.\n\nRendering\nOne of the key issues with most design tools is the wait time for the rendering. Depending on the complexity of the 3D environment, rendering a high-resolution, pixel perfect render can take hours. In this department, Spline is like magic. You always get a full quality render every time you edit and all this, without the cost of performance.\nReal time collaboration\nFigma really popularized real-time collaboration in the browser. Ever since, we\u2019ve seen that feature in design tools like Sketch, Framer and now it\u2019s available in Spline. In a team environment, this is a crucial feature that saves a lot of time and helps the feedback process.\nExport Code\nWhen you create an asset in Spline, you can customize the Frame size, interaction options, and performance before exporting to code in HTML, Webflow or React. What\u2019s even cooler is the ability to directly export code in CodeSandbox. This makes it super easy to set up your site, your libraries and deployment with a few clicks.\nCodeSandbox Project: https://codesandbox.io/s/daccord-r1ul0z?file=/src/App.js\n\nFigma Template\nDesigning a landing page with a 3D asset requires some planning in Figma. Also, we will recreate the D\u2019accord UI in 3D using Spline. It is necessary to download the template to follow each step.\n\nDownload Spline\nYou can download Spline for Mac or Windows. You can also use it directly in the browser which is convenient on the go and on devices like the iPad.\nLibrary\nWhen you first start using Spline, you have access to a number of high-quality files that you can open, inspect and edit. Many of these beautiful 3D assets are also taught from scratch in their  YouTube channel.\nSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fspline-react%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=4b752cb9-4cfb-4402-ab4f-125ee0d36068",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": [
+    "Meet Spline",
+    "This Course",
+    "Getting Started",
+    "Interactions",
+    "Rendering",
+    "Real time collaboration",
+    "Export Code",
+    "Figma Template",
+    "Download Spline",
+    "Library",
+    "Downloads",
+    "Rate and discuss this lesson",
+    "Build from this lesson",
+    "Test this lesson"
+   ]
   },
   {
    "n": 2,
@@ -16,7 +33,9 @@
    "url": "https://designcode.io/courses/spline/spline-3d",
    "text": "Course moduleRecreate UI to 3D in SplineUse Spline to turn your 2D UI in Figma to 3D with layers and camera perspectiveWhen you design a layout in 2D, your options for presentation are limited by the X and Y axis. Recreating your UI layers in 3D give a lot of freedom to pan and rotate to create a perspective that\u2019s unique. This is effective for both animation and experimentation because if you try to do perspective transform in Figma or CSS, you\u2019ll realize that it\u2019s not flexible once you\u2019re set on an angle. Spline makes this task a breeze.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fspline-3d%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=bc62d9e3-ee4d-4df0-8578-4f18606c557e",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 3,
@@ -25,7 +44,9 @@
    "url": "https://designcode.io/courses/spline/spline-blob",
    "text": "Course moduleCreate a 3D Blob in SplineUse a Sphere with a Displace material to create a 3D blob with gradientTo create a 3D blob in Spline, you can draw a sphere first and use the Displace material. The cool thing about Spline properties is that you can animate them easily.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fspline-blob%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=6da6e860-c485-4e23-8a52-7a7ff4051562",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 4,
@@ -34,7 +55,9 @@
    "url": "https://designcode.io/courses/spline/spline-animations",
    "text": "Course module3D Animations and Interactions in SplineUse states to create start animations and mouse hover interactions for your 3D canvas3D animation is traditionally difficult to compose and don\u2019t allow interactions or UI prototyping. Spline makes this process approachable and lets you create beautiful interactive experiences by adding states and events like mouse over, scroll wheel and keyboard shortcuts.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fspline-animations%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=b25edefe-8168-47dd-b980-a03a98d3a5dd",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 5,
@@ -43,7 +66,9 @@
    "url": "https://designcode.io/courses/spline/spline-lighting-shadows",
    "text": "Course moduleLighting and Shadows in SplineLearn about Lambert and Soft Shadows and add animation to the blobsIn this section, we\u2019re going to apply turn on the lighting and use Lambert to receive shadows. Also, we\u2019ll use the new soft shadows to have more control over the blur and quality.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fspline-lighting-shadows%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=d87d4838-8603-465f-9bdd-446d75f58dbf",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 6,
@@ -52,7 +77,9 @@
    "url": "https://designcode.io/courses/spline/spline-export",
    "text": "Course moduleExport to WebExport your interactive 3D asset from Spline to CodeSandbox using ReactJS and the Styled Component LibraryInteractive 3D objects are typically impossible to implement on a site without significant coding using a framework like ThreeJS. With Spline, no coding is required and you can embed your interactive 3D element on any HTML site that accepts an iframe. Furthermore, thanks to their ReactJS library, you can have far more control over the implementation.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fspline-export%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=6fd2406a-c9fd-42fd-8012-e92e21b48bf3",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 7,
@@ -61,7 +88,9 @@
    "url": "https://designcode.io/courses/spline/spline-custom-fonts",
    "text": "Course moduleCustom Fonts and FlexboxInstall Google Fonts with CodeSandbox and learn how to use Flexbox with gapsAnother thing that we want to do is to install custom fonts. It's called Spline Sans and that's quite fitting. We're going to use this Spline Sans Mono for the title and Spline Sans for the body text. Then we\u2019ll create the text content using a Flexbox.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fspline-custom-fonts%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=90d0dc38-3d82-4b5b-9e50-bc5a1720bf90",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 8,
@@ -70,7 +99,9 @@
    "url": "https://designcode.io/courses/spline/spline-import",
    "text": "Course moduleImport Images and ButtonsExport SVGs from Figma to use with CodeSandbox and create buttons with transitionsIn this section, we\u2019ll learn how to export image assets that can be used in CodeSandbox. We\u2019ll create the buttons with transitions and build the rest of the layout components.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fspline-import%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=65a46fd1-9fd3-4861-9b05-dd649880b6cf",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 9,
@@ -79,7 +110,9 @@
    "url": "https://designcode.io/courses/spline/spline-adaptive-layout",
    "text": "Course moduleAdaptive LayoutUse Media Queries to adapt the layout for devices sizes and use CSS transform to scale the 3D assetIn this final section, we\u2019re going to use media queries to make the layout responsive. As the browser resizes, we\u2019ll use CSS transform to scale the 3D asset.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fspline-adaptive-layout%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=e5553b6f-9025-4a66-a83e-7ef60dac859a",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   }
  ]
 }

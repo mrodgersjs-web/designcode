@@ -7,7 +7,14 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-searchable",
    "text": "Free LessonSearchable  Create a search field with filter and customizations using the searchable modifier12 minSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate20000 commentsLoading...Loading discussion...HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-searchable%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=9ae678e7-5042-4a46-9b9f-635e49181c00",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": [
+    "Downloads",
+    "Rate and discuss this lesson",
+    "Build from this lesson",
+    "Test this lesson"
+   ]
   },
   {
    "n": 2,
@@ -16,7 +23,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-search-suggestions",
    "text": "Course moduleSearch SuggestionsAdd search suggestions with completion and custom styling to the searchable modifierWhen the search field is active, we can also suggest search terms. Additionally, searchCompletion will allow you to replace the search text when tapping a suggestion.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-search-suggestions%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=afb48554-578d-44ca-b8c2-c1e15d6a02b6",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 3,
@@ -25,7 +34,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-modal-sheet",
    "text": "Course moduleModal Sheet in a LoopShow a modal sheet presentation from a List by passing the index valueIn this section, we\u2019ll learn how to present a modal using the sheet modifier inside an array. In order to achieve that, we need to get the index value during the loop and pass that index value to the Course View.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-modal-sheet%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=60c26f85-96bc-4887-9578-2f46afe34cc4",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 4,
@@ -34,7 +45,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-custom-modal",
    "text": "Course moduleCustom Modal and Button StyleLearn about the new Button Style, tint and controlSize and start creating modals with custom stylesBy default, buttons in SwiftUI are only texts with a tint. In iOS 15, you can customize the style to bordered and borderedProminent to get a more traditional button look with paddings that scale to the controlSize modifier.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-custom-modal%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=0b918041-6a89-4734-96e1-5d43f616d976",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 5,
@@ -43,7 +56,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-custom-button",
    "text": "Course moduleCustom Button StyleCreate your own ButtonStyle modifier and customize the paddings and corner radius using the control sizeJust like the preset button styles like bordered, you can set a completely custom button style by using the same modifiers like buttonStyle and controlSize. Furthermore, the label can be customized outside of the custom button style.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-custom-button%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=6838b59c-424a-47c6-9cb6-cb902a100202",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 6,
@@ -52,7 +67,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-rich-text-markdown",
    "text": "Course moduleRich Text with MarkdownMake your text bold, italic and learn to add links & combine multiple text stylesMarkdown is a text format that is widely used in text editors, blogs, documentations and in-app rich content. SwiftUI supports the basic text styles such as bold, italic, strikethrough, monospaced and even links. Please note that titles, images and other styles are not supported at the moment.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-rich-text-markdown%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=15275c0f-241a-41d2-a8c4-94b48df80133",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 7,
@@ -61,7 +78,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-custom-input-style",
    "text": "Course moduleCustom Input StyleCreate a text field and secure field with customizations and a reusable styleWhen you use the same input styles multiple times, it\u2019s a generally a good idea to create a reusable View Modifier. In this session, we\u2019ll learn how to apply the glass style and configure the text and secure fields.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-custom-input-style%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=4ce35884-01a5-43ac-9b90-e73ba82c1310",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 8,
@@ -70,7 +89,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-animated-focus-states",
    "text": "Course moduleAnimated Focus StatesDetect when a field is focused and apply effects and animationsSwiftUI has a neat way to determine which input field is being focused. Using that focus state, we can perform animations during state changes.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-animated-focus-states%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=5341549c-cd18-46a1-bf50-13c1a293401f",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 9,
@@ -79,7 +100,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-field-circle-animation",
    "text": "Course moduleField Circle AnimationUse GeometryReader to detect the Y position of a text field and update using PreferenceKeySo far, the fields\u2019 Y positions are hard-coded. To make it adaptive, we\u2019ll detect their position using GeometryReader. In this session, we\u2019ll animate the circle\u2019s position and color.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-field-circle-animation%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=83d2bd2a-d74e-4b54-a067-c3bb26e7f1cc",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 10,
@@ -88,7 +111,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-multiple-modals",
    "text": "Course moduleManage Multiple ModalsOrganize your custom modals in a file and switch between them using Observable ObjectThere are many modals that can share the same template: sign in, sign up, forgot password and success just to name a few. If the template has a lot of code, it\u2019s a good idea to create its own view to manage how they will show.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-multiple-modals%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=a88737fb-3f93-4ce8-aac6-859fd73ac6fe",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 11,
@@ -97,7 +122,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-modal-drag-gesture",
    "text": "Course moduleModal Drag GestureApply a drag gesture to a custom modal using rotation and 3D transformGestures are common on modals in iOS. Previously, we\u2019ve learned how to drag a modal vertically. This time, we\u2019ll take it a step further by allowing both directions and apply rotation during drag.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-modal-drag-gesture%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=c78d2481-ae9e-4f82-91cd-e0630abe1509",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 12,
@@ -106,7 +133,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-dismiss-modal-animation",
    "text": "Course moduleDismiss Modal AnimationAdd onAppear and drag gesture onEnded animations to the custom modalThanks to the ModalView, we can apply the same dismiss mechanism to all modals. In this session, we\u2019re going to make the modal drop on dismiss and apply animations when the view appears.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-dismiss-modal-animation%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=cdb6d09e-faef-4d81-b6e2-4a0727f46a79",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 13,
@@ -115,7 +144,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-modal-drag-asyncimage",
    "text": "Course moduleAsyncImageLoad asynchronous images from a URL and customize the placeholder and phasesWhen you load images from a URL, you often need to make asynchronous calls. Otherwise, your app may have to wait during the call, blocking any interaction. To solve this, asynchronous calls allows you to continue interacting while assets are being loaded. In SwiftUI 3, we can use Async / Await to make the flow simpler. Specific to images, we can use AsyncImage.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-modal-drag-asyncimage%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=86b705f7-37a4-4552-8006-aba7c4d969c8",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 14,
@@ -124,7 +155,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-signin-signout",
    "text": "Course moduleSign in and Sign outCreate a login experience with AppStorage between multiple viewsUsing AppStorage to create a logged state is pretty straightforward. In this session, we\u2019re going to show the appropriate views depending on the isLogged state.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-signin-signout%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=4d113bd2-fbee-4a5d-9b04-9e63966ad485",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 15,
@@ -133,7 +166,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-async-await",
    "text": "Course moduleAsync / AwaitFetch JSON data asynchronously using async / await, URLSession and JSONDecoderAsync / Await lets you write asynchronous functions in a new syntax that is easier to understand. Previously, we were using completion handlers that were heavy and hard to manage. Now, we can mark functions as async and use await to ensure that the next line doesn\u2019t run before we get our data.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-async-await%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=348af1b9-47fd-4d66-814a-6ea4d6b711cb",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 16,
@@ -142,7 +177,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-async-api-list",
    "text": "Course moduleAsync API ListMake an asynchronous API call and fetch JSON list data using ObservableObjectNow that we\u2019ve learned about async / await, we can apply the knowledge by creating a list of data from an API. We\u2019ll use AsyncImage and loop data from an async function.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-async-api-list%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=ef51013f-453a-492a-a524-b8740e28505d",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 17,
@@ -151,7 +188,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-performance-lite-mode",
    "text": "Course modulePerformance and Lite ModeExplore what affects your app\u2019s performance and apply a lite mode toggleAs you make your design stand out more, you may use of many visual and animation techniques. The flip side is that it will inevitably affect the performance of your apps. In this section, we\u2019ll look at the main culprits, how to deal with them and how to create an option that lets users switch between lite and heavy graphics mode.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-performance-lite-mode%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=99ca7dda-4a51-4ada-84fd-b7b3913642e0",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 18,
@@ -160,7 +199,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-custom-progress-view",
    "text": "Course moduleCustom Progress ViewCreate an Apple Watch progress ring using stroke options and trimThere are many ways to show a progress indicator. We can use the built-in ProgressView or we can build out own. A popular one is the Apple Watch ring style which we\u2019ll learn how to build in this session.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-custom-progress-view%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=25902806-32ab-49fa-add4-5f282f8dc0d2",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 19,
@@ -169,7 +210,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-play-button",
    "text": "Course modulePlay ButtonCreate a custom play button with SVG code, stroke and angular gradientIn this session, we\u2019re going to create a big circular play button floating in the middle of screen. It\u2019s going to use a custom vector shape on top of an angular blur background. Additionally, we\u2019re going to create the Explore screen.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-play-button%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=0dc14333-585b-433d-a892-38ef1a4d8da8",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 20,
@@ -178,7 +221,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-dynamic-type-sizes",
    "text": "Course moduleDynamic Type SizesApply a range of font sizes and learn how to use layout priority and size categoryAccessibility has always played a major part in the Apple ecosystem. As you might have noticed, we\u2019ve been consistently using Dynamic Type, system colors and SF Symbols to maximize accessibility. While it\u2019s absolutely recommended to use Dynamic Type, it can generate really big texts at extra large settings and your layout may not be prepared for it.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-dynamic-type-sizes%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=718bae71-6186-4ccf-82b5-be2662842a36",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   },
   {
    "n": 21,
@@ -187,7 +232,9 @@
    "url": "https://designcode.io/courses/swiftui-ios15-part3/swiftui-ios15-part3-accessibility-voiceover",
    "text": "Course moduleAccessibility and VoiceOverTest and fix the voiceover experience using the Accessibility Inspector and apply traits to elementsIn this final session, we\u2019re going to start testing the app with VoiceOver on and apply the best practices for accessibility in term of texts, images, and buttons. We\u2019re also going to complete the Notifications and Library screens.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios15-part3-accessibility-voiceover%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=fb89aa17-9efe-42bf-9d3c-0934be2fa781",
-   "vimeo_url": null
+   "vimeo_url": null,
+   "chapters": [],
+   "sections": []
   }
  ]
 }
