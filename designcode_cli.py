@@ -30,7 +30,7 @@ def _load_lessons(course_slug):
         blob = json.load(fh)
     rows = blob.get(course_slug, blob)
     if isinstance(rows, list):
-        return {r["lesson_slug"]: r.get("text", "") for r in rows}
+        return {r["lesson_slug"]: r for r in rows}
     return rows
 
 
@@ -108,8 +108,13 @@ def cmd_lessons_get(manifest, argv):
         if only and l["lesson_slug"] != only:
             continue
         row = dict(l)
-        if l["lesson_slug"] in texts:
-            row["text"] = texts[l["lesson_slug"]]
+        extra = texts.get(l["lesson_slug"], {})
+        if isinstance(extra, str):
+            extra = {"text": extra}
+        if extra:
+            row["text"] = extra.get("text", "")
+            row["og_image"] = extra.get("og_image") or l.get("og_image")
+            row["vimeo_url"] = extra.get("vimeo_url") or l.get("vimeo_url")
         items.append(row)
     if only and not items:
         print(f"lesson not found: {only} in {rest[2]}", file=sys.stderr)
@@ -250,7 +255,9 @@ def _dispatch(name, args):
         c = _find_course(manifest, args.get("slug", ""))
         if c is None:
             raise LookupError(f"course not found: {args.get('slug')}")
-        return c
+        slim = dict(c)
+        slim["lessons"] = [{k: v for k, v in l.items() if k not in ("og_image", "vimeo_url")} for l in c["lessons"]]
+        return slim
     if name == "designcode_lessons_get":
         c = _find_course(manifest, args.get("slug", ""))
         if c is None:
@@ -261,7 +268,12 @@ def _dispatch(name, args):
             if args.get("lesson") and l["lesson_slug"] != args["lesson"]:
                 continue
             row = dict(l)
-            row["text"] = texts.get(l["lesson_slug"])
+            extra = texts.get(l["lesson_slug"], {})
+            if isinstance(extra, str):
+                extra = {"text": extra}
+            row["text"] = extra.get("text")
+            row["og_image"] = extra.get("og_image") or l.get("og_image")
+            row["vimeo_url"] = extra.get("vimeo_url") or l.get("vimeo_url")
             items.append(row)
         if args.get("lesson") and not items:
             raise LookupError(f"lesson not found: {args.get('lesson')}")
@@ -307,7 +319,11 @@ def cmd_mcp(_manifest, _argv):
         elif method == "tools/call":
             try:
                 payload = _dispatch(params.get("name"), params.get("arguments") or {})
-                print(json.dumps(_mcp_result(req_id, {"content": _tool_payload(payload), "isError": False})), flush=True)
+                print(json.dumps(_mcp_result(req_id, {
+                    "content": _tool_payload(payload),
+                    "structuredContent": payload,
+                    "isError": False,
+                })), flush=True)
             except LookupError as exc:
                 print(json.dumps(_mcp_result(req_id, {"content": _tool_payload({"error": str(exc)}), "isError": True})), flush=True)
             except Exception as exc:  # noqa: BLE001

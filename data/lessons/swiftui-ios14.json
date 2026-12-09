@@ -5,140 +5,180 @@
    "lesson_slug": "swiftui2-course",
    "title": "Build a SwiftUI app for iOS 14",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-course",
-   "text": "Free LessonBuild a SwiftUI app for iOS 14Build a multi-platform app for iOS, iPadOS and Big Sur11 minMultiplatform app\nFor the first time, you can build entire apps using SwiftUI only. In Xcode 12, you can now create multi-platform apps with minimal code changes. SwiftUI will automatically translate the navigation, fonts, forms and controls to its respective platform. For example, a sidebar will look differently on the Mac versus the iPad, while using exactly the same code. Dynamic type will adjust for the appropriate platform language, readability and information density.\n\nWhat you'll build\nIn this course, we'll build an app from scratch focusing on the new techniques in iOS 14. We'll use the Sidebar and Tab bar navigation pattern, which translates well to all platforms and give you the power to adapt for any type of content. Also, we'll use Lazy Grids to make the layout adaptive to all devices and we'll learn the new Matched Geometry Effect to create beautiful transitions between screens without the complexity. This is a real app that will be launched to the App Store in September. All the source files and designs are shared so you can use this as a template to build your own app.\n\nRequirements\nDeveloping for iOS 14 requires a Mac with Catalina and Xcode 12. It is recommended that you upgrade to Big Sur in order to build for macOS using SwiftUI. You can still follow the iOS parts, which is the main focus of this course. However, some steps and code specific to the macOS app may not work.\nIf you've never touched SwiftUI before, it is recommended to take my SwiftUI for iOS 13 course beforehands as it will go more in-depth with the basics. Beginners can take this course, but minimum experience with HTML and CSS (or coding equivalent) recommended.\nLazy Grid Layout\nOne of the biggest upgrades is the new Lazy Grid in SwiftUI. Not only does it make your layout completely adaptive to every screen size, it'll lazy load the content for better performance. Lazy grids can be spread vertically or horizontally and can be both flexible and adaptive (similar to auto-fit in CSS Grid).\n\nMatched Geometry Effect\nWith this new technique, you can create beautiful transitions between two different views. Shared elements will animate smoothly from one screen to another. This makes animations much more manageable and allows you to create beautiful app experiences without adding complexity.\nSidebar\nThe sidebar is now a standard for iPadOS and macOS. It makes your app significantly easier to navigate, maximizing the use of the screen's real estate. Apps like Mail with deep, multi-level content can hugely benefit from this pattern since you can have a supplementary menu.\n\nWidgets\nWidgets allow you to place interesting contents of your app in your users' Home screen, if they so choose. Implementing a simple widget in SwiftUI is very straightforward and you can separate the resources for it. Additionally, there are 3 formats: small, medium and large, and you can update the content based on the time of the day.\nInstall Xcode 12\nFor Big Sur, Xcode has made significant changes to its toolbar and visual editing tools such as the Previews and the Inspector. The built-in documentations for SwiftUI has improved significantly. In order to follow this course, you will need to download Xcode 12 beta 2 or newer.\nInstall SF Symbols\nApple introduced SF Symbols 2 this year with almost a thousand more icons and multi-color icons. All these icons can be used for all of Apple's platforms for free and effortlessly in SwiftUI.\n\nDownload SF Fonts\nIf you're designing for iOS, it is essential to download the SF Fonts from Apple. There are 4 fonts:\n\nSF Pro for iOS, iPadOS and tvOS\nSF Compact for watchOS\nSF Mono (optional) for code highlighting\nNew York for a serif typeface\n\nFigma Template (optional)\nAs I was building this app, I created a Figma template out of necessity for the App Icon for both iOS and macOS. Also, I'm sharing the design files so you can check how I made the user interfaces.\n\nCreate a Multi-Platform app\nWe'll create a Multiplatform app, which allows you to build for macOS, iPadOS and iOS using the same codebase. The files and folders and neatly organized so that you can easily separate the resources for each platform.\n\nMore resources to learn SwiftUI\n\nYou can watch SwiftUI WWDC videos using the Developer app from Apple.\nDownload the Fruta app to explore and learn how Apple made their sample app using the new techniques introduced in WWDC 2020.\nSwiftUI by example by Paul Hudson is an excellent place to find short tutorials on key techniques for SwiftUI.\nJordan Singer from Recreate shares a lot of source code for popular apps recreated in SwiftUI.\nSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+   "text": "Free LessonBuild a SwiftUI app for iOS 14Build a multi-platform app for iOS, iPadOS and Big Sur11 minMultiplatform app\nFor the first time, you can build entire apps using SwiftUI only. In Xcode 12, you can now create multi-platform apps with minimal code changes. SwiftUI will automatically translate the navigation, fonts, forms and controls to its respective platform. For example, a sidebar will look differently on the Mac versus the iPad, while using exactly the same code. Dynamic type will adjust for the appropriate platform language, readability and information density.\n\nWhat you'll build\nIn this course, we'll build an app from scratch focusing on the new techniques in iOS 14. We'll use the Sidebar and Tab bar navigation pattern, which translates well to all platforms and give you the power to adapt for any type of content. Also, we'll use Lazy Grids to make the layout adaptive to all devices and we'll learn the new Matched Geometry Effect to create beautiful transitions between screens without the complexity. This is a real app that will be launched to the App Store in September. All the source files and designs are shared so you can use this as a template to build your own app.\n\nRequirements\nDeveloping for iOS 14 requires a Mac with Catalina and Xcode 12. It is recommended that you upgrade to Big Sur in order to build for macOS using SwiftUI. You can still follow the iOS parts, which is the main focus of this course. However, some steps and code specific to the macOS app may not work.\nIf you've never touched SwiftUI before, it is recommended to take my SwiftUI for iOS 13 course beforehands as it will go more in-depth with the basics. Beginners can take this course, but minimum experience with HTML and CSS (or coding equivalent) recommended.\nLazy Grid Layout\nOne of the biggest upgrades is the new Lazy Grid in SwiftUI. Not only does it make your layout completely adaptive to every screen size, it'll lazy load the content for better performance. Lazy grids can be spread vertically or horizontally and can be both flexible and adaptive (similar to auto-fit in CSS Grid).\n\nMatched Geometry Effect\nWith this new technique, you can create beautiful transitions between two different views. Shared elements will animate smoothly from one screen to another. This makes animations much more manageable and allows you to create beautiful app experiences without adding complexity.\nSidebar\nThe sidebar is now a standard for iPadOS and macOS. It makes your app significantly easier to navigate, maximizing the use of the screen's real estate. Apps like Mail with deep, multi-level content can hugely benefit from this pattern since you can have a supplementary menu.\n\nWidgets\nWidgets allow you to place interesting contents of your app in your users' Home screen, if they so choose. Implementing a simple widget in SwiftUI is very straightforward and you can separate the resources for it. Additionally, there are 3 formats: small, medium and large, and you can update the content based on the time of the day.\nInstall Xcode 12\nFor Big Sur, Xcode has made significant changes to its toolbar and visual editing tools such as the Previews and the Inspector. The built-in documentations for SwiftUI has improved significantly. In order to follow this course, you will need to download Xcode 12 beta 2 or newer.\nInstall SF Symbols\nApple introduced SF Symbols 2 this year with almost a thousand more icons and multi-color icons. All these icons can be used for all of Apple's platforms for free and effortlessly in SwiftUI.\n\nDownload SF Fonts\nIf you're designing for iOS, it is essential to download the SF Fonts from Apple. There are 4 fonts:\n\nSF Pro for iOS, iPadOS and tvOS\nSF Compact for watchOS\nSF Mono (optional) for code highlighting\nNew York for a serif typeface\n\nFigma Template (optional)\nAs I was building this app, I created a Figma template out of necessity for the App Icon for both iOS and macOS. Also, I'm sharing the design files so you can check how I made the user interfaces.\n\nCreate a Multi-Platform app\nWe'll create a Multiplatform app, which allows you to build for macOS, iPadOS and iOS using the same codebase. The files and folders and neatly organized so that you can easily separate the resources for each platform.\n\nMore resources to learn SwiftUI\n\nYou can watch SwiftUI WWDC videos using the Developer app from Apple.\nDownload the Fruta app to explore and learn how Apple made their sample app using the new techniques introduced in WWDC 2020.\nSwiftUI by example by Paul Hudson is an excellent place to find short tutorials on key techniques for SwiftUI.\nJordan Singer from Recreate shares a lot of source code for popular apps recreated in SwiftUI.\nSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-course%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=236d6944-b28f-42d8-bf19-6d8b8a651999",
+   "vimeo_url": null
   },
   {
    "n": 2,
    "lesson_slug": "swiftui2-swiftui-visual-editor",
    "title": "SwiftUI Visual Editor",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-swiftui-visual-editor",
-   "text": "Course moduleSwiftUI Visual EditorLearn Xcode 12's new visual editing and inspector toolsIn this section, you'll learn how to use the visual editor. Instead of making changes via code, we'll be using the Inspector to customize the elements. You'll also learn how to duplicate the preview and change it according to your preference."
+   "text": "Course moduleSwiftUI Visual EditorLearn Xcode 12's new visual editing and inspector toolsIn this section, you'll learn how to use the visual editor. Instead of making changes via code, we'll be using the Inspector to customize the elements. You'll also learn how to duplicate the preview and change it according to your preference.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-swiftui-visual-editor%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=3fcad7a2-2a59-4a41-a71d-417f5d87b459",
+   "vimeo_url": null
   },
   {
    "n": 3,
    "lesson_slug": "swiftui2-sf-symbols-and-list-styles",
    "title": "SF Symbols and List Styles",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-sf-symbols-and-list-styles",
-   "text": "Course moduleSF Symbols and List StylesUsing SF Symbols 2 and the new list styles in iOS 14In this section, you'll learn how to work with SF Symbols. We'll be adding multicolor icons to our app, it is a new icon category introduced by Apple with SF Symbols 2. In addition to this, we'll also be adding a list layout."
+   "text": "Course moduleSF Symbols and List StylesUsing SF Symbols 2 and the new list styles in iOS 14In this section, you'll learn how to work with SF Symbols. We'll be adding multicolor icons to our app, it is a new icon category introduced by Apple with SF Symbols 2. In addition to this, we'll also be adding a list layout.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-sf-symbols-and-list-styles%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=e3a3e99b-b6f0-44e5-b17f-abf9579e1b47",
+   "vimeo_url": null
   },
   {
    "n": 4,
    "lesson_slug": "swiftui2-sidebar-and-label",
    "title": "Sidebar and Label",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-sidebar-and-label",
-   "text": "Course moduleSidebar and LabelSetting up a sidebar navigation for iOS 14 and macOSWith SwiftUI, you can easily add a sidebar that shows up with a tap. This is done with the help of NavigationView. The items inside NavigationView act as links."
+   "text": "Course moduleSidebar and LabelSetting up a sidebar navigation for iOS 14 and macOSWith SwiftUI, you can easily add a sidebar that shows up with a tap. This is done with the help of NavigationView. The items inside NavigationView act as links.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-sidebar-and-label%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=4cfb9dd6-fc39-41f1-be24-283e555791eb",
+   "vimeo_url": null
   },
   {
    "n": 5,
    "lesson_slug": "swiftui2-build-for-macos-big-sur",
    "title": "Build for macOS Big Sur",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-build-for-macos-big-sur",
-   "text": "Course moduleBuild for macOS Big SurPlatform conditions and sidebar layout for macOS Big Sur appThe sidebar looks good on iOS, to ensure that it'd also work well on macOS, we'll need Big Sur. In this section, we'll configure the app in such a way that it works just as well in macOS. This will be done by adding platform conditions. This allows one to show, hide or cusotmize elements based on the OS."
+   "text": "Course moduleBuild for macOS Big SurPlatform conditions and sidebar layout for macOS Big Sur appThe sidebar looks good on iOS, to ensure that it'd also work well on macOS, we'll need Big Sur. In this section, we'll configure the app in such a way that it works just as well in macOS. This will be done by adding platform conditions. This allows one to show, hide or cusotmize elements based on the OS.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-build-for-macos-big-sur%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=6b079209-024d-42c7-9deb-85d28740da0d",
+   "vimeo_url": null
   },
   {
    "n": 6,
    "lesson_slug": "swiftui2-toolbar-organizing",
    "title": "Toolbar and Organizing",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-toolbar-organizing",
-   "text": "Course moduleToolbar and OrganizingCross-platform buttons and content for navigation, status and actionsThe toolbar modifier in SwiftUI allows you to place bar button items anywhere in the top or bottom space. It can be placed inside a NavigationView and can contain multiple ToolbarItems."
+   "text": "Course moduleToolbar and OrganizingCross-platform buttons and content for navigation, status and actionsThe toolbar modifier in SwiftUI allows you to place bar button items anywhere in the top or bottom space. It can be placed inside a NavigationView and can contain multiple ToolbarItems.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-toolbar-organizing%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=432e29da-2206-4551-8a17-6b38cf1b5e8b",
+   "vimeo_url": null
   },
   {
    "n": 7,
    "lesson_slug": "swiftui2-show-view-and-transitions",
    "title": "Show View and Transitions",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-show-view-and-transitions",
-   "text": "Course moduleShow View and TransitionsHow to transition between views using preset animationsWith the addition of the sidebar as well as the toolbar, we're now ready to add in more content. In this section, we'll add in state and a transition animation to the card for when it is displayed on the full screen."
+   "text": "Course moduleShow View and TransitionsHow to transition between views using preset animationsWith the addition of the sidebar as well as the toolbar, we're now ready to add in more content. In this section, we'll add in state and a transition animation to the card for when it is displayed on the full screen.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-show-view-and-transitions%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=24f30c2c-25dd-46f6-95d1-e7b0b10a9b4a",
+   "vimeo_url": null
   },
   {
    "n": 8,
    "lesson_slug": "swiftui2-matched-geometry-effect",
    "title": "Matched Geometry Effect",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-matched-geometry-effect",
-   "text": "Course moduleMatched Geometry EffectMagically transition between views matching similar elementsWith iOS 14, we now have access to the matchedGeomteryEffect modifier. It's useful when you want to animate shared elements between two views. Primarily, it takes two parameters - an id and a namespace."
+   "text": "Course moduleMatched Geometry EffectMagically transition between views matching similar elementsWith iOS 14, we now have access to the matchedGeomteryEffect modifier. It's useful when you want to animate shared elements between two views. Primarily, it takes two parameters - an id and a namespace.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-matched-geometry-effect%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=c744975c-039e-455e-84af-20d6ee578dbe",
+   "vimeo_url": null
   },
   {
    "n": 9,
    "lesson_slug": "swiftui2-delay-and-asymmetric-transition",
    "title": "Delay and Asymmetric Transition",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-delay-and-asymmetric-transition",
-   "text": "Course moduleDelay and Asymmetric TransitionInsertion and Removal transition between viewsSwiftUI provides us the ability to specify one transition when the view is added and then another when the view is removed. This is achieved with the help of the asymmetric modifier. In this section, we'll learn how to add an asymmetric transition. Furthermore, we'll also add in a delay transition."
+   "text": "Course moduleDelay and Asymmetric TransitionInsertion and Removal transition between viewsSwiftUI provides us the ability to specify one transition when the view is added and then another when the view is removed. This is achieved with the help of the asymmetric modifier. In this section, we'll learn how to add an asymmetric transition. Furthermore, we'll also add in a delay transition.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-delay-and-asymmetric-transition%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=c6542d57-4565-4ae7-954d-648148799be6",
+   "vimeo_url": null
   },
   {
    "n": 10,
    "lesson_slug": "swiftui2-matched-cards-and-static-data",
    "title": "Matched Cards and Static Data",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-matched-cards-and-static-data",
-   "text": "Course moduleMatched Cards and Static DataTagging multiple elements with Matched Geometry EffectsUntil now, we have been manually passing in the data. This is not very efficient as we've to manually do everything if we want to update the data. To resolve this, we'll create a data model and then add some data to it. This will also allow us to have a more dynamic app."
+   "text": "Course moduleMatched Cards and Static DataTagging multiple elements with Matched Geometry EffectsUntil now, we have been manually passing in the data. This is not very efficient as we've to manually do everything if we want to update the data. To resolve this, we'll create a data model and then add some data to it. This will also allow us to have a more dynamic app.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-matched-cards-and-static-data%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=36a7c8ad-4937-46ab-abd5-9e433512ff61",
+   "vimeo_url": null
   },
   {
    "n": 11,
    "lesson_slug": "swiftui2-selection-state-and-disabled",
    "title": "Selection State and Disabled",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-selection-state-and-disabled",
-   "text": "Course moduleSelection State and DisabledHow to create unique card animations with changeable statesNow, that we've added more cards to our layout, the next step is to learn how to apply the transition animation to every card separately. To achieve this, we'll add in state and set up some conditions."
+   "text": "Course moduleSelection State and DisabledHow to create unique card animations with changeable statesNow, that we've added more cards to our layout, the next step is to learn how to apply the transition animation to every card separately. To achieve this, we'll add in state and set up some conditions.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-selection-state-and-disabled%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=4d4276bd-12c3-4e43-aa1e-3a85d91bc10e",
+   "vimeo_url": null
   },
   {
    "n": 12,
    "lesson_slug": "swiftui2-lazy-grid-layout",
    "title": "Lazy Grid Layout",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-lazy-grid-layout",
-   "text": "Course moduleLazy Grid LayoutWorking with iOS 14 grid layout with adaptive, fixed and repeating columns and rowsWith iOS 14, we can now add easily adaptable grid layouts. SwiftUI grids provide two different options - LazyVGrid and LazyHGrid. The former allows you to create a container that grows vertically while the latter allows you to create one that grows horizontally."
+   "text": "Course moduleLazy Grid LayoutWorking with iOS 14 grid layout with adaptive, fixed and repeating columns and rowsWith iOS 14, we can now add easily adaptable grid layouts. SwiftUI grids provide two different options - LazyVGrid and LazyHGrid. The former allows you to create a container that grows vertically while the latter allows you to create one that grows horizontally.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-lazy-grid-layout%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=f0b0d97c-58c6-4475-b9c3-094976ef21c9",
+   "vimeo_url": null
   },
   {
    "n": 13,
    "lesson_slug": "swiftui2-matched-container-and-zindex",
    "title": "Matched Container and zIndex",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-matched-container-and-zindex",
-   "text": "Course moduleMatched Container and zIndexCreate a transition with a card container using multiple idsSince, we added the Lazy Grid in the last section, it has caused a few issues. In this section, we'll work on fixing the said issues by using modifiers such as the zIndex and the matchedGeometryEffect modifier. Additionally, we'll also be creating a close button."
+   "text": "Course moduleMatched Container and zIndexCreate a transition with a card container using multiple idsSince, we added the Lazy Grid in the last section, it has caused a few issues. In this section, we'll work on fixing the said issues by using modifiers such as the zIndex and the matchedGeometryEffect modifier. Additionally, we'll also be creating a close button.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-matched-container-and-zindex%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=055d08d3-b7d2-4f77-9456-07333daf22da",
+   "vimeo_url": null
   },
   {
    "n": 14,
    "lesson_slug": "swiftui2-passing-namespace",
    "title": "Passing Namespace",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-passing-namespace",
-   "text": "Course modulePassing NamespaceCreate a separate file for your full-screen view and pass the namespace IDSwiftUI gives us access to a number of different property wrappers. Each of these wrappers provide a certain functionality. In this section, we'll focus on @Namespace. This will allows us to pass the namespace between views so that we can ensure that the full screen view is separate from the CoursesView file."
+   "text": "Course modulePassing NamespaceCreate a separate file for your full-screen view and pass the namespace IDSwiftUI gives us access to a number of different property wrappers. Each of these wrappers provide a certain functionality. In this section, we'll focus on @Namespace. This will allows us to pass the namespace between views so that we can ensure that the full screen view is separate from the CoursesView file.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-passing-namespace%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=0231f557-0ee8-4741-a76f-f962d1d89783",
+   "vimeo_url": null
   },
   {
    "n": 15,
    "lesson_slug": "swiftui2-visual-effect-blur-for-macos",
    "title": "Visual Effect Blur for macOS",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-visual-effect-blur-for-macos",
-   "text": "Course moduleVisual Effect Blur for macOSAdding a background blur that works for iOS and macOS Big SurIn this section, we'll first set a minimum width for the container. Then, we'll work towards adding a background blur effect for both macOS and iOS using platform conditions."
+   "text": "Course moduleVisual Effect Blur for macOSAdding a background blur that works for iOS and macOS Big SurIn this section, we'll first set a minimum width for the container. Then, we'll work towards adding a background blur effect for both macOS and iOS using platform conditions.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-visual-effect-blur-for-macos%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=40e0e77b-af5a-4eb9-826c-90449e0e4367",
+   "vimeo_url": null
   },
   {
    "n": 16,
    "lesson_slug": "swiftui2-size-class-and-tab-bar",
    "title": "Size Class and Tab Bar",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-size-class-and-tab-bar",
-   "text": "Course moduleSize Class and Tab BarSetting the Tab Bar for iPhone versus Sidebar for iPadSize classes allow us to create adaptable layouts that look great irrespective of the screen size or orientation. There are two of these - regular and compact. You can define different size class combinations, depending on the screen size or the device."
+   "text": "Course moduleSize Class and Tab BarSetting the Tab Bar for iPhone versus Sidebar for iPadSize classes allow us to create adaptable layouts that look great irrespective of the screen size or orientation. There are two of these - regular and compact. You can define different size class combinations, depending on the screen size or the device.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-size-class-and-tab-bar%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=f9134a4e-af0a-41e7-90dc-158a02250a38",
+   "vimeo_url": null
   },
   {
    "n": 17,
    "lesson_slug": "swiftui2-navigation-link-and-modal",
    "title": "Navigation Link and Modal",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-navigation-link-and-modal",
-   "text": "Course moduleNavigation Link and ModalPresent your content using Navigation View and Modal with a dismiss behaviorNow, that we've added all the sections, let's add in a deeper navigation. Currently, tapping on the section leads us nowhere. So, in this section, we'll create a modal presentation that will open up when a user taps on a particular section."
+   "text": "Course moduleNavigation Link and ModalPresent your content using Navigation View and Modal with a dismiss behaviorNow, that we've added all the sections, let's add in a deeper navigation. Currently, tapping on the section leads us nowhere. So, in this section, we'll create a modal presentation that will open up when a user taps on a particular section.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-navigation-link-and-modal%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=8e2c674b-b380-454e-9463-bdf694fd9e4f",
+   "vimeo_url": null
   },
   {
    "n": 18,
    "lesson_slug": "swiftui2-animating-above-navigation",
    "title": "Animating Above Navigation",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-animating-above-navigation",
-   "text": "Course moduleAnimating Above NavigationAnimate your content above the Navigation Bar and Tab BarIn this section, we'll work on making sure that the modal animation takes place above the tab bar as well as the sidebar. This means that the modal will also open up above the navbar, rendering the custom title unnecessary."
+   "text": "Course moduleAnimating Above NavigationAnimate your content above the Navigation Bar and Tab BarIn this section, we'll work on making sure that the modal animation takes place above the tab bar as well as the sidebar. This means that the modal will also open up above the navbar, rendering the custom title unnecessary.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-animating-above-navigation%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=7c4a18fc-44c4-41be-abc5-aa346ce3e125",
+   "vimeo_url": null
   },
   {
    "n": 19,
    "lesson_slug": "swiftui2-library-content-and-modifiers",
    "title": "Library Content and Modifiers",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-library-content-and-modifiers",
-   "text": "Course moduleLibrary Content and ModifiersAdd reusable components and modifiers to the Library menuSwiftUI allows adding views and modifiers to the library. This makes it easy to reuse a view. When a view or a modifier is added to the library, you can easily access it via the insert menu and add it to your code file by clicking on it."
+   "text": "Course moduleLibrary Content and ModifiersAdd reusable components and modifiers to the Library menuSwiftUI allows adding views and modifiers to the library. This makes it easy to reuse a view. When a view or a modifier is added to the library, you can easily access it via the insert menu and add it to your code file by clicking on it.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-library-content-and-modifiers%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=d708a440-09f2-4932-8670-4d7f13afcf16",
+   "vimeo_url": null
   },
   {
    "n": 20,
    "lesson_slug": "swiftui2-create-a-widget",
    "title": "Create a Widget",
    "url": "https://designcode.io/courses/swiftui-ios14/swiftui2-create-a-widget",
-   "text": "Course moduleCreate a WidgetSet up your family of widgets for iOS 14Now, that we've finished creating our app, it's time to build a widget that a user can add to their home screen. This makes the app content easily accessible."
+   "text": "Course moduleCreate a WidgetSet up your family of widgets for iOS 14Now, that we've finished creating our app, it's time to build a widget that a user can add to their home screen. This makes the app content easily accessible.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-create-a-widget%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=fd5ee76c-7d7d-4ff2-ad62-32565a11609c",
+   "vimeo_url": null
   }
  ]
 }

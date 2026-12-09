@@ -5,140 +5,180 @@
    "lesson_slug": "swiftui3-neumorphic-buttons",
    "title": "Neumorphic Buttons",
    "url": "https://designcode.io/courses/swiftui3/swiftui3-neumorphic-buttons",
-   "text": "Free LessonNeumorphic ButtonsCreate inner shadows with background color layers17 minGetting Started\nWelcome to the third part! Before we get started, please make sure to download the source files. We've also added new assets for this part. Now, let's get started by logging in to our app. Then, head over to XCode and create a new SwiftUI View file called Buttons.\n\nText\nReplace the value of Text with 'Buttons'. We'll add a few modifiers to the newly created button. Since, neumorphic buttons are known for their complex use of drop shadows in a 45 degrees angle. We'll add a white shadow to the top left, and another shadow to the bottom right.\nSWIFT1Text(\"Button\")2\t\t.font(.system(size: 20, weight: .semibold, design: .rounded))3\t\t.frame(width: 200, height: 60)4\t\t.background(Color.white)5\t\t.clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))6\t\t.shadow(color: Color(#colorLiteral(red: 0.7608050108, green: 0.8164883852, blue: 0.9259157777, alpha: 1)), radius: 20, x: 20, y: 20)7\t\t.shadow(color: Color(#colorLiteral(red: 1, green: 1, blue: 1, alpha: 1)), radius: 20, x: -20, y: -20)\n\nVStack\nHere, we'll embed the Text and then add modifiers to it.\nSWIFT1VStack {2\t\t// Text3}4.frame(maxWidth: .infinity, maxHeight: .infinity)5.background(Color(#colorLiteral(red: 0.8980392157, green: 0.9333333333, blue: 1, alpha: 1)))6.edgesIgnoringSafeArea(.all)\n\nRounded Corners\nTo make the button corners appear rounded, let's add the clipShape modifier to Text. Right after the background modifier in Text, add:\nSWIFT1.clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))\n\nInner Shadow\nThere are several ways to create inner shadows in SwiftUI. One of the ways is to create multiple shapes and apply a blur effect on the top ones. You can also add some padding to make sure that the layers underneath are visible. Lastly, we'll be using a linear gradient as well. Under the background modifier in Text, add:\nSWIFT1.background(2    ZStack {3        Color(#colorLiteral(red: 0.7608050108, green: 0.8164883852, blue: 0.9259157777, alpha: 1))4 5        RoundedRectangle(cornerRadius: 16, style: .continuous)6            .foregroundColor(.white)7            .blur(radius: 4)8            .offset(x: -8, y: -8)9 10        RoundedRectangle(cornerRadius: 16, style: .continuous)11            .fill(12                LinearGradient(gradient: Gradient(colors: [Color(#colorLiteral(red: 0.9019607843, green: 0.9294117647, blue: 0.9882352941, alpha: 1)), Color.white]), startPoint: .topLeading, endPoint: .bottomTrailing)13\t\t        )14            .padding(2)15            .blur(radius: 2)16    }17)\nSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+   "text": "Free LessonNeumorphic ButtonsCreate inner shadows with background color layers17 minGetting Started\nWelcome to the third part! Before we get started, please make sure to download the source files. We've also added new assets for this part. Now, let's get started by logging in to our app. Then, head over to XCode and create a new SwiftUI View file called Buttons.\n\nText\nReplace the value of Text with 'Buttons'. We'll add a few modifiers to the newly created button. Since, neumorphic buttons are known for their complex use of drop shadows in a 45 degrees angle. We'll add a white shadow to the top left, and another shadow to the bottom right.\nSWIFT1Text(\"Button\")2\t\t.font(.system(size: 20, weight: .semibold, design: .rounded))3\t\t.frame(width: 200, height: 60)4\t\t.background(Color.white)5\t\t.clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))6\t\t.shadow(color: Color(#colorLiteral(red: 0.7608050108, green: 0.8164883852, blue: 0.9259157777, alpha: 1)), radius: 20, x: 20, y: 20)7\t\t.shadow(color: Color(#colorLiteral(red: 1, green: 1, blue: 1, alpha: 1)), radius: 20, x: -20, y: -20)\n\nVStack\nHere, we'll embed the Text and then add modifiers to it.\nSWIFT1VStack {2\t\t// Text3}4.frame(maxWidth: .infinity, maxHeight: .infinity)5.background(Color(#colorLiteral(red: 0.8980392157, green: 0.9333333333, blue: 1, alpha: 1)))6.edgesIgnoringSafeArea(.all)\n\nRounded Corners\nTo make the button corners appear rounded, let's add the clipShape modifier to Text. Right after the background modifier in Text, add:\nSWIFT1.clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))\n\nInner Shadow\nThere are several ways to create inner shadows in SwiftUI. One of the ways is to create multiple shapes and apply a blur effect on the top ones. You can also add some padding to make sure that the layers underneath are visible. Lastly, we'll be using a linear gradient as well. Under the background modifier in Text, add:\nSWIFT1.background(2    ZStack {3        Color(#colorLiteral(red: 0.7608050108, green: 0.8164883852, blue: 0.9259157777, alpha: 1))4 5        RoundedRectangle(cornerRadius: 16, style: .continuous)6            .foregroundColor(.white)7            .blur(radius: 4)8            .offset(x: -8, y: -8)9 10        RoundedRectangle(cornerRadius: 16, style: .continuous)11            .fill(12                LinearGradient(gradient: Gradient(colors: [Color(#colorLiteral(red: 0.9019607843, green: 0.9294117647, blue: 0.9882352941, alpha: 1)), Color.white]), startPoint: .topLeading, endPoint: .bottomTrailing)13\t\t        )14            .padding(2)15            .blur(radius: 2)16    }17)\nSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui3-neumorphic-buttons%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=514d489e-096f-4c22-acb1-cd616cd43ed5",
+   "vimeo_url": null
   },
   {
    "n": 2,
    "lesson_slug": "swiftui3-long-press-gesture",
    "title": "Long Press Gesture",
    "url": "https://designcode.io/courses/swiftui3/swiftui3-long-press-gesture",
-   "text": "Course moduleLong Press GestureDetect a long press gesture and animate a buttonNow that we have a button, we can add a Long Press gesture and detect both the short and long taps. With a delay of 0.1 second, you can reverse the animation back, giving an awesome tactile effect. With the long press, we can do a full animated switch of the button."
+   "text": "Course moduleLong Press GestureDetect a long press gesture and animate a buttonNow that we have a button, we can add a Long Press gesture and detect both the short and long taps. With a delay of 0.1 second, you can reverse the animation back, giving an awesome tactile effect. With the long press, we can do a full animated switch of the button.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui3-long-press-gesture%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=da71db35-a8fd-42a7-911a-be2923514ada",
+   "vimeo_url": null
   },
   {
    "n": 3,
    "lesson_slug": "swiftui3-cicle-button-animation",
    "title": "Circle Button Animation",
    "url": "https://designcode.io/courses/swiftui3/swiftui3-cicle-button-animation",
-   "text": "Course moduleCircle Button AnimationCreate an icon animation and apply inner shadows using strokesThere are different ways to create inner shadows. Previously, we used multiple layers with blur. This time, we'll use a shape stroke and apply a clear color, plus a drop shadow to create the inner shadows."
+   "text": "Course moduleCircle Button AnimationCreate an icon animation and apply inner shadows using strokesThere are different ways to create inner shadows. Previously, we used multiple layers with blur. This time, we'll use a shape stroke and apply a clear color, plus a drop shadow to create the inner shadows.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui3-cicle-button-animation%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=30b4f19b-877a-4e9b-a173-19b45cceb986",
+   "vimeo_url": null
   },
   {
    "n": 4,
    "lesson_slug": "swiftui3-tap-progress-animation",
    "title": "Tap Progress Animation",
    "url": "https://designcode.io/courses/swiftui3/swiftui3-tap-progress-animation",
-   "text": "Course moduleTap Progress AnimationCreate an animation based on the duration of the long press gestureThe Long Press gesture gives you another event called .updating, which which auto release when you're no longer pressing. This allows us to create a progress animation depending on how long we're pressing."
+   "text": "Course moduleTap Progress AnimationCreate an animation based on the duration of the long press gestureThe Long Press gesture gives you another event called .updating, which which auto release when you're no longer pressing. This allows us to create a progress animation depending on how long we're pressing.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui3-tap-progress-animation%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=4abba42f-7d4b-4665-9d7e-61a98c0b15c8",
+   "vimeo_url": null
   },
   {
    "n": 5,
    "lesson_slug": "swiftui3-haptic-feedback",
    "title": "Haptic Feedback",
    "url": "https://designcode.io/courses/swiftui3/swiftui3-haptic-feedback",
-   "text": "Course moduleHaptic FeedbackApply different strengths of haptic feedback to your interactionsHaptic feedback has become a standard in iOS. It's present in most interactions such as buttons, context menus and face ID. In SwiftUI, it's pretty straightfoward to create a haptic feedback, allowing you to use presets such as error and success, and also different strenghts to single pulses."
+   "text": "Course moduleHaptic FeedbackApply different strengths of haptic feedback to your interactionsHaptic feedback has become a standard in iOS. It's present in most interactions such as buttons, context menus and face ID. In SwiftUI, it's pretty straightfoward to create a haptic feedback, allowing you to use presets such as error and success, and also different strenghts to single pulses.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui3-haptic-feedback%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=60c99712-a356-4c47-a1a2-2037ad9420de",
+   "vimeo_url": null
   },
   {
    "n": 6,
    "lesson_slug": "swiftui3-login-and-variable-font-size",
    "title": "Login and Variable Font Size",
    "url": "https://designcode.io/courses/swiftui3/swiftui3-login-and-variable-font-size",
-   "text": "Course moduleLogin and Variable Font SizeCreate a basic login layout and apply font size based on widthThis is the start of a long series of videos that will teach you how to create a login screen from the ground up. We'll cover many topics such as variable font size, text fields, keyboard interactions, alerts, Firebase authentification, Lottie files and persistent data."
+   "text": "Course moduleLogin and Variable Font SizeCreate a basic login layout and apply font size based on widthThis is the start of a long series of videos that will teach you how to create a login screen from the ground up. We'll cover many topics such as variable font size, text fields, keyboard interactions, alerts, Firebase authentification, Lottie files and persistent data.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui3-login-and-variable-font-size%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=133239cd-1c3d-4782-9572-41be1fa04708",
+   "vimeo_url": null
   },
   {
    "n": 7,
    "lesson_slug": "swiftui3-3d-parallax-and-looping-animation",
    "title": "3D Parallax and Looping Animation",
    "url": "https://designcode.io/courses/swiftui3/swiftui3-3d-parallax-and-looping-animation",
-   "text": "Course module3D Parallax and Looping AnimationCreate a 3D parallax effect based on the drag positionWith the background cover done, let's create a looping rotation animation and add a 3D parallax effect using gestures by setting the drag position directly to the rotation3DEffect's axis."
+   "text": "Course module3D Parallax and Looping AnimationCreate a 3D parallax effect based on the drag positionWith the background cover done, let's create a looping rotation animation and add a 3D parallax effect using gestures by setting the drag position directly to the rotation3DEffect's axis.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui3-3d-parallax-and-looping-animation%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=4098b1ca-de48-41f0-b67c-b8819b154319",
+   "vimeo_url": null
   },
   {
    "n": 8,
    "lesson_slug": "textfield-and-password",
    "title": "TextField and Password",
    "url": "https://designcode.io/courses/swiftui3/textfield-and-password",
-   "text": "Course moduleTextField and PasswordCreate a form with an email textfield and password securefield## Getting Started In this section, we'll learn how to create a form using text fields for email and password. Make sure the LoginView.swift file is open in the editor and let's get started!"
+   "text": "Course moduleTextField and PasswordCreate a form with an email textfield and password securefield## Getting Started In this section, we'll learn how to create a form using text fields for email and password. Make sure the LoginView.swift file is open in the editor and let's get started!",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Ftextfield-and-password%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=a8a814e2-9a3d-4a93-958c-07788ae980b0",
+   "vimeo_url": null
   },
   {
    "n": 9,
    "lesson_slug": "keyboard-and-alerts",
    "title": "Keyboard and Alerts",
    "url": "https://designcode.io/courses/swiftui3/keyboard-and-alerts",
-   "text": "Course moduleKeyboard and AlertsLearn to center the screen and show alerts for your form## Getting Started In this section, we'll take care of keyboard interactions. - Firstly, head over to SceneDelegate and set the value of contentView to: `swift let contentView = LoginView() ` - Go back to LoginView.swift, press Cmd + R to run the simulator and let's get started!"
+   "text": "Course moduleKeyboard and AlertsLearn to center the screen and show alerts for your form## Getting Started In this section, we'll take care of keyboard interactions. - Firstly, head over to SceneDelegate and set the value of contentView to: `swift let contentView = LoginView() ` - Go back to LoginView.swift, press Cmd + R to run the simulator and let's get started!",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fkeyboard-and-alerts%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=1ee5243e-4822-404b-b36f-f579498acc4f",
+   "vimeo_url": null
   },
   {
    "n": 10,
    "lesson_slug": "lottie-loading-animation",
    "title": "Lottie Loading Animation",
    "url": "https://designcode.io/courses/swiftui3/lottie-loading-animation",
-   "text": "Course moduleLottie Loading AnimationAdd animated assets to your SwiftUI app## Getting Started In this section, we'll learn how to implement animated assets in a Lottie format. Open the Assets folder you downloaded, drag the two files in the Lottie folder and drop them next to the Assets Catalog. Make sure that you've checked the items appearing in the modal."
+   "text": "Course moduleLottie Loading AnimationAdd animated assets to your SwiftUI app## Getting Started In this section, we'll learn how to implement animated assets in a Lottie format. Open the Assets folder you downloaded, drag the two files in the Lottie folder and drop them next to the Assets Catalog. Make sure that you've checked the items appearing in the modal.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Flottie-loading-animation%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=78e93055-1bf1-424f-9611-57e6ebd99278",
+   "vimeo_url": null
   },
   {
    "n": 11,
    "lesson_slug": "success-sequence-animation",
    "title": "Success Sequence Animation",
    "url": "https://designcode.io/courses/swiftui3/success-sequence-animation",
-   "text": "Course moduleSuccess Sequence AnimationCreate an animated post-login screen with Lottie assets## Getting Started Let's start by creating a new file. Right-click on LoadingView and then New File. Select SwiftUI View and name it SuccessView."
+   "text": "Course moduleSuccess Sequence AnimationCreate an animated post-login screen with Lottie assets## Getting Started Let's start by creating a new file. Right-click on LoadingView and then New File. Select SwiftUI View and name it SuccessView.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fsuccess-sequence-animation%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=9c43a6e9-bc88-4223-b1c3-dc5f514f914d",
+   "vimeo_url": null
   },
   {
    "n": 12,
    "lesson_slug": "login-with-firebase",
    "title": "Login with Firebase",
    "url": "https://designcode.io/courses/swiftui3/login-with-firebase",
-   "text": "Course moduleLogin with FirebaseImplement Firebase Auth and Cocoapods to your SwiftUI project## Getting Started In this section, we'll learn how to implement Firebase with SwiftUI. Head over to Firebase and login with your Google account. Let's start off with creating a Firebase project. Additionally, here's the link to a step-by-step guide for installing Firebase."
+   "text": "Course moduleLogin with FirebaseImplement Firebase Auth and Cocoapods to your SwiftUI project## Getting Started In this section, we'll learn how to implement Firebase with SwiftUI. Head over to Firebase and login with your Google account. Let's start off with creating a Firebase project. Additionally, here's the link to a step-by-step guide for installing Firebase.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Flogin-with-firebase%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=0ee76183-dbbb-4e40-9688-baa6fc7a250d",
+   "vimeo_url": null
   },
   {
    "n": 13,
    "lesson_slug": "login-environment-object",
    "title": "Login Environment Object",
    "url": "https://designcode.io/courses/swiftui3/login-environment-object",
-   "text": "Course moduleLogin Environment ObjectSave user states on an app level and build a full login experience## Getting Started Let's start off by creating a new file. Right-click on LoginView and then New File. Select SwiftUI View and name it UserStore. In here, we'll store the environment objects."
+   "text": "Course moduleLogin Environment ObjectSave user states on an app level and build a full login experience## Getting Started Let's start off by creating a new file. Right-click on LoginView and then New File. Select SwiftUI View and name it UserStore. In here, we'll store the environment objects.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Flogin-environment-object%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=516ec2e1-8d09-4f3a-a4b2-0eda8eade805",
+   "vimeo_url": null
   },
   {
    "n": 14,
    "lesson_slug": "persistent-login-with-userdefaults",
    "title": "Persistent Login with UserDefaults",
    "url": "https://designcode.io/courses/swiftui3/persistent-login-with-userdefaults",
-   "text": "Course modulePersistent Login with UserDefaultsMake users logged even after they close the app## Getting Started In this section, we'll learn about user defaults. Let's get started by heading over to XCode and opening UserStore.swift."
+   "text": "Course modulePersistent Login with UserDefaultsMake users logged even after they close the app## Getting Started In this section, we'll learn about user defaults. Let's get started by heading over to XCode and opening UserStore.swift.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fpersistent-login-with-userdefaults%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=50422a1a-d929-4819-893d-7a4d7bbfe4c2",
+   "vimeo_url": null
   },
   {
    "n": 15,
    "lesson_slug": "adapting-for-ipad",
    "title": "Adapting for iPad",
    "url": "https://designcode.io/courses/swiftui3/adapting-for-ipad",
-   "text": "Course moduleAdapting for iPadMaking your layout work for larger screens, iPhone SE and Slide OverAs we've covered multiple screens and interactions, we should look at how it's adapting to the bigger screens like the iPad Pro and the smaller screens such as the iPhone SE. In this section, we're going to learn how to deal with GeometryReader for screen size and how to fix various layout issues for screen orientation change and iPad's Slide Over."
+   "text": "Course moduleAdapting for iPadMaking your layout work for larger screens, iPhone SE and Slide OverAs we've covered multiple screens and interactions, we should look at how it's adapting to the bigger screens like the iPad Pro and the smaller screens such as the iPhone SE. In this section, we're going to learn how to deal with GeometryReader for screen size and how to fix various layout issues for screen orientation change and iPad's Slide Over.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fadapting-for-ipad%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=9e006384-8c5b-4e9e-a863-6f405b5bb424",
+   "vimeo_url": null
   },
   {
    "n": 16,
    "lesson_slug": "environment-size-class",
    "title": "Environment Size Class",
    "url": "https://designcode.io/courses/swiftui3/environment-size-class",
-   "text": "Course moduleEnvironment Size ClassApply styles based on groups of screen sizes## Getting Started We'll start with CourseList. Head over to CourseListView.swift and resume the preview. Now, let's get started!"
+   "text": "Course moduleEnvironment Size ClassApply styles based on groups of screen sizes## Getting Started We'll start with CourseList. Head over to CourseListView.swift and resume the preview. Now, let's get started!",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fenvironment-size-class%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=75593106-e4ec-41c3-b5b0-4cc8adeb1a34",
+   "vimeo_url": null
   },
   {
    "n": 17,
    "lesson_slug": "fixing-the-ui-and-animation",
    "title": "Fixing the UI and Animation",
    "url": "https://designcode.io/courses/swiftui3/fixing-the-ui-and-animation",
-   "text": "Course moduleFixing the UI and AnimationAdapting for multiple screens and fixing the animation for Safe Area and ScrollView## Downloads To follow this course, you'll need to download the source files so that you can compare your progress against mine. In the package, you'll find the design files, the final app and an Xcode project for each section of the course."
+   "text": "Course moduleFixing the UI and AnimationAdapting for multiple screens and fixing the animation for Safe Area and ScrollView## Downloads To follow this course, you'll need to download the source files so that you can compare your progress against mine. In the package, you'll find the design files, the final app and an Xcode project for each section of the course.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Ffixing-the-ui-and-animation%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=1fdb6072-0d90-4ed3-b812-1f61332f767e",
+   "vimeo_url": null
   },
   {
    "n": 18,
    "lesson_slug": "tabbar-below-views",
    "title": "TabBar Below Views",
    "url": "https://designcode.io/courses/swiftui3/tabbar-below-views",
-   "text": "Course moduleTabBar Below ViewsShowing content and modals on top of the Tab Bar## Getting Started The preview isn't working because of the environment object, let's fix this first. - Comment out iPhone 8 as the preview device - Add the environment object as follows: `swift TabBar().environmentObject(UserStore()) - Comment out the safe area modifier on TabView swift // TabView // .edgesIgnoringSafeArea(.top) ## Content on Tab Bar In this step, we'll fix the issue of tab bar being on top of the content view. To do so, head over to Home.swift. Embed HomeView in TabView and then, do the following: swift ZStack { // Background TabView { HomeView().tabItem { Image(systemName: \"play.circle.fill\") Text(\"Home\") } } // Modals } Note: Since, we aren't using the tab bar for this app, you can comment out the TabView as well as the tabItem. ## Cards Now, let's bring all the cards and animation from CourseList.swift to the home screen. - First, head over to SceneDelegate.swift and change the value of contentView to: swift let contentView = Home() - Go to CourseList.swift and copy the whole forEach loop. Head to HomeView.swift, remove SectionView and paste the copied code in its place instead swift // Replace SectionView(...) before Spacer() by this ForEach(self.store.courses.indices, id: \\.self) { index in GeometryReader { geometry in CourseView( show: self.$store.courses[index].show, course: self.store.courses[index], active: self.$active, index: index, activeIndex: self.$activeIndex, activeView: self.$activeView, bounds: bounds ) .offset(y: self.store.courses[index].show ? -geometry.frame(in: .global).minY : 0) .opacity(self.activeIndex != index && self.active ? 0 : 1) .scaleEffect(self.activeIndex != index && self.active ? 0.5 : 1) .offset(x: self.activeIndex != index && self.active ? bounds.size.width : 0) } .frame(height: self.horizontalSizeClass == .regular ? 80 : 280) .frame(maxWidth: self.store.courses[index].show ? 712 : getCardWidth(bounds: bounds)) .zIndex(self.store.courses[index].show ? 1 : 0) } ## Variables We also need to make sure that we move all the variables. Head to CourseList.swift and copy all the variables at the top. Now, go to HomeView and paste the variables right after the binding variable. swift //Binding viewState @ObservedObject var store = CourseStore() @State var active = false @State var activeIndex = -1 @State var activeView = CGSize.zero @Environment(\\.horizontalSizeClass) var horizontalSizeClass ## Layout Issues Next, let's fix some layout issues. In HomeView.swift, do the following: - Scroll to the forEach loop and embed it in a VStack swift VStack(spacing: 30) { // ForEach } - Add an offset modifier to the VStack swift // Title HStack .offset(y: -60) // VStack .offset(y: -60) - Next, apply the blur effect modifier to the following: swift // Watching HStack // Watch Rings ScrollView // Horizontal Cards ScrollView // Courses HStack .blur(radius: self.active ? 20 : 0) - Lastly, add the padding modifier to the VStack swift // VStack .padding(.bottom, 300) ## Colors Finally, we want to make sure that the background color of the cards is randomized. Head over to CourseStore.swift and here, do the following: - Create a variable in the CourseStore class swift var index = 0 - At the bottom of the loop, add in: swift // Within loop, at the end index = index + 1 - Then , change the value of colors to: swift color: colors[index] `"
+   "text": "Course moduleTabBar Below ViewsShowing content and modals on top of the Tab Bar## Getting Started The preview isn't working because of the environment object, let's fix this first. - Comment out iPhone 8 as the preview device - Add the environment object as follows: `swift TabBar().environmentObject(UserStore()) - Comment out the safe area modifier on TabView swift // TabView // .edgesIgnoringSafeArea(.top) ## Content on Tab Bar In this step, we'll fix the issue of tab bar being on top of the content view. To do so, head over to Home.swift. Embed HomeView in TabView and then, do the following: swift ZStack { // Background TabView { HomeView().tabItem { Image(systemName: \"play.circle.fill\") Text(\"Home\") } } // Modals } Note: Since, we aren't using the tab bar for this app, you can comment out the TabView as well as the tabItem. ## Cards Now, let's bring all the cards and animation from CourseList.swift to the home screen. - First, head over to SceneDelegate.swift and change the value of contentView to: swift let contentView = Home() - Go to CourseList.swift and copy the whole forEach loop. Head to HomeView.swift, remove SectionView and paste the copied code in its place instead swift // Replace SectionView(...) before Spacer() by this ForEach(self.store.courses.indices, id: \\.self) { index in GeometryReader { geometry in CourseView( show: self.$store.courses[index].show, course: self.store.courses[index], active: self.$active, index: index, activeIndex: self.$activeIndex, activeView: self.$activeView, bounds: bounds ) .offset(y: self.store.courses[index].show ? -geometry.frame(in: .global).minY : 0) .opacity(self.activeIndex != index && self.active ? 0 : 1) .scaleEffect(self.activeIndex != index && self.active ? 0.5 : 1) .offset(x: self.activeIndex != index && self.active ? bounds.size.width : 0) } .frame(height: self.horizontalSizeClass == .regular ? 80 : 280) .frame(maxWidth: self.store.courses[index].show ? 712 : getCardWidth(bounds: bounds)) .zIndex(self.store.courses[index].show ? 1 : 0) } ## Variables We also need to make sure that we move all the variables. Head to CourseList.swift and copy all the variables at the top. Now, go to HomeView and paste the variables right after the binding variable. swift //Binding viewState @ObservedObject var store = CourseStore() @State var active = false @State var activeIndex = -1 @State var activeView = CGSize.zero @Environment(\\.horizontalSizeClass) var horizontalSizeClass ## Layout Issues Next, let's fix some layout issues. In HomeView.swift, do the following: - Scroll to the forEach loop and embed it in a VStack swift VStack(spacing: 30) { // ForEach } - Add an offset modifier to the VStack swift // Title HStack .offset(y: -60) // VStack .offset(y: -60) - Next, apply the blur effect modifier to the following: swift // Watching HStack // Watch Rings ScrollView // Horizontal Cards ScrollView // Courses HStack .blur(radius: self.active ? 20 : 0) - Lastly, add the padding modifier to the VStack swift // VStack .padding(.bottom, 300) ## Colors Finally, we want to make sure that the background color of the cards is randomized. Head over to CourseStore.swift and here, do the following: - Create a variable in the CourseStore class swift var index = 0 - At the bottom of the loop, add in: swift // Within loop, at the end index = index + 1 - Then , change the value of colors to: swift color: colors[index] `",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Ftabbar-below-views%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=340f93f1-77a1-4f3d-99fc-b3b6fad92505",
+   "vimeo_url": null
   },
   {
    "n": 19,
    "lesson_slug": "scrollable-card-content",
    "title": "Scrollable Card Content",
    "url": "https://designcode.io/courses/swiftui3/scrollable-card-content",
-   "text": "Course moduleScrollable Card ContentMake the animated cards UI content scrollable## Getting Started Let's start by heading over to CourseList.swift and scrolling down to CourseView. Uncomment the lines in the show conditional statement. Although this makes the animation not work properly, it does in turn make the content scrollable."
+   "text": "Course moduleScrollable Card ContentMake the animated cards UI content scrollable## Getting Started Let's start by heading over to CourseList.swift and scrolling down to CourseView. Uncomment the lines in the show conditional statement. Although this makes the animation not work properly, it does in turn make the content scrollable.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fscrollable-card-content%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=dd38a391-e3ee-4d9c-9f71-46f51b8871de",
+   "vimeo_url": null
   },
   {
    "n": 20,
    "lesson_slug": "submit-to-the-app-store",
    "title": "Submit to the App Store",
    "url": "https://designcode.io/courses/swiftui3/submit-to-the-app-store",
-   "text": "Course moduleSubmit to the App StoreStep-by-step guide for publishing your app to the App Store## Getting Started Firstly, here's the link to Apple's guide for app submissions. Now, you can disable the preview by going to the top-right where it says 'Adjust editor options' and uncheck 'canvas'. Next, open the simulator and select the iPad Pro 11 inch as the device."
+   "text": "Course moduleSubmit to the App StoreStep-by-step guide for publishing your app to the App Store## Getting Started Firstly, here's the link to Apple's guide for app submissions. Now, you can disable the preview by going to the top-right where it says 'Adjust editor options' and uncheck 'canvas'. Next, open the simulator and select the iPad Pro 11 inch as the device.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fsubmit-to-the-app-store%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=ff4c5864-cd12-44fd-834d-4d488a63b1b4",
+   "vimeo_url": null
   }
  ]
 }

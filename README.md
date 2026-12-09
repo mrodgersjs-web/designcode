@@ -50,8 +50,8 @@ Direct client config (stdio):
 ```
 bin/designcode            executable shim
 designcode_cli.py         CLI + MCP server (single file, stdlib)
-data/courses.json         manifest: 35 courses, full lesson outlines (602 KB)
-data/lessons/<slug>.json  per-course lesson notes text
+data/courses.json         manifest: 35 courses, full lesson outlines (443 KB)
+data/lessons/<slug>.json  per-course lesson notes text + og_image/vimeo_url
 data/catalog_all.json     all 99 designcode.io courses (metadata only)
 skills/<slug>/SKILL.md    per-course routing skill
 skills/index.json         slug -> title/source_url/instructor/topics

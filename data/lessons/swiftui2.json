@@ -5,140 +5,180 @@
    "lesson_slug": "swiftui2-ring-progress-circle",
    "title": "Ring Progress Circle",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-ring-progress-circle",
-   "text": "Free LessonRing Progress CircleCreate an Apple Watch-like using trim, stroke and rotation13 minGetting Started\nBefore we start off with this one, we strongly suggest that you take Part 1 of this course. Additionally, please make sure to cross-check your code files against the source files that are provided to remain up-to-date.\nCreating New File\nIn the downloaded assets, you'll find a starting template for each section of this course. Now, right click on ContentView.swift and create a new file by choosing SwiftUI View. Name the file RingView and then click on Create.\n\nCircle Stroke\nLet's start off with adding a Circle and then using the Stroke modifier to set the border options.\nSWIFT1Circle()2\t\t.trim(from: 0.2, to: 1)3\t\t.stroke(4\t\t\t\tLinearGradient(gradient: Gradient(colors: [Color(#colorLiteral(red: 0.2588235438, green: 0.7568627596, blue: 0.9686274529, alpha: 1)), Color(#colorLiteral(red: 0.5568627715, green: 0.3529411852, blue: 0.9686274529, alpha: 1))]), startPoint: .topTrailing, endPoint: .bottomLeading), 5\t\t\t\tstyle: StrokeStyle(lineWidth: 5, lineCap: .round)6\t\t)7\t\t.frame(width: 44, height: 44)\n\nRotation Effects\nTo set the circle progress to start from the top middle, we'll be applying rotate and symmetry using 3D rotation as follows:\nSWIFT1.rotationEffect(Angle(degrees: 90))2.rotation3DEffect(Angle(degrees: 180), axis: (x: 1, y: 0, z: 0))\n\nShadow\nLet's add a colored shadow right after the frame modifier.\nSWIFT1.shadow(color: Color(#colorLiteral(red: 0.5568627715, green: 0.3529411852, blue: 0.9686274529, alpha: 1)).opacity(0.3), radius: 3, x: 0, y: 3)\n\nZStack\nSince, we'll be adding another circle in the next step, let's embed the existing one in a ZStack so we can stack the two circles on top of the each other.\nSWIFT1ZStack {2 3\t\t// Circle4}\n\nBackground Circle\nThe background circle is a full circle without any trimming. In ZStack, add in:\nSWIFT1Circle()2    .stroke(Color.black.opacity(0.1), style: StrokeStyle(lineWidth: 5))3    .frame(width: 44, height: 44)\n\nText\nLastly, let's add a text element on top and style it. This text element is the progress percentage.\nSWIFT1ZStack {2\t\t// Background Circle3\t\t// Circle4    Text(\"82%\")5        .font(.subheadline)6        .fontWeight(.bold)7}\nSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+   "text": "Free LessonRing Progress CircleCreate an Apple Watch-like using trim, stroke and rotation13 minGetting Started\nBefore we start off with this one, we strongly suggest that you take Part 1 of this course. Additionally, please make sure to cross-check your code files against the source files that are provided to remain up-to-date.\nCreating New File\nIn the downloaded assets, you'll find a starting template for each section of this course. Now, right click on ContentView.swift and create a new file by choosing SwiftUI View. Name the file RingView and then click on Create.\n\nCircle Stroke\nLet's start off with adding a Circle and then using the Stroke modifier to set the border options.\nSWIFT1Circle()2\t\t.trim(from: 0.2, to: 1)3\t\t.stroke(4\t\t\t\tLinearGradient(gradient: Gradient(colors: [Color(#colorLiteral(red: 0.2588235438, green: 0.7568627596, blue: 0.9686274529, alpha: 1)), Color(#colorLiteral(red: 0.5568627715, green: 0.3529411852, blue: 0.9686274529, alpha: 1))]), startPoint: .topTrailing, endPoint: .bottomLeading), 5\t\t\t\tstyle: StrokeStyle(lineWidth: 5, lineCap: .round)6\t\t)7\t\t.frame(width: 44, height: 44)\n\nRotation Effects\nTo set the circle progress to start from the top middle, we'll be applying rotate and symmetry using 3D rotation as follows:\nSWIFT1.rotationEffect(Angle(degrees: 90))2.rotation3DEffect(Angle(degrees: 180), axis: (x: 1, y: 0, z: 0))\n\nShadow\nLet's add a colored shadow right after the frame modifier.\nSWIFT1.shadow(color: Color(#colorLiteral(red: 0.5568627715, green: 0.3529411852, blue: 0.9686274529, alpha: 1)).opacity(0.3), radius: 3, x: 0, y: 3)\n\nZStack\nSince, we'll be adding another circle in the next step, let's embed the existing one in a ZStack so we can stack the two circles on top of the each other.\nSWIFT1ZStack {2 3\t\t// Circle4}\n\nBackground Circle\nThe background circle is a full circle without any trimming. In ZStack, add in:\nSWIFT1Circle()2    .stroke(Color.black.opacity(0.1), style: StrokeStyle(lineWidth: 5))3    .frame(width: 44, height: 44)\n\nText\nLastly, let's add a text element on top and style it. This text element is the progress percentage.\nSWIFT1ZStack {2\t\t// Background Circle3\t\t// Circle4    Text(\"82%\")5        .font(.subheadline)6        .fontWeight(.bold)7}\nSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-ring-progress-circle%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=5cd0352c-c518-4647-910b-80ffc9a48f01",
+   "vimeo_url": null
   },
   {
    "n": 2,
    "lesson_slug": "swiftui2-ring-component-and-formula",
    "title": "Ring Component and Formula",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-ring-component-and-formula",
-   "text": "Course moduleRing Component and FormulaCreate a customizable and animated Ring SubviewIn this section, we'll learn how to create a fairly complex component with a lot of customizations. We're going to apply some formula to our values for the multiplier and progress percentage."
+   "text": "Course moduleRing Component and FormulaCreate a customizable and animated Ring SubviewIn this section, we'll learn how to create a fairly complex component with a lot of customizations. We're going to apply some formula to our values for the multiplier and progress percentage.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-ring-component-and-formula%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=8bb9ee4e-fe57-497c-a042-e91f344b4e43",
+   "vimeo_url": null
   },
   {
    "n": 3,
    "lesson_slug": "swiftui2-ring-animation",
    "title": "Ring Animation",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-ring-animation",
-   "text": "Course moduleRing AnimationImplement and bind the Ring component with animationNow that we have a fully customizable component, we'll learn how to animate the ring UI. Also, we'll learn how to implement and reuse the RingView component."
+   "text": "Course moduleRing AnimationImplement and bind the Ring component with animationNow that we have a fully customizable component, we'll learn how to animate the ring UI. Also, we'll learn how to implement and reuse the RingView component.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-ring-animation%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=2b7caad7-75fa-4494-a23e-72e21833be7f",
+   "vimeo_url": null
   },
   {
    "n": 4,
    "lesson_slug": "swiftui2-custom-fonts-and-modifiers",
    "title": "Custom Fonts and Modifiers",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-custom-fonts-and-modifiers",
-   "text": "Course moduleCustom Fonts and ModifiersReuse custom modifiers and import your own fonts to Xcode.Just like CSS Style guides, you can create custom modifiers that include multiple modifiers like drop shadows, shapes and fonts. In this section, we'll also learn how to implement a custom font from Google Fonts."
+   "text": "Course moduleCustom Fonts and ModifiersReuse custom modifiers and import your own fonts to Xcode.Just like CSS Style guides, you can create custom modifiers that include multiple modifiers like drop shadows, shapes and fonts. In this section, we'll also learn how to implement a custom font from Google Fonts.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-custom-fonts-and-modifiers%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=0ab3f855-a7e0-4ab9-9a11-970ac00fe80e",
+   "vimeo_url": null
   },
   {
    "n": 5,
    "lesson_slug": "swiftui2-if-show-view-and-transition",
    "title": "If Show View and Transition",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-if-show-view-and-transition",
-   "text": "Course moduleIf Show View and TransitionMake a view appear using an if statement and add an in / out animationIn SwiftUI, there are several ways to show a new View, such as Modal, Tab Bar or by hiding outside the screen. The last option can be taxing on the performance if you have heavy views and background animations. Instead, you should use the If statement. We'll also learn to apply the transition modifier."
+   "text": "Course moduleIf Show View and TransitionMake a view appear using an if statement and add an in / out animationIn SwiftUI, there are several ways to show a new View, such as Modal, Tab Bar or by hiding outside the screen. The last option can be taxing on the performance if you have heavy views and background animations. Instead, you should use the If statement. We'll also learn to apply the transition modifier.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-if-show-view-and-transition%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=2d140233-58be-4274-b4d6-c535575e4abe",
+   "vimeo_url": null
   },
   {
    "n": 6,
    "lesson_slug": "swiftui2-custom-transition",
    "title": "Custom Transition",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-custom-transition",
-   "text": "Course moduleCustom TransitionCreate a fully custom animation to full screen using animation statesIn this section, we'll learn how to create a fully custom transition to full-screen using new layout and animation techniques. This is similar to the UI you'll find in the Today tab in the iOS App Store, but we'll add our own twists to the animations."
+   "text": "Course moduleCustom TransitionCreate a fully custom animation to full screen using animation statesIn this section, we'll learn how to create a fully custom transition to full-screen using new layout and animation techniques. This is similar to the UI you'll find in the Today tab in the iOS App Store, but we'll add our own twists to the animations.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-custom-transition%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=86181914-75fd-499f-936f-70e0d1e47fa0",
+   "vimeo_url": null
   },
   {
    "n": 7,
    "lesson_slug": "swiftui2-stacked-cards-animation",
    "title": "Stacked Cards Animation",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-stacked-cards-animation",
-   "text": "Course moduleStacked Cards AnimationAnimate new content underneath the main cardNow that we have the basic full-screen card animation, we'll animate some new content underneath. Additionally, we'll implement a close button that will dismiss the full view."
+   "text": "Course moduleStacked Cards AnimationAnimate new content underneath the main cardNow that we have the basic full-screen card animation, we'll animate some new content underneath. Additionally, we'll implement a close button that will dismiss the full view.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-stacked-cards-animation%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=a8ce144b-e8c1-4e9c-9966-c6756de3830e",
+   "vimeo_url": null
   },
   {
    "n": 8,
    "lesson_slug": "swiftui2-transition-with-scroll",
    "title": "Transition with Scroll",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-transition-with-scroll",
-   "text": "Course moduleTransition with ScrollDetect the scroll position with GeometryReader and animate the offsetNow that we have a single card transitioning perfectly to full-view, the next challenge is going to add a ScrollView and deal with multiple cards. In this session, we'll learn to use GeometryReader to detect the minY card position within the scroll and animate the offset to fill the top gap for each card."
+   "text": "Course moduleTransition with ScrollDetect the scroll position with GeometryReader and animate the offsetNow that we have a single card transitioning perfectly to full-view, the next challenge is going to add a ScrollView and deal with multiple cards. In this session, we'll learn to use GeometryReader to detect the minY card position within the scroll and animate the offset to fill the top gap for each card.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-transition-with-scroll%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=e26a6255-c771-4881-aaa7-67b248163fe1",
+   "vimeo_url": null
   },
   {
    "n": 9,
    "lesson_slug": "swiftui2-animation-states-array",
    "title": "Animation States Array",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-animation-states-array",
-   "text": "Course moduleAnimation States ArrayGet the state from individual items inside an array by using the indexIn SwiftUI, you can also store states inside an array as well, which allows you to dynamically create items with their own states. In this section, we'll use static data to populate the animated cards and make sure that each card has their own show state."
+   "text": "Course moduleAnimation States ArrayGet the state from individual items inside an array by using the indexIn SwiftUI, you can also store states inside an array as well, which allows you to dynamically create items with their own states. In this section, we'll use static data to populate the animated cards and make sure that each card has their own show state.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-animation-states-array%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=33b4480f-f778-4388-80ec-6a8bd38dd16b",
+   "vimeo_url": null
   },
   {
    "n": 10,
    "lesson_slug": "swiftui2-z-index-and-status-bar",
    "title": "Z Index and Status Bar",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-z-index-and-status-bar",
-   "text": "Course moduleZ Index and Status BarLearn to use the zIndex modifier and animate the backgroundWhen you're dealing with multiple UI elements in a Z Stack, you'll want to be able to control the zIndex value. In this section, we'll learn to animate the zIndex modifier and add a background animation as well as a blur effect."
+   "text": "Course moduleZ Index and Status BarLearn to use the zIndex modifier and animate the backgroundWhen you're dealing with multiple UI elements in a Z Stack, you'll want to be able to control the zIndex value. In this section, we'll learn to animate the zIndex modifier and add a background animation as well as a blur effect.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-z-index-and-status-bar%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=e0ab8914-f3fb-488e-859c-94b3e37b9f36",
+   "vimeo_url": null
   },
   {
    "n": 11,
    "lesson_slug": "swiftui2-passing-index-to-cards",
    "title": "Passing Index to Cards",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-passing-index-to-cards",
-   "text": "Course modulePassing Index to CardsAnimate active and inactive items inside a loop by using the indexTo make our custom transitions even more interesting, we'll learn to target individual cards using an index value. Like this, we can decide to animate the currently active card, as well as the inactive cards in the background."
+   "text": "Course modulePassing Index to CardsAnimate active and inactive items inside a loop by using the indexTo make our custom transitions even more interesting, we'll learn to target individual cards using an index value. Like this, we can decide to animate the currently active card, as well as the inactive cards in the background.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-passing-index-to-cards%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=c31bb08c-1e77-4a85-b319-129d5ff827fb",
+   "vimeo_url": null
   },
   {
    "n": 12,
    "lesson_slug": "swiftui2-dismiss-gesture-with-scale",
    "title": "Dismiss Gesture with Scale",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-dismiss-gesture-with-scale",
-   "text": "Course moduleDismiss Gesture with ScaleAdd scale effect, 3D rotation and Hue to your dismiss gestureLearn how to create a dismiss gesture using Scale Effect, 3D Rotation, Hue Rotation and opacity to create an interesting animation with the Drag Gesture."
+   "text": "Course moduleDismiss Gesture with ScaleAdd scale effect, 3D rotation and Hue to your dismiss gestureLearn how to create a dismiss gesture using Scale Effect, 3D Rotation, Hue Rotation and opacity to create an interesting animation with the Drag Gesture.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-dismiss-gesture-with-scale%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=bf882917-eae2-45a7-a851-24b1022d25be",
+   "vimeo_url": null
   },
   {
    "n": 13,
    "lesson_slug": "swiftui2-dynamic-new-view",
    "title": "Dynamic New View",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-dynamic-new-view",
-   "text": "Course moduleDynamic New ViewAdd a new screen with scrollable content on top of an existing card animationWhen you create a custom transition with a lot of content, you may want to explore having a completely new View that holds richer content with scrolling. In this session, we'll learn how to bring an entirely new view on top of the animated cards."
+   "text": "Course moduleDynamic New ViewAdd a new screen with scrollable content on top of an existing card animationWhen you create a custom transition with a lot of content, you may want to explore having a completely new View that holds richer content with scrolling. In this session, we'll learn how to bring an entirely new view on top of the animated cards.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-dynamic-new-view%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=32e9f2d0-ec2e-4c3d-9979-dafb8356882a",
+   "vimeo_url": null
   },
   {
    "n": 14,
    "lesson_slug": "swiftui2-api-and-json",
    "title": "API and JSON",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-api-and-json",
-   "text": "Course moduleAPI and JSONMake a List UI using API data and use the onAppear modifierPulling data from an API is an extremely useful technique in SwiftUI. In this session, we'll learn how to fetch JSON data from sample posts and populate a List View using the onAppear modifier."
+   "text": "Course moduleAPI and JSONMake a List UI using API data and use the onAppear modifierPulling data from an API is an extremely useful technique in SwiftUI. In this session, we'll learn how to fetch JSON data from sample posts and populate a List View using the onAppear modifier.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-api-and-json%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=be904b84-0661-482b-afe5-814121fb95e4",
+   "vimeo_url": null
   },
   {
    "n": 15,
    "lesson_slug": "swiftui2-api-and-combine",
    "title": "API and Combine",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-api-and-combine",
-   "text": "Course moduleAPI and CombineMake your API data observable with CombineLet's take our API data and make it observable across our entire app so that any change will update all the views using that data."
+   "text": "Course moduleAPI and CombineMake your API data observable with CombineLet's take our API data and make it observable across our entire app so that any change will update all the views using that data.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-api-and-combine%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=78856299-b1c8-4517-bde8-d75368433383",
+   "vimeo_url": null
   },
   {
    "n": 16,
    "lesson_slug": "swiftui2-spm-and-contentful",
    "title": "SPM and Contentful",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-spm-and-contentful",
-   "text": "Course moduleSPM and ContentfulUse the built-in Swift Package Manager and the Contentful library to pull dynamic data from a CMSSwift has a ton of libraries that you can use to power your iOS app. Thankfully, in Xcode 11, you can use the Swift Package Manager without third-party downloads. Using the Contentful library, we'll learn how to create data from a CMS to bring rich and always up-to-date data to our app."
+   "text": "Course moduleSPM and ContentfulUse the built-in Swift Package Manager and the Contentful library to pull dynamic data from a CMSSwift has a ton of libraries that you can use to power your iOS app. Thankfully, in Xcode 11, you can use the Swift Package Manager without third-party downloads. Using the Contentful library, we'll learn how to create data from a CMS to bring rich and always up-to-date data to our app.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-spm-and-contentful%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=de342b28-3edb-4a1d-a567-cf2342a71d33",
+   "vimeo_url": null
   },
   {
    "n": 17,
    "lesson_slug": "swiftui2-contentful-and-combine",
    "title": "Contentful and Combine",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-contentful-and-combine",
-   "text": "Course moduleContentful and CombineConnect your API data from the Contentful CMS to CombineWith the data received from the Contentful library, we'll populate our existing Cards UI. In this section, you'll learn to use API data and make it work with your existing Data model and Data sample. On top of that, we'll make it all work with Combine."
+   "text": "Course moduleContentful and CombineConnect your API data from the Contentful CMS to CombineWith the data received from the Contentful library, we'll populate our existing Cards UI. In this section, you'll learn to use API data and make it work with your existing Data model and Data sample. On top of that, we'll make it all work with Combine.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-contentful-and-combine%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=6cd48fc9-3fcc-4f32-ab35-1a7cab19643b",
+   "vimeo_url": null
   },
   {
    "n": 18,
    "lesson_slug": "swiftui2-url-images",
    "title": "URL Images",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-url-images",
-   "text": "Course moduleURL ImagesLoad images from the web asynchronously using the SDWebImageSwiftUI libraryWhen you start dealing with data from an API, the image content is often a URL. In this session, we'll learn how to load images asynchronously using a Swift Library."
+   "text": "Course moduleURL ImagesLoad images from the web asynchronously using the SDWebImageSwiftUI libraryWhen you start dealing with data from an API, the image content is often a URL. In this session, we'll learn how to load images asynchronously using a Swift Library.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-url-images%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=a090a508-4c8c-4908-a170-1f1d4834712b",
+   "vimeo_url": null
   },
   {
    "n": 19,
    "lesson_slug": "swiftui2-background-blur",
    "title": "Background Blur",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-background-blur",
-   "text": "Course moduleBackground BlurCreate a blurred background for your menu and screensSwiftUI doesn\u2019t come with the background blur yet, so we\u2019ll have to use UIKit for that. Luckily for us, we easily use Swift code for our SwiftUI project. The new blurred layer in iOS 13 is called Material and has new styles that are adapts to both light and dark modes."
+   "text": "Course moduleBackground BlurCreate a blurred background for your menu and screensSwiftUI doesn\u2019t come with the background blur yet, so we\u2019ll have to use UIKit for that. Luckily for us, we easily use Swift code for our SwiftUI project. The new blurred layer in iOS 13 is called Material and has new styles that are adapts to both light and dark modes.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-background-blur%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=372483d1-6974-4c77-9be9-34abbcdd7e28",
+   "vimeo_url": null
   },
   {
    "n": 20,
    "lesson_slug": "swiftui2-dark-mode-and-accessibility",
    "title": "Dark Mode and Accessibility",
    "url": "https://designcode.io/courses/swiftui2/swiftui2-dark-mode-and-accessibility",
-   "text": "Course moduleDark Mode and AccessibilityHow to develop for dark mode and accessibility options in SwiftUIThe biggest update in iOS 13 is a system-wide support for Dark Mode. All of the most used apps by Apple will support it, so users will come to expect this feature in your app. Lucky for us, this is fairly trivial to do in SwiftUI. In this section, we'll learn how to change our Preview to show Dark Mode, how to make the appropriate changes and test on the device with the new Environment Overrides."
+   "text": "Course moduleDark Mode and AccessibilityHow to develop for dark mode and accessibility options in SwiftUIThe biggest update in iOS 13 is a system-wide support for Dark Mode. All of the most used apps by Apple will support it, so users will come to expect this feature in your app. Lucky for us, this is fairly trivial to do in SwiftUI. In this section, we'll learn how to change our Preview to show Dark Mode, how to make the appropriate changes and test on the device with the new Environment Overrides.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui2-dark-mode-and-accessibility%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=cc4aff6a-0ae4-4a7a-b8ef-dd262ceb1147",
+   "vimeo_url": null
   }
  ]
 }

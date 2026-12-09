@@ -5,119 +5,153 @@
    "lesson_slug": "swiftui-ios18-course",
    "title": "Build SwiftUI apps for iOS 18 with Cursor and Xcode",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-course",
-   "text": "Free LessonBuild SwiftUI apps for iOS 18 with Cursor and XcodeLearn to develop iOS apps using SwiftUI 6, Xcode 16, Cursor and Claude AI7 minSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate20000 commentsLoading...Loading discussion...HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+   "text": "Free LessonBuild SwiftUI apps for iOS 18 with Cursor and XcodeLearn to develop iOS apps using SwiftUI 6, Xcode 16, Cursor and Claude AI7 minSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate20000 commentsLoading...Loading discussion...HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-course%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=6da3a084-5ac5-454a-aee3-ce37df33f96a",
+   "vimeo_url": null
   },
   {
    "n": 2,
    "lesson_slug": "swiftui-ios18-intro-to-swiftui-6-and-xcode-16",
    "title": "Intro to SwiftUI 6 and Xcode 16",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-intro-to-swiftui-6-and-xcode-16",
-   "text": "Course moduleIntro to SwiftUI 6 and Xcode 16Unlocking Development Skills Through Hands-On PracticeOne of the most effective ways to learn app development is by diving into real project files. This approach allows beginners to understand both the code and design aspects by experimenting with Xcode and Figma files. This guide provides an overview of how to start with basic projects and gradually build up your skills in app development."
+   "text": "Course moduleIntro to SwiftUI 6 and Xcode 16Unlocking Development Skills Through Hands-On PracticeOne of the most effective ways to learn app development is by diving into real project files. This approach allows beginners to understand both the code and design aspects by experimenting with Xcode and Figma files. This guide provides an overview of how to start with basic projects and gradually build up your skills in app development.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-intro-to-swiftui-6-and-xcode-16%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=88367918-3dab-465d-a763-0b43684368af",
+   "vimeo_url": null
   },
   {
    "n": 3,
    "lesson_slug": "swiftui-ios18-create-your-first-ios-app-with-claude-ai",
    "title": "Create your first iOS app with Claude AI",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-create-your-first-ios-app-with-claude-ai",
-   "text": "Course moduleCreate your first iOS app with Claude AIStarting with SwiftUI and Claude AI to generate code to paste in XcodeCreating apps is easier than ever with the help of AI tools like Claude and Cursor. If you're new to app development, these tools can make a big difference. This guide will walk you through using AI to build a SwiftUI app, offering simple tips along the way."
+   "text": "Course moduleCreate your first iOS app with Claude AIStarting with SwiftUI and Claude AI to generate code to paste in XcodeCreating apps is easier than ever with the help of AI tools like Claude and Cursor. If you're new to app development, these tools can make a big difference. This guide will walk you through using AI to build a SwiftUI app, offering simple tips along the way.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-create-your-first-ios-app-with-claude-ai%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=e2a9a10f-8a28-4619-af54-55addf012b7b",
+   "vimeo_url": null
   },
   {
    "n": 4,
    "lesson_slug": "swiftui-ios18-intro-to-cursor-with-claude-ai-and-swiftui",
    "title": "Intro to Cursor with Claude AI and SwiftUI",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-intro-to-cursor-with-claude-ai-and-swiftui",
-   "text": "Course moduleIntro to Cursor with Claude AI and SwiftUIGetting Started with Cursor: A Guide for BeginnersIf you're familiar with Xcode and eager to enhance your app development process using AI, it's time to explore Cursor. This innovative tool simplifies creating web and iOS apps by generating and editing code through AI. In this post, we'll dive into how Cursor works and how you can leverage its features to streamline your coding efforts."
+   "text": "Course moduleIntro to Cursor with Claude AI and SwiftUIGetting Started with Cursor: A Guide for BeginnersIf you're familiar with Xcode and eager to enhance your app development process using AI, it's time to explore Cursor. This innovative tool simplifies creating web and iOS apps by generating and editing code through AI. In this post, we'll dive into how Cursor works and how you can leverage its features to streamline your coding efforts.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-intro-to-cursor-with-claude-ai-and-swiftui%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=8ec1d015-06b2-4c07-92ab-b2b00604d4b9",
+   "vimeo_url": null
   },
   {
    "n": 5,
    "lesson_slug": "swiftui-ios18-cursor-workflow",
    "title": "Cursor Workflow",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-cursor-workflow",
-   "text": "Course moduleCursor WorkflowVSCode extensions for SwiftUI, Cursor Composer, Commits and Xcode ErrorsIn the fast-paced world of iOS development, being efficient is important. By using AI tools like Cursor together with helpful add-ons, developers can make their coding tasks easier. This guide explains how to use Cursor effectively in iOS projects, highlighting key tools and tips to boost your productivity. Discover VSCode add-ons designed for SwiftUI, take advantage of Cursor Composer, and handle Xcode errors while managing your code changes smoothly."
+   "text": "Course moduleCursor WorkflowVSCode extensions for SwiftUI, Cursor Composer, Commits and Xcode ErrorsIn the fast-paced world of iOS development, being efficient is important. By using AI tools like Cursor together with helpful add-ons, developers can make their coding tasks easier. This guide explains how to use Cursor effectively in iOS projects, highlighting key tools and tips to boost your productivity. Discover VSCode add-ons designed for SwiftUI, take advantage of Cursor Composer, and handle Xcode errors while managing your code changes smoothly.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-cursor-workflow%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=b6baf483-613b-4d57-b302-1bcbdbb6e551",
+   "vimeo_url": null
   },
   {
    "n": 6,
    "lesson_slug": "swiftui-ios18-customize-ui-from-ai",
    "title": "Customize UI from AI",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-customize-ui-from-ai",
-   "text": "Course moduleCustomize UI from AIElevating AI-Generated UIs with SwiftUI: A Comprehensive GuideIn this post, we'll explore how to take a simple AI-generated SwiftUI template and refine it into a more sophisticated and user-friendly interface. We\u2019ll cover essential techniques for improving visual hierarchy, alignment, and adaptive layout principles."
+   "text": "Course moduleCustomize UI from AIElevating AI-Generated UIs with SwiftUI: A Comprehensive GuideIn this post, we'll explore how to take a simple AI-generated SwiftUI template and refine it into a more sophisticated and user-friendly interface. We\u2019ll cover essential techniques for improving visual hierarchy, alignment, and adaptive layout principles.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-customize-ui-from-ai%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=aa4f6133-55c2-4024-9339-0b5b7f25f66c",
+   "vimeo_url": null
   },
   {
    "n": 7,
    "lesson_slug": "swiftui-ios18-chatgpt-work-with-and-mesh-gradient",
    "title": "ChatGPT Work With and Mesh Gradient",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-chatgpt-work-with-and-mesh-gradient",
-   "text": "Course moduleChatGPT Work With and Mesh GradientExploring Mesh Gradients in iOS 18 with AI and SwiftUIMesh Gradients in iOS 18 offer designers and developers the opportunity to create stunning UI elements through advanced color blending techniques. In this post, we'll explore how to implement mesh gradients using AI tools like ChatGPT Work With, compare it with Claude AI, and manually apply them using SwiftUI. We'll provide practical insights and code snippets to enhance your iOS development skills."
+   "text": "Course moduleChatGPT Work With and Mesh GradientExploring Mesh Gradients in iOS 18 with AI and SwiftUIMesh Gradients in iOS 18 offer designers and developers the opportunity to create stunning UI elements through advanced color blending techniques. In this post, we'll explore how to implement mesh gradients using AI tools like ChatGPT Work With, compare it with Claude AI, and manually apply them using SwiftUI. We'll provide practical insights and code snippets to enhance your iOS development skills.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-chatgpt-work-with-and-mesh-gradient%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=1b49706d-56e7-4a2d-b03d-904def99bcc1",
+   "vimeo_url": null
   },
   {
    "n": 8,
    "lesson_slug": "swiftui-ios18-masking-and-outlines",
    "title": "Masking and Outlines",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-masking-and-outlines",
-   "text": "Course moduleMasking and OutlinesCreating Eye-Catching UI with Gradients, Masks, and Outlines in SwiftUISwiftUI offers a powerful suite of tools for designing complex and visually appealing user interfaces. Unlike CSS, which can be cumbersome for certain tasks, SwiftUI simplifies the process with its advanced capabilities. This post explores how to leverage SwiftUI to create intricate effects like gradient outlines, masking, and animations."
+   "text": "Course moduleMasking and OutlinesCreating Eye-Catching UI with Gradients, Masks, and Outlines in SwiftUISwiftUI offers a powerful suite of tools for designing complex and visually appealing user interfaces. Unlike CSS, which can be cumbersome for certain tasks, SwiftUI simplifies the process with its advanced capabilities. This post explores how to leverage SwiftUI to create intricate effects like gradient outlines, masking, and animations.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-masking-and-outlines%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=37cde080-a89a-4841-8441-0caa904b5523",
+   "vimeo_url": null
   },
   {
    "n": 9,
    "lesson_slug": "swiftui-ios18-animated-mesh-gradient-in-swiftui",
    "title": "Animated Mesh Gradient",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-animated-mesh-gradient-in-swiftui",
-   "text": "Course moduleAnimated Mesh GradientLearn how to bring stunning, dynamic mesh gradients to life in your SwiftUI appsDiscover how to add beautiful, animated mesh gradients to your SwiftUI apps. This guide breaks it down step by step, showing you how to create reusable designs, add smooth animations, and adjust colors to make your app look amazing.Discover how to add beautiful, animated mesh gradients to your SwiftUI apps. This guide breaks it down step by step, showing you how to create reusable designs, add smooth animations, and adjust colors to make your app look amazing."
+   "text": "Course moduleAnimated Mesh GradientLearn how to bring stunning, dynamic mesh gradients to life in your SwiftUI appsDiscover how to add beautiful, animated mesh gradients to your SwiftUI apps. This guide breaks it down step by step, showing you how to create reusable designs, add smooth animations, and adjust colors to make your app look amazing.Discover how to add beautiful, animated mesh gradients to your SwiftUI apps. This guide breaks it down step by step, showing you how to create reusable designs, add smooth animations, and adjust colors to make your app look amazing.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-animated-mesh-gradient-in-swiftui%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=beb66c0f-2042-442b-a767-bfae79fe6e07",
+   "vimeo_url": null
   },
   {
    "n": 10,
    "lesson_slug": "swiftui-ios18-ripple-effect",
    "title": "Ripple Effect",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-ripple-effect",
-   "text": "Course moduleRipple EffectImplementing Apple's Ripple Effect from iOS 18 in Your SwiftUI ProjectApple has introduced some visually appealing animations in iOS 18, including the new ripple effect. This guide will walk you through implementing this effect in your Xcode project using SwiftUI. With Apple's resources and sample code, creating stunning animations has never been easier."
+   "text": "Course moduleRipple EffectImplementing Apple's Ripple Effect from iOS 18 in Your SwiftUI ProjectApple has introduced some visually appealing animations in iOS 18, including the new ripple effect. This guide will walk you through implementing this effect in your Xcode project using SwiftUI. With Apple's resources and sample code, creating stunning animations has never been easier.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-ripple-effect%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=7acd5390-543b-4b3f-b854-b6974aa18954",
+   "vimeo_url": null
   },
   {
    "n": 11,
    "lesson_slug": "swiftui-ios18-figma-to-swiftui-code",
    "title": "Figma to SwiftUI Code",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-figma-to-swiftui-code",
-   "text": "Course moduleFigma to SwiftUI CodeHow to Export Accurate SwiftUI Code from Figma DesignsConverting Figma designs into production-ready code has always been a challenge due to the complexity of layers and nuances in design. However, the new Figma to AI Code Plugin simplifies this process by offering precise code generation for multiple frameworks like SwiftUI and HTML/CSS. Let\u2019s explore how it works and how you can save hours of development time."
+   "text": "Course moduleFigma to SwiftUI CodeHow to Export Accurate SwiftUI Code from Figma DesignsConverting Figma designs into production-ready code has always been a challenge due to the complexity of layers and nuances in design. However, the new Figma to AI Code Plugin simplifies this process by offering precise code generation for multiple frameworks like SwiftUI and HTML/CSS. Let\u2019s explore how it works and how you can save hours of development time.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-figma-to-swiftui-code%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=69c18c75-60c7-494d-a186-87cbda87486a",
+   "vimeo_url": null
   },
   {
    "n": 12,
    "lesson_slug": "swiftui-ios18-xcode-with-claude-ai-using-alex-sidebar",
    "title": "Xcode with Claude AI using Alex Sidebar",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-xcode-with-claude-ai-using-alex-sidebar",
-   "text": "Course moduleXcode with Claude AI using Alex SidebarHow to Use Alex Sidebar for AI-Powered iOS DevelopmentIn this post, we'll explore how to use Alex Sidebar, a new AI tool designed to integrate seamlessly with Xcode. It provides powerful features like error validation, code generation, auto-completion, and animations. Whether you're building a simple sign-up screen or adding advanced animations, Alex Sidebar can make your development workflow smoother and more productive."
+   "text": "Course moduleXcode with Claude AI using Alex SidebarHow to Use Alex Sidebar for AI-Powered iOS DevelopmentIn this post, we'll explore how to use Alex Sidebar, a new AI tool designed to integrate seamlessly with Xcode. It provides powerful features like error validation, code generation, auto-completion, and animations. Whether you're building a simple sign-up screen or adding advanced animations, Alex Sidebar can make your development workflow smoother and more productive.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-xcode-with-claude-ai-using-alex-sidebar%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=a6f4f2ef-d9fe-445b-8b19-fcc74cbbf369",
+   "vimeo_url": null
   },
   {
    "n": 13,
    "lesson_slug": "swiftui-ios18-cursor-agent-and-api-call",
    "title": "Cursor Agent and API Call",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-cursor-agent-and-api-call",
-   "text": "Course moduleCursor Agent and API CallHow to Integrate AI Features in Your App Using Cursor Agent and Claude AIAdding AI capabilities like text generation, image creation, and chat features to your app can greatly enhance user experience. In this blog, we\u2019ll walk through how to integrate OpenAI's API into an iOS app using tools like Cursor and Claude AI. By the end, you\u2019ll know how to set up API calls, handle API keys, and troubleshoot common issues."
+   "text": "Course moduleCursor Agent and API CallHow to Integrate AI Features in Your App Using Cursor Agent and Claude AIAdding AI capabilities like text generation, image creation, and chat features to your app can greatly enhance user experience. In this blog, we\u2019ll walk through how to integrate OpenAI's API into an iOS app using tools like Cursor and Claude AI. By the end, you\u2019ll know how to set up API calls, handle API keys, and troubleshoot common issues.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-cursor-agent-and-api-call%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=d853891f-408b-4686-bf26-ae4214a2d44d",
+   "vimeo_url": null
   },
   {
    "n": 14,
    "lesson_slug": "swiftui-ios18-swift-package-and-markdown",
    "title": "Swift Package and Markdown",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-swift-package-and-markdown",
-   "text": "Course moduleSwift Package and MarkdownAdding Markdown and Streaming Capabilities to Your SwiftUI AppSwiftUI is a powerful framework for building iOS apps, but there are certain limitations when it comes to advanced features like Markdown rendering. In this blog post, we\u2019ll explore how to install a third-party library for better Markdown support, implement streaming for a smoother user experience, and fix common UI issues in SwiftUI apps."
+   "text": "Course moduleSwift Package and MarkdownAdding Markdown and Streaming Capabilities to Your SwiftUI AppSwiftUI is a powerful framework for building iOS apps, but there are certain limitations when it comes to advanced features like Markdown rendering. In this blog post, we\u2019ll explore how to install a third-party library for better Markdown support, implement streaming for a smoother user experience, and fix common UI issues in SwiftUI apps.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-swift-package-and-markdown%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=9e3c5f29-c831-4645-b313-32308d595040",
+   "vimeo_url": null
   },
   {
    "n": 15,
    "lesson_slug": "swiftui-ios18-organizing-your-project",
    "title": "Organizing Your Project",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-organizing-your-project",
-   "text": "Course moduleOrganizing Your ProjectA guide to structuring and refactoring SwiftUI projects efficientlyAs your SwiftUI project grows in size and complexity, managing code effectively becomes crucial. This post will guide you on how to organize your files, components, and services to maintain clarity, scalability, and professionalism. We\u2019ll also explore how AI tools, like Cursor, can streamline the refactoring process."
+   "text": "Course moduleOrganizing Your ProjectA guide to structuring and refactoring SwiftUI projects efficientlyAs your SwiftUI project grows in size and complexity, managing code effectively becomes crucial. This post will guide you on how to organize your files, components, and services to maintain clarity, scalability, and professionalism. We\u2019ll also explore how AI tools, like Cursor, can streamline the refactoring process.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-organizing-your-project%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=239b195e-843e-45f2-a84c-37bc3da4d54d",
+   "vimeo_url": null
   },
   {
    "n": 16,
    "lesson_slug": "swiftui-ios18-prompt-templates",
    "title": "Prompt Templates",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-prompt-templates",
-   "text": "Course modulePrompt TemplatesEnhancing Your App with Prompt Templates and Styling in SwiftUIBuilding an app is a journey, and attention to detail takes your app to the next level. Incorporating prompt templates with clean UI and ensuring compatibility with light and dark modes adds polish. In this blog, we'll walk through how to implement these features efficiently using small steps and tools like SwiftUI and Cursor."
+   "text": "Course modulePrompt TemplatesEnhancing Your App with Prompt Templates and Styling in SwiftUIBuilding an app is a journey, and attention to detail takes your app to the next level. Incorporating prompt templates with clean UI and ensuring compatibility with light and dark modes adds polish. In this blog, we'll walk through how to implement these features efficiently using small steps and tools like SwiftUI and Cursor.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-prompt-templates%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=8cbc2162-3e45-4c03-ac4a-bc1fba898fc7",
+   "vimeo_url": null
   },
   {
    "n": 17,
    "lesson_slug": "swiftui-ios18-text-animation-and-dark-mode",
    "title": "Text Animation and Dark Mode",
    "url": "https://designcode.io/courses/swiftui-ios18/swiftui-ios18-text-animation-and-dark-mode",
-   "text": "Course moduleText Animation and Dark ModeHow to blend AI capabilities with your design expertise to build stunning, functional apps in SwiftUI.SwiftUI and AI can significantly streamline app development. However, it\u2019s essential to complement AI-generated code with your design and development skills. This way, you can handle custom animations, dark/light modes, user interactions, and other intricate details that AI might miss. Let\u2019s explore how to refine your app with a mix of AI and developer skills."
+   "text": "Course moduleText Animation and Dark ModeHow to blend AI capabilities with your design expertise to build stunning, functional apps in SwiftUI.SwiftUI and AI can significantly streamline app development. However, it\u2019s essential to complement AI-generated code with your design and development skills. This way, you can handle custom animations, dark/light modes, user interactions, and other intricate details that AI might miss. Let\u2019s explore how to refine your app with a mix of AI and developer skills.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fswiftui-ios18-text-animation-and-dark-mode%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=2528f5db-1c7c-4c4c-80b9-f116d918f70a",
+   "vimeo_url": null
   }
  ]
 }

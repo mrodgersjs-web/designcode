@@ -5,168 +5,216 @@
    "lesson_slug": "cursor-intro",
    "title": "AI Web Development with Cursor",
    "url": "https://designcode.io/courses/cursor/cursor-intro",
-   "text": "Free LessonAI Web Development with CursorBuild multiple app ideas and learn the full development process using Cursor Composer, Sonnet 3.5, Galileo AI, v0.dev, Ideogram, Firebase4 minCursor Code Editor\nThe Cursor Code Editor is the core of this AI development tool. It\u2019s a smart editor that helps you write, fix, and launch code quickly and easily. With Cursor Composer, it can create files, apply changes automatically, and read the whole codebase. You don't even have to write any code if you don't want to.\nCursor Composer\nCursor Composer takes control and creates files and code automatically, without needing your approval at every step. It\u2019s ideal for those who dislike writing code or get tired of repetitive copy-pasting tasks. It's also great for large projects with many files. You can use it for refactoring and generating multiple files effortlessly.\nChat with your Codebase\nChat lets you interact with an AI that can see your codebase. It's more friendly and conversational. You can ask questions about specific code blocks or your entire codebase. The AI searches your code to provide relevant answers. You can also reference code, include images, search the web, and instantly apply code suggestions directly to your project.\n\nAdd Code to Context: Add code blocks to the chat context by using \u2318+Shift+L or typing \"@\".\nEntire Codebase: Use \u2318+Enter to pose questions about the entire codebase.\nUse Images: Incorporate visual context by clicking the image button or dragging an image into the input box, enhancing the clarity and effectiveness of your communication.\n\nUseful Commands and Shortcuts\n\nCursor Composer: \u2318+I or \u2318+Shift+I to maximize\nChat Window: \u2318+L\nSelect Code and Add to Chat: \u2318+Shift+L\nChat with Codebase: \u2318+Enter\nReference Code: \"@\"\nUse Web: @Web\n\nClaude Sonnet 3.5\nClaude Sonnet 3.5 is an AI model integrated into Cursor's platform and available through its site and API. It excels at coding, plays a crucial role of using the Cursor Code Editor. Additionally, the Claude site offers valuable features such as Artifacts and Projects, which are excellent for experimentation.\nv0.dev\nv0.dev assists in the rapid prototyping and testing of new ideas. It provides developers with a platform to quickly build and iterate on their applications, ensuring that ideas can be tested and validated in shorter time frames.\nGalileo AI\nGalileo AI is a cutting-edge UI generation platform that accelerates design ideation effortlessly. With capabilities such as Text-to-UI and Image-to-UI conversion, Galileo AI seamlessly integrates with Figma, allowing you to visualize and refine your concepts in real-time.\nIdeogram\nIdeogram is an AI tool designed to assist with the design and user interface aspects of development. It uses AI to generate design elements and layouts, ensuring that applications not only function well but look great too.\nFirebase\nFirebase is a comprehensive development platform that provides backend services such as real-time databases, authentication, and hosting. Its integration with AI tools like Cursor Composer and Galileo AI ensures that developers can easily manage the backend aspects of their applications, from user authentication to data storage.Source filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+   "text": "Free LessonAI Web Development with CursorBuild multiple app ideas and learn the full development process using Cursor Composer, Sonnet 3.5, Galileo AI, v0.dev, Ideogram, Firebase4 minCursor Code Editor\nThe Cursor Code Editor is the core of this AI development tool. It\u2019s a smart editor that helps you write, fix, and launch code quickly and easily. With Cursor Composer, it can create files, apply changes automatically, and read the whole codebase. You don't even have to write any code if you don't want to.\nCursor Composer\nCursor Composer takes control and creates files and code automatically, without needing your approval at every step. It\u2019s ideal for those who dislike writing code or get tired of repetitive copy-pasting tasks. It's also great for large projects with many files. You can use it for refactoring and generating multiple files effortlessly.\nChat with your Codebase\nChat lets you interact with an AI that can see your codebase. It's more friendly and conversational. You can ask questions about specific code blocks or your entire codebase. The AI searches your code to provide relevant answers. You can also reference code, include images, search the web, and instantly apply code suggestions directly to your project.\n\nAdd Code to Context: Add code blocks to the chat context by using \u2318+Shift+L or typing \"@\".\nEntire Codebase: Use \u2318+Enter to pose questions about the entire codebase.\nUse Images: Incorporate visual context by clicking the image button or dragging an image into the input box, enhancing the clarity and effectiveness of your communication.\n\nUseful Commands and Shortcuts\n\nCursor Composer: \u2318+I or \u2318+Shift+I to maximize\nChat Window: \u2318+L\nSelect Code and Add to Chat: \u2318+Shift+L\nChat with Codebase: \u2318+Enter\nReference Code: \"@\"\nUse Web: @Web\n\nClaude Sonnet 3.5\nClaude Sonnet 3.5 is an AI model integrated into Cursor's platform and available through its site and API. It excels at coding, plays a crucial role of using the Cursor Code Editor. Additionally, the Claude site offers valuable features such as Artifacts and Projects, which are excellent for experimentation.\nv0.dev\nv0.dev assists in the rapid prototyping and testing of new ideas. It provides developers with a platform to quickly build and iterate on their applications, ensuring that ideas can be tested and validated in shorter time frames.\nGalileo AI\nGalileo AI is a cutting-edge UI generation platform that accelerates design ideation effortlessly. With capabilities such as Text-to-UI and Image-to-UI conversion, Galileo AI seamlessly integrates with Figma, allowing you to visualize and refine your concepts in real-time.\nIdeogram\nIdeogram is an AI tool designed to assist with the design and user interface aspects of development. It uses AI to generate design elements and layouts, ensuring that applications not only function well but look great too.\nFirebase\nFirebase is a comprehensive development platform that provides backend services such as real-time databases, authentication, and hosting. Its integration with AI tools like Cursor Composer and Galileo AI ensures that developers can easily manage the backend aspects of their applications, from user authentication to data storage.Source filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-intro%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=ac7fc363-59c0-40fe-941a-1a166c847b77",
+   "vimeo_url": null
   },
   {
    "n": 2,
    "lesson_slug": "cursor-the-full-stack",
    "title": "Building Apps with AI: The Full Stack",
    "url": "https://designcode.io/courses/cursor/cursor-the-full-stack",
-   "text": "Course moduleBuilding Apps with AI: The Full StackAI-enhanced tools that streamline every aspect of the development processIn today's fast-paced tech world, artificial intelligence (AI) is changing the game for app developers. It's making it easier and faster to create complex apps, even for those who are just starting out. Let's take a look at how AI is reshaping the app development process."
+   "text": "Course moduleBuilding Apps with AI: The Full StackAI-enhanced tools that streamline every aspect of the development processIn today's fast-paced tech world, artificial intelligence (AI) is changing the game for app developers. It's making it easier and faster to create complex apps, even for those who are just starting out. Let's take a look at how AI is reshaping the app development process.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-the-full-stack%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=b08d4cf4-454f-4b6c-b96a-a035cdcd8db9",
+   "vimeo_url": null
   },
   {
    "n": 3,
    "lesson_slug": "cursor-intro-to-claude-ai-and-artifacts",
    "title": "Intro to Claude AI and Artifacts",
    "url": "https://designcode.io/courses/cursor/cursor-intro-to-claude-ai-and-artifacts",
-   "text": "Course moduleIntro to Claude AI and ArtifactsLet's explore how you can use AI to kickstart your app development journey.Are you interested in creating your own apps but don't know where to start? Artificial Intelligence (AI) is revolutionizing the way we develop applications, making it easier than ever for beginners to jump in. Let's explore how you can use AI to kickstart your app development journey."
+   "text": "Course moduleIntro to Claude AI and ArtifactsLet's explore how you can use AI to kickstart your app development journey.Are you interested in creating your own apps but don't know where to start? Artificial Intelligence (AI) is revolutionizing the way we develop applications, making it easier than ever for beginners to jump in. Let's explore how you can use AI to kickstart your app development journey.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-intro-to-claude-ai-and-artifacts%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=dfde5cb5-ff59-48ea-ba90-f36cfc49d14c",
+   "vimeo_url": null
   },
   {
    "n": 4,
    "lesson_slug": "cursor-ideation-and-iteration",
    "title": "Ideation and Iteration",
    "url": "https://designcode.io/courses/cursor/cursor-ideation-and-iteration",
-   "text": "Course moduleIdeation and IterationRegardless of which tool you use, here are some tips for effective app ideationIn the ever-evolving world of app development, new AI-powered tools are making it easier than ever to bring your ideas to life. Let's explore two exciting platforms that are changing the game for developers and designers alike: V0 by Vercel and Claude AI."
+   "text": "Course moduleIdeation and IterationRegardless of which tool you use, here are some tips for effective app ideationIn the ever-evolving world of app development, new AI-powered tools are making it easier than ever to bring your ideas to life. Let's explore two exciting platforms that are changing the game for developers and designers alike: V0 by Vercel and Claude AI.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-ideation-and-iteration%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=1e7ef202-9826-41c5-89c7-5309697f42b8",
+   "vimeo_url": null
   },
   {
    "n": 5,
    "lesson_slug": "cursor-user-interface",
    "title": "User Interface",
    "url": "https://designcode.io/courses/cursor/cursor-user-interface",
-   "text": "Course moduleUser InterfaceLet's dive into how AI is transforming UI design and what it means for designers and developers.In today's rapidly evolving tech landscape, the rise of AI is reshaping how we approach user interface (UI) design and development. As someone who's been in the industry for a while, I can't help but feel both excited and a bit anxious about these changes. Let's dive into how AI is transforming UI design and what it means for designers and developers."
+   "text": "Course moduleUser InterfaceLet's dive into how AI is transforming UI design and what it means for designers and developers.In today's rapidly evolving tech landscape, the rise of AI is reshaping how we approach user interface (UI) design and development. As someone who's been in the industry for a while, I can't help but feel both excited and a bit anxious about these changes. Let's dive into how AI is transforming UI design and what it means for designers and developers.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-user-interface%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=1cbd4f4d-92ac-4ce0-904f-455ca641f2bc",
+   "vimeo_url": null
   },
   {
    "n": 6,
    "lesson_slug": "cursor-the-art-of-prompting",
    "title": "The Art of Prompting",
    "url": "https://designcode.io/courses/cursor/cursor-the-art-of-prompting",
-   "text": "Course moduleThe Art of PromptingLet's explore how to approach prompting effectivelyIn the world of AI, prompting is often misunderstood. Many believe it's about crafting one perfect, complex prompt to create an entire app. However, the reality is quite different. Let's explore how to approach prompting effectively."
+   "text": "Course moduleThe Art of PromptingLet's explore how to approach prompting effectivelyIn the world of AI, prompting is often misunderstood. Many believe it's about crafting one perfect, complex prompt to create an entire app. However, the reality is quite different. Let's explore how to approach prompting effectively.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-the-art-of-prompting%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=09b7bafe-1c61-4de4-adf5-fd1a767889a7",
+   "vimeo_url": null
   },
   {
    "n": 7,
    "lesson_slug": "cursor-intro-to-cursor",
    "title": "Intro to Cursor",
    "url": "https://designcode.io/courses/cursor/cursor-intro-to-cursor",
-   "text": "Course moduleIntro to CursorThe basics of setting up Cursor and creating your first projectCursor is an innovative code editor that makes getting started with programming a breeze. In this post, we'll walk you through the basics of setting up Cursor and creating your first project."
+   "text": "Course moduleIntro to CursorThe basics of setting up Cursor and creating your first projectCursor is an innovative code editor that makes getting started with programming a breeze. In this post, we'll walk you through the basics of setting up Cursor and creating your first project.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-intro-to-cursor%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=811b9b56-e294-43e1-8a6a-e5cc4c61c807",
+   "vimeo_url": null
   },
   {
    "n": 8,
    "lesson_slug": "cursor-publish-your-site",
    "title": "Publish Your Site",
    "url": "https://designcode.io/courses/cursor/cursor-publish-your-site",
-   "text": "Course modulePublish Your SitePlatforms like Vercel and Netlify offer easy and often free solutions for hosting your websiteWhen you've finished creating your web project, the next exciting step is to share it with the world. Platforms like Vercel and Netlify offer easy and often free solutions for hosting your website. Let's explore how to get your site online quickly and efficiently."
+   "text": "Course modulePublish Your SitePlatforms like Vercel and Netlify offer easy and often free solutions for hosting your websiteWhen you've finished creating your web project, the next exciting step is to share it with the world. Platforms like Vercel and Netlify offer easy and often free solutions for hosting your website. Let's explore how to get your site online quickly and efficiently.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-publish-your-site%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=1a24cb07-3df2-42d4-96f6-fc36c71abe27",
+   "vimeo_url": null
   },
   {
    "n": 9,
    "lesson_slug": "cursor-versions-with-github-and-auto-publish",
    "title": "Versions with GitHub and Auto-Publish",
    "url": "https://designcode.io/courses/cursor/cursor-versions-with-github-and-auto-publish",
-   "text": "Course moduleVersions with GitHub and Auto-PublishWeb development with AI tools, Git for version control, GitHub for collaboration, and Netlify for seamless site deployment.Using tools like Cursor that employ artificial intelligence (AI) can help developers write and review code more quickly. Git is essential for version control, allowing developers to track and manage changes to their code. GitHub takes this a step further by offering a platform for collaborative coding and project management. Finally, Netlify automates the process of deploying and publishing websites, making it easier to get your projects live on the web. By combining these technologies, developers can streamline their workflow and make web development smoother and more efficient."
+   "text": "Course moduleVersions with GitHub and Auto-PublishWeb development with AI tools, Git for version control, GitHub for collaboration, and Netlify for seamless site deployment.Using tools like Cursor that employ artificial intelligence (AI) can help developers write and review code more quickly. Git is essential for version control, allowing developers to track and manage changes to their code. GitHub takes this a step further by offering a platform for collaborative coding and project management. Finally, Netlify automates the process of deploying and publishing websites, making it easier to get your projects live on the web. By combining these technologies, developers can streamline their workflow and make web development smoother and more efficient.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-versions-with-github-and-auto-publish%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=284cb036-b823-49ab-8649-4f52299f4530",
+   "vimeo_url": null
   },
   {
    "n": 10,
    "lesson_slug": "cursor-v0-chat-and-shadcn-ui",
    "title": "v0 Chat and Shadcn UI",
    "url": "https://designcode.io/courses/cursor/cursor-v0-chat-and-shadcn-ui",
-   "text": "Course modulev0 Chat and Shadcn UIWith just a few prompts, developers can create complex UI layouts, including dashboards with interactive charts and responsive designsv0 chat is an improved interface for creating user interfaces compared to the standard v0 tool. It offers several advantages for developers looking to quickly prototype and iterate on UI designs."
+   "text": "Course modulev0 Chat and Shadcn UIWith just a few prompts, developers can create complex UI layouts, including dashboards with interactive charts and responsive designsv0 chat is an improved interface for creating user interfaces compared to the standard v0 tool. It offers several advantages for developers looking to quickly prototype and iterate on UI designs.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-v0-chat-and-shadcn-ui%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=3293bb90-b325-4bbc-94a8-03ba8771cd01",
+   "vimeo_url": null
   },
   {
    "n": 11,
    "lesson_slug": "cursor-getting-started-with-react-next-js",
    "title": "Getting Started with React: Next.js",
    "url": "https://designcode.io/courses/cursor/cursor-getting-started-with-react-next-js",
-   "text": "Course moduleGetting Started with React: Next.jsWe'll look at two common ways to start a React project: Next.js and CursorReact is a popular framework for building web applications, but setting up a new project can be confusing for beginners. In this post, we'll look at two common ways to start a React project: Next.js and Vite."
+   "text": "Course moduleGetting Started with React: Next.jsWe'll look at two common ways to start a React project: Next.js and CursorReact is a popular framework for building web applications, but setting up a new project can be confusing for beginners. In this post, we'll look at two common ways to start a React project: Next.js and Vite.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-getting-started-with-react-next-js%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=e0db8908-d894-41f4-a339-9b574cd83397",
+   "vimeo_url": null
   },
   {
    "n": 12,
    "lesson_slug": "cursor-react-project-with-vite-and-tailwind-css",
    "title": "React Project with Vite and Tailwind CSS",
    "url": "https://designcode.io/courses/cursor/cursor-react-project-with-vite-and-tailwind-css",
-   "text": "Course moduleReact Project with Vite and Tailwind CSSA step-by-step guide for modern web development with CursorWhen starting a new React project, you have several options for your development environment. In this post, we'll walk through setting up a project using Vite and Tailwind CSS."
+   "text": "Course moduleReact Project with Vite and Tailwind CSSA step-by-step guide for modern web development with CursorWhen starting a new React project, you have several options for your development environment. In this post, we'll walk through setting up a project using Vite and Tailwind CSS.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-react-project-with-vite-and-tailwind-css%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=21733b2d-4a61-4f59-8786-a56a3cc85d3b",
+   "vimeo_url": null
   },
   {
    "n": 13,
    "lesson_slug": "cursor-building-a-next-js-project-with-v0-shadcn-and-cursor",
    "title": "Building a Next.js Project with v0, ShadCN, and Cursor",
    "url": "https://designcode.io/courses/cursor/cursor-building-a-next-js-project-with-v0-shadcn-and-cursor",
-   "text": "Course moduleBuilding a Next.js Project with v0, ShadCN, and CursorCreating Customizable React ComponentsIt's amazing what you can achieve with v0, ShadCN, and Next.js. In this tutorial, we explore how to integrate components generated in v0 into a Next.js project using Cursor. This approach makes it easy to rapidly iterate and customize your UI."
+   "text": "Course moduleBuilding a Next.js Project with v0, ShadCN, and CursorCreating Customizable React ComponentsIt's amazing what you can achieve with v0, ShadCN, and Next.js. In this tutorial, we explore how to integrate components generated in v0 into a Next.js project using Cursor. This approach makes it easy to rapidly iterate and customize your UI.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-building-a-next-js-project-with-v0-shadcn-and-cursor%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=71b5a907-186a-49de-993c-bdfdcdcde967",
+   "vimeo_url": null
   },
   {
    "n": 14,
    "lesson_slug": "cursor-figma-to-claude-ai-to-react-project-in-cursor",
    "title": "Figma to Claude AI to React Project in Cursor",
    "url": "https://designcode.io/courses/cursor/cursor-figma-to-claude-ai-to-react-project-in-cursor",
-   "text": "Course moduleFigma to Claude AI to React Project in CursorLearn how AI can help you create unique UI designs from FigmaIn the era of AI and machine learning, creating a unique UI that stands out from the rest can be a challenging task. However, with the help of tools like Claude AI, Cursor, and Vite JS, you can easily design a UI that not only looks good but is also functional and unique."
+   "text": "Course moduleFigma to Claude AI to React Project in CursorLearn how AI can help you create unique UI designs from FigmaIn the era of AI and machine learning, creating a unique UI that stands out from the rest can be a challenging task. However, with the help of tools like Claude AI, Cursor, and Vite JS, you can easily design a UI that not only looks good but is also functional and unique.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-figma-to-claude-ai-to-react-project-in-cursor%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=022395d4-56bf-471a-983b-233b0abe3cfc",
+   "vimeo_url": null
   },
   {
    "n": 15,
    "lesson_slug": "cursor-building-a-nextjs-chat-app-with-openai-api",
    "title": "Building a NextJS Chat App with OpenAI API",
    "url": "https://designcode.io/courses/cursor/cursor-building-a-nextjs-chat-app-with-openai-api",
-   "text": "Course moduleBuilding a NextJS Chat App with OpenAI APILearn how to integrate OpenAI keys, leverage Next.js, and create a smooth user experienceOpenAI's latest tool is a major step forward in the world of AI. As these tools improve, they can handle more complex tasks. In this guide, we'll show you how to make a basic chat app using OpenAI's API, Next.js, and a straightforward interface."
+   "text": "Course moduleBuilding a NextJS Chat App with OpenAI APILearn how to integrate OpenAI keys, leverage Next.js, and create a smooth user experienceOpenAI's latest tool is a major step forward in the world of AI. As these tools improve, they can handle more complex tasks. In this guide, we'll show you how to make a basic chat app using OpenAI's API, Next.js, and a straightforward interface.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-building-a-nextjs-chat-app-with-openai-api%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=2bdc4bdd-f151-4113-95a6-f1e32b53c654",
+   "vimeo_url": null
   },
   {
    "n": 16,
    "lesson_slug": "cursor-reading-code-logs-and-troubleshooting",
    "title": "Reading Code, Logs and Troubleshooting",
    "url": "https://designcode.io/courses/cursor/cursor-reading-code-logs-and-troubleshooting",
-   "text": "Course moduleReading Code, Logs and TroubleshootingUnderstanding and Navigating Code with AI AssistanceCreating a Next.js application can seem daunting when you're new to coding or when the code base is still small. This journey will guide you through building a simple chat app, emphasizing the importance of reading and understanding your code. Whether you're a beginner or someone looking to refresh your skills, this guide will help you navigate through the intricacies of code with the help of AI tools like ChatGPT."
+   "text": "Course moduleReading Code, Logs and TroubleshootingUnderstanding and Navigating Code with AI AssistanceCreating a Next.js application can seem daunting when you're new to coding or when the code base is still small. This journey will guide you through building a simple chat app, emphasizing the importance of reading and understanding your code. Whether you're a beginner or someone looking to refresh your skills, this guide will help you navigate through the intricacies of code with the help of AI tools like ChatGPT.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-reading-code-logs-and-troubleshooting%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=5394f5fb-df6f-4c47-a910-1817d26715e3",
+   "vimeo_url": null
   },
   {
    "n": 17,
    "lesson_slug": "cursor-extensions-styling-and-vercel",
    "title": "Extensions, Styling and Vercel",
    "url": "https://designcode.io/courses/cursor/cursor-extensions-styling-and-vercel",
-   "text": "Course moduleExtensions, Styling and VercelImprove your coding efficiency and tap into AI capabilities with these must-have tools for VS Code.In the fast-paced world of software development, having the right tools can make a big difference in your productivity and the quality of your work. Visual Studio Code offers many add-ons that can make your coding experience better, especially when paired with AI tools. This article will look at some key VS Code add-ons that can transform the way you code."
+   "text": "Course moduleExtensions, Styling and VercelImprove your coding efficiency and tap into AI capabilities with these must-have tools for VS Code.In the fast-paced world of software development, having the right tools can make a big difference in your productivity and the quality of your work. Visual Studio Code offers many add-ons that can make your coding experience better, especially when paired with AI tools. This article will look at some key VS Code add-ons that can transform the way you code.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-extensions-styling-and-vercel%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=226a8635-e560-4b45-9401-ac949fadebff",
+   "vimeo_url": null
   },
   {
    "n": 18,
    "lesson_slug": "cursor-markdown-streaming-and-styling",
    "title": "Markdown, Streaming and Styling",
    "url": "https://designcode.io/courses/cursor/cursor-markdown-streaming-and-styling",
-   "text": "Course moduleMarkdown, Streaming and StylingCreating a Feature-Rich Chat App Using Markdown and Code HighlightingBuilding a chat application can be a rewarding experience, especially when you incorporate features like Markdown support and code highlighting. These additions not only enhance the user interface but also provide a more interactive and engaging user experience. This post will guide you through integrating these features into your app using React and related libraries."
+   "text": "Course moduleMarkdown, Streaming and StylingCreating a Feature-Rich Chat App Using Markdown and Code HighlightingBuilding a chat application can be a rewarding experience, especially when you incorporate features like Markdown support and code highlighting. These additions not only enhance the user interface but also provide a more interactive and engaging user experience. This post will guide you through integrating these features into your app using React and related libraries.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-markdown-streaming-and-styling%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=3f9366c3-1016-4fd1-b5bf-df7aeb2d418d",
+   "vimeo_url": null
   },
   {
    "n": 19,
    "lesson_slug": "cursor-exploring-claude-3-7-sonnet-and-claude-code",
    "title": "Exploring Claude 3.7 Sonnet and Claude Code",
    "url": "https://designcode.io/courses/cursor/cursor-exploring-claude-3-7-sonnet-and-claude-code",
-   "text": "Course moduleExploring Claude 3.7 Sonnet and Claude CodeHow Claude 3.7 Sonnet and Claude Code Revolutionize AI-Driven DevelopmentThe latest release of Claude 3.7 and the introduction of Claude Code mark a major step forward in AI-driven development. With enhanced agentic coding capabilities, seamless integration into tools like Cursor, and user-friendly features for developers and non-developers alike, these advancements promise to transform how we interact with code."
+   "text": "Course moduleExploring Claude 3.7 Sonnet and Claude CodeHow Claude 3.7 Sonnet and Claude Code Revolutionize AI-Driven DevelopmentThe latest release of Claude 3.7 and the introduction of Claude Code mark a major step forward in AI-driven development. With enhanced agentic coding capabilities, seamless integration into tools like Cursor, and user-friendly features for developers and non-developers alike, these advancements promise to transform how we interact with code.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-exploring-claude-3-7-sonnet-and-claude-code%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=803aa275-ecdb-4c8a-8a28-a78a5b6e1de5",
+   "vimeo_url": null
   },
   {
    "n": 20,
    "lesson_slug": "cursor-updating-a-figma-plugin-with-claude-code",
    "title": "Updating a Figma Plugin with Claude Code",
    "url": "https://designcode.io/courses/cursor/cursor-updating-a-figma-plugin-with-claude-code",
-   "text": "Course moduleUpdating a Figma Plugin with Claude CodeHow to use AI to enhance your Figma plugins: A step-by-step guideArtificial Intelligence is transforming how we approach coding and plugin development. Today, we\u2019ll dive into building and updating a Figma plugin using the power of Claude AI\u2019s Claude Code. Whether you\u2019re an experienced developer or a beginner, this guide will walk you through key steps and best practices."
+   "text": "Course moduleUpdating a Figma Plugin with Claude CodeHow to use AI to enhance your Figma plugins: A step-by-step guideArtificial Intelligence is transforming how we approach coding and plugin development. Today, we\u2019ll dive into building and updating a Figma plugin using the power of Claude AI\u2019s Claude Code. Whether you\u2019re an experienced developer or a beginner, this guide will walk you through key steps and best practices.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-updating-a-figma-plugin-with-claude-code%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=76db1059-a674-4547-aca4-9232714142dc",
+   "vimeo_url": null
   },
   {
    "n": 21,
    "lesson_slug": "cursor-gpt-4-5-preview",
    "title": "GPT 4.5 Preview",
    "url": "https://designcode.io/courses/cursor/cursor-gpt-4-5-preview",
-   "text": "Course moduleGPT 4.5 PreviewA closer look at AI advancements, pricing, and building powerful tools, including Dreamcut, a video editor leveraging GPT-powered features.The AI landscape is evolving rapidly with the release of GPT-4.5 and the growing popularity of Sonnet 3.7. While these models promise exceptional performance in coding and content creation, pricing and complexity remain concerns. This post explores these tools, the Dreamcut video editor, and how AI transforms workflows."
+   "text": "Course moduleGPT 4.5 PreviewA closer look at AI advancements, pricing, and building powerful tools, including Dreamcut, a video editor leveraging GPT-powered features.The AI landscape is evolving rapidly with the release of GPT-4.5 and the growing popularity of Sonnet 3.7. While these models promise exceptional performance in coding and content creation, pricing and complexity remain concerns. This post explores these tools, the Dreamcut video editor, and how AI transforms workflows.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-gpt-4-5-preview%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=3e2a992f-9cc5-4c32-b05f-0c68f3b7fd66",
+   "vimeo_url": null
   },
   {
    "n": 22,
    "lesson_slug": "cursor-manus-ai",
    "title": "Manus AI",
    "url": "https://designcode.io/courses/cursor/cursor-manus-ai",
-   "text": "Course moduleManus AIIt's like having Claude Artifacts, Deep Research and Cursor agents in one appManus AI is a groundbreaking tool that's capturing attention for its ability to create complex projects with just a single prompt. Think of it as a fusion of tools like Claude AI, Deep Research, and Cursor, all rolled into one. With capabilities like browsing the web for real-time information and generating fully functional outputs, Manus is redefining automation in AI."
+   "text": "Course moduleManus AIIt's like having Claude Artifacts, Deep Research and Cursor agents in one appManus AI is a groundbreaking tool that's capturing attention for its ability to create complex projects with just a single prompt. Think of it as a fusion of tools like Claude AI, Deep Research, and Cursor, all rolled into one. With capabilities like browsing the web for real-time information and generating fully functional outputs, Manus is redefining automation in AI.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-manus-ai%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=6f1fb8f4-7b07-44e5-a8d5-b80b2be0b7b9",
+   "vimeo_url": null
   },
   {
    "n": 23,
    "lesson_slug": "cursor-create-3d-models-with-claude-ai-and-blender-mcp",
    "title": "Create 3D Models with Claude AI and Blender MCP",
    "url": "https://designcode.io/courses/cursor/cursor-create-3d-models-with-claude-ai-and-blender-mcp",
-   "text": "Course moduleCreate 3D Models with Claude AI and Blender MCPExplore how to create 3D models using Claude AI, Blender, and the MCP add-onLearn how to connect these tools to automate 3D creations, from basic shapes to animations. Follow this concise guide to set up your environment and start experimenting with AI-assisted 3D modeling."
+   "text": "Course moduleCreate 3D Models with Claude AI and Blender MCPExplore how to create 3D models using Claude AI, Blender, and the MCP add-onLearn how to connect these tools to automate 3D creations, from basic shapes to animations. Follow this concise guide to set up your environment and start experimenting with AI-assisted 3D modeling.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-create-3d-models-with-claude-ai-and-blender-mcp%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=a70cd8a5-d918-4a95-bf52-8f1a3f3b20bb",
+   "vimeo_url": null
   },
   {
    "n": 24,
    "lesson_slug": "cursor-create-your-first-macos-app",
    "title": "Create your First macOS App with Cursor and Xcode",
    "url": "https://designcode.io/courses/cursor/cursor-create-your-first-macos-app",
-   "text": "Course moduleCreate your First macOS App with Cursor and XcodeBuilding Your First Mac App with Cursor: Tips and TricksDeveloping my first Mac app has been an exciting journey. With 400 commits and 2,000 prompts logged, I built a voice-controlled app powered by AI. This app enables voice interaction with tools like Slack and email and introduces features like chat integration and design generation. Here\u2019s the process, tools, and tips to get started."
+   "text": "Course moduleCreate your First macOS App with Cursor and XcodeBuilding Your First Mac App with Cursor: Tips and TricksDeveloping my first Mac app has been an exciting journey. With 400 commits and 2,000 prompts logged, I built a voice-controlled app powered by AI. This app enables voice interaction with tools like Slack and email and introduces features like chat integration and design generation. Here\u2019s the process, tools, and tips to get started.",
+   "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-section-thumbnails%2Fpromptui%2Fcursor-create-your-first-macos-app%2Fvariants%2Ffirst-frame-1600w.jpg?alt=media&token=15546807-681b-4ece-9c24-f88d3e71eca4",
+   "vimeo_url": null
   }
  ]
 }
