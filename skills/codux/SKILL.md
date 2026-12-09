@@ -1,6 +1,6 @@
 ---
 name: designcode-codux
-description: "DesignCode course: BuildaReactSitefromFigmatoCodux by Meng To. In this course, you'll learn to build a website from scratch using Codux, starting with a Figma template. You’ll master responsive design, collaborate with..."
+description: "DesignCode course: Build a React Site from Figma to Codux by Meng To. In this course, you'll learn to build a website from scratch using Codux, starting with a Figma template. You’ll master responsive design, collaborate with..."
 metadata:
   source: "https://designcode.io/courses/codux"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "figma, design-system, react, javascript, ai, web-design"
 ---
 
-# BuildaReactSitefromFigmatoCodux
+# Build a React Site from Figma to Codux
 
 > Course by **Meng To** on DesignCode (14 lessons, ~2h). Source: https://designcode.io/courses/codux
 

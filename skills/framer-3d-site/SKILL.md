@@ -1,6 +1,6 @@
 ---
 name: designcode-framer-3d-site
-description: "DesignCode course: Builda3DSiteWithoutCodewithFramer by Meng To. Design and publish a responsive site with 3D animation without writing a single line of code"
+description: "DesignCode course: Build a 3D Site Without Code with Framer by Meng To. Design and publish a responsive site with 3D animation without writing a single line of code"
 metadata:
   source: "https://designcode.io/courses/framer-3d-site"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "framer, no-code, animation, motion, 3d"
 ---
 
-# Builda3DSiteWithoutCodewithFramer
+# Build a 3D Site Without Code with Framer
 
 > Course by **Meng To** on DesignCode (10 lessons, ~3h). Source: https://designcode.io/courses/framer-3d-site
 

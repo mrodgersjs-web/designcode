@@ -1,6 +1,6 @@
 ---
 name: designcode-gpt4
-description: "DesignCode course: BuildBeautifulAppswithGPT-4andMidjourney by Meng To. Design and develop apps using GPT-4 and Midjourney with prompts for SwiftUI, React, CSS, app concepts, icons, and copywriting"
+description: "DesignCode course: Build Beautiful Apps with GPT-4 and Midjourney by Meng To. Design and develop apps using GPT-4 and Midjourney with prompts for SwiftUI, React, CSS, app concepts, icons, and copywriting"
 metadata:
   source: "https://designcode.io/courses/gpt4"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "swiftui, ios, swift, react, javascript, gpt, openai, ai"
 ---
 
-# BuildBeautifulAppswithGPT-4andMidjourney
+# Build Beautiful Apps with GPT-4 and Midjourney
 
 > Course by **Meng To** on DesignCode (15 lessons, ~4h). Source: https://designcode.io/courses/gpt4
 

@@ -1,6 +1,6 @@
 ---
 name: designcode-figma
-description: "DesignCode course: DesignSysteminFigma by Meng To. Learn how to use and design a collaborative and powerful design system in Figma. Design Systems provide a shared library of reusable components and..."
+description: "DesignCode course: Design System in Figma by Meng To. Learn how to use and design a collaborative and powerful design system in Figma. Design Systems provide a shared library of reusable components and..."
 metadata:
   source: "https://designcode.io/courses/figma"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "figma, design-system"
 ---
 
-# DesignSysteminFigma
+# Design System in Figma
 
 > Course by **Meng To** on DesignCode (10 lessons, ~3h). Source: https://designcode.io/courses/figma
 

@@ -1,6 +1,6 @@
 ---
 name: designcode-spline
-description: "DesignCode course: Create3DSitewithSplineandReact by Meng To. Design and code a landing page with an interactive 3D asset using Spline and CodeSandbox"
+description: "DesignCode course: Create 3D Site with Spline and React by Meng To. Design and code a landing page with an interactive 3D asset using Spline and CodeSandbox"
 metadata:
   source: "https://designcode.io/courses/spline"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "react, javascript, 3d, spline, ui-design, landing-pages, web-design"
 ---
 
-# Create3DSitewithSplineandReact
+# Create 3D Site with Spline and React
 
 > Course by **Meng To** on DesignCode (9 lessons, ~1h). Source: https://designcode.io/courses/spline
 

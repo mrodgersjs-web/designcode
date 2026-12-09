@@ -1,6 +1,6 @@
 ---
 name: designcode-react-native
-description: "DesignCode course: ReactNativeforDesigners by Meng To. React Native is a popular Javascript framework that builds on top of React by using native components to create a real mobile app indistinguishable from one..."
+description: "DesignCode course: React Native for Designers by Meng To. React Native is a popular Javascript framework that builds on top of React by using native components to create a real mobile app indistinguishable from one..."
 metadata:
   source: "https://designcode.io/courses/react-native"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "react, javascript"
 ---
 
-# ReactNativeforDesigners
+# React Native for Designers
 
 > Course by **Meng To** on DesignCode (12 lessons, ~5h). Source: https://designcode.io/courses/react-native
 

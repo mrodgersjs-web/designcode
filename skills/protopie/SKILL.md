@@ -1,6 +1,6 @@
 ---
 name: designcode-protopie
-description: "DesignCode course: AdvancedPrototypinginProtoPie by Meng To. ProtoPie is a cross-platform prototyping tool that creates prototypes nearly as powerful as those made with code, with half of the efforts, and zero code...."
+description: "DesignCode course: Advanced Prototyping in ProtoPie by Meng To. ProtoPie is a cross-platform prototyping tool that creates prototypes nearly as powerful as those made with code, with half of the efforts, and zero code...."
 metadata:
   source: "https://designcode.io/courses/protopie"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "prototyping, animation, motion, 3d"
 ---
 
-# AdvancedPrototypinginProtoPie
+# Advanced Prototyping in ProtoPie
 
 > Course by **Meng To** on DesignCode (14 lessons, ~3h). Source: https://designcode.io/courses/protopie
 

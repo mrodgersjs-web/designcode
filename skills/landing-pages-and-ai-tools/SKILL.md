@@ -1,6 +1,6 @@
 ---
 name: designcode-landing-pages-and-ai-tools
-description: "DesignCode course: LandingPagesandAITools by Meng To. Design and build distinctive landing pages with Aura, Neuform, and Codex using practical AI workflows."
+description: "DesignCode course: Landing Pages and AI Tools by Meng To. Design and build distinctive landing pages with Aura, Neuform, and Codex using practical AI workflows."
 metadata:
   source: "https://designcode.io/courses/landing-pages-and-ai-tools"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "threejs, 3d, webgl, shaders, ios, react, javascript, codex"
 ---
 
-# LandingPagesandAITools
+# Landing Pages and AI Tools
 
 > Course by **Meng To** on DesignCode (37 lessons, ~13h). Source: https://designcode.io/courses/landing-pages-and-ai-tools
 

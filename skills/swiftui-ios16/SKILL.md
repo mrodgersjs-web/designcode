@@ -1,6 +1,6 @@
 ---
 name: designcode-swiftui-ios16
-description: "DesignCode course: BuildSwiftUIappsforiOS16 by Meng To. Create animated and interactive apps using new iOS 16 techniques using SwiftUI 4 and Xcode 14"
+description: "DesignCode course: Build SwiftUI apps for iOS 16 by Meng To. Create animated and interactive apps using new iOS 16 techniques using SwiftUI 4 and Xcode 14"
 metadata:
   source: "https://designcode.io/courses/swiftui-ios16"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "swiftui, ios, swift, animation, motion, 3d"
 ---
 
-# BuildSwiftUIappsforiOS16
+# Build SwiftUI apps for iOS 16
 
 > Course by **Meng To** on DesignCode (35 lessons, ~5h). Source: https://designcode.io/courses/swiftui-ios16
 

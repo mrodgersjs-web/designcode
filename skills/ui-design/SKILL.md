@@ -1,6 +1,6 @@
 ---
 name: designcode-ui-design
-description: "DesignCode course: UIDesignforDevelopers by Meng To. In this course we'll learn how to use design systems, set up break points, typography, spacing, navigation, size rules for adapting to the iPad, mobile and..."
+description: "DesignCode course: UI Design for Developers by Meng To. In this course we'll learn how to use design systems, set up break points, typography, spacing, navigation, size rules for adapting to the iPad, mobile and..."
 metadata:
   source: "https://designcode.io/courses/ui-design"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "ui-design"
 ---
 
-# UIDesignforDevelopers
+# UI Design for Developers
 
 > Course by **Meng To** on DesignCode (22 lessons, ~4h). Source: https://designcode.io/courses/ui-design
 

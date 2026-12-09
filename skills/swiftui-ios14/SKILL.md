@@ -1,6 +1,6 @@
 ---
 name: designcode-swiftui-ios14
-description: "DesignCode course: SwiftUIforiOS14 by Meng To. Build a multi-platform app from scratch using the new techniques in iOS 14. We'll use the Sidebar and Lazy Grids to make the layout adaptive for iOS,..."
+description: "DesignCode course: SwiftUI for iOS 14 by Meng To. Build a multi-platform app from scratch using the new techniques in iOS 14. We'll use the Sidebar and Lazy Grids to make the layout adaptive for iOS,..."
 metadata:
   source: "https://designcode.io/courses/swiftui-ios14"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "swiftui, ios, swift"
 ---
 
-# SwiftUIforiOS14
+# SwiftUI for iOS 14
 
 > Course by **Meng To** on DesignCode (20 lessons, ~3h). Source: https://designcode.io/courses/swiftui-ios14
 

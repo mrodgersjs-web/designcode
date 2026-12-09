@@ -1,6 +1,6 @@
 ---
 name: designcode-swiftui3
-description: "DesignCode course: BuildanappwithSwiftUIPart3 by Meng To. This course was written for designers and developers who are passionate about design and about building real apps for iOS, iPadOS, macOS, tvOS and watchOS...."
+description: "DesignCode course: Build an app with SwiftUI Part 3 by Meng To. This course was written for designers and developers who are passionate about design and about building real apps for iOS, iPadOS, macOS, tvOS and watchOS...."
 metadata:
   source: "https://designcode.io/courses/swiftui3"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "ios, animation, lottie, motion, 3d, ui-design"
 ---
 
-# BuildanappwithSwiftUIPart3
+# Build an app with SwiftUI Part 3
 
 > Course by **Meng To** on DesignCode (20 lessons, ~4h). Source: https://designcode.io/courses/swiftui3
 

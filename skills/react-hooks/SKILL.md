@@ -1,6 +1,6 @@
 ---
 name: designcode-react-hooks
-description: "DesignCode course: BuildawebappwithReactHooks by Meng To. Learn how we built the new Design+Code site with React Hooks using Gatsby, Netlify, and advanced CSS techniques with Styled Components."
+description: "DesignCode course: Build a web app with React Hooks by Meng To. Learn how we built the new Design+Code site with React Hooks using Gatsby, Netlify, and advanced CSS techniques with Styled Components."
 metadata:
   source: "https://designcode.io/courses/react-hooks"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "react, javascript, animation, motion, 3d"
 ---
 
-# BuildawebappwithReactHooks
+# Build a web app with React Hooks
 
 > Course by **Meng To** on DesignCode (20 lessons, ~4h). Source: https://designcode.io/courses/react-hooks
 

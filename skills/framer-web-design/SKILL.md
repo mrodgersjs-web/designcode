@@ -1,6 +1,6 @@
 ---
 name: designcode-framer-web-design
-description: "DesignCode course: MasterNo-CodeWebDesignwithFramer by Meng To. In this free Framer course, you'll learn to create modern, user-friendly interfaces. Start with dark mode and glass designs, then move from Figma to Framer,..."
+description: "DesignCode course: Master No-Code Web Design with Framer by Meng To. In this free Framer course, you'll learn to create modern, user-friendly interfaces. Start with dark mode and glass designs, then move from Figma to Framer,..."
 metadata:
   source: "https://designcode.io/courses/framer-web-design"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "figma, design-system, framer, no-code, ai, animation, motion, 3d"
 ---
 
-# MasterNo-CodeWebDesignwithFramer
+# Master No-Code Web Design with Framer
 
 > Course by **Meng To** on DesignCode (20 lessons, ~4h). Source: https://designcode.io/courses/framer-web-design
 

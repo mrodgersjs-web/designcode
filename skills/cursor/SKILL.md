@@ -1,6 +1,6 @@
 ---
 name: designcode-cursor
-description: "DesignCode course: CreateyourDreamAppswithCursorandClaudeAI by Meng To. Learn to build your dream web apps from the ground up using Cursor, Claude AI, and a suite of powerful AI tools. This course covers everything you need,..."
+description: "DesignCode course: Create your Dream Apps with Cursor and Claude AI by Meng To. Learn to build your dream web apps from the ground up using Cursor, Claude AI, and a suite of powerful AI tools. This course covers everything you need,..."
 metadata:
   source: "https://designcode.io/courses/cursor"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "figma, design-system, react, javascript, cursor, ai-coding, ide, claude"
 ---
 
-# CreateyourDreamAppswithCursorandClaudeAI
+# Create your Dream Apps with Cursor and Claude AI
 
 > Course by **Meng To** on DesignCode (24 lessons, ~6h). Source: https://designcode.io/courses/cursor
 

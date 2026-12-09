@@ -1,6 +1,6 @@
 ---
 name: designcode-sketch
-description: "DesignCode course: LearnSketch by Meng To. Learn Sketch a design tool entirely vector-based and focused on user interface design"
+description: "DesignCode course: Learn Sketch by Meng To. Learn Sketch a design tool entirely vector-based and focused on user interface design"
 metadata:
   source: "https://designcode.io/courses/sketch"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "ios, framer, no-code, sketch"
 ---
 
-# LearnSketch
+# Learn Sketch
 
 > Course by **Meng To** on DesignCode (21 lessons, ~6h). Source: https://designcode.io/courses/sketch
 

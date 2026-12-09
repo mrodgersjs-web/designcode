@@ -1,6 +1,6 @@
 ---
 name: designcode-openai-codex-masterclass
-description: "DesignCode course: CodexMasterclass:BuildStunningWebsitesandAppswithAI by Meng To. Build polished websites and apps with an end-to-end Codex workflow. Set up projects, choose the right models, research stronger references, connect MCP..."
+description: "DesignCode course: Codex Masterclass: Build Stunning Websites and Apps with AI by Meng To. Build polished websites and apps with an end-to-end Codex workflow. Set up projects, choose the right models, research stronger references, connect MCP..."
 metadata:
   source: "https://designcode.io/courses/openai-codex-masterclass"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "codex, ai, openai, mcp, agents"
 ---
 
-# CodexMasterclass:BuildStunningWebsitesandAppswithAI
+# Codex Masterclass: Build Stunning Websites and Apps with AI
 
 > Course by **Meng To** on DesignCode (8 lessons, ~1h). Source: https://designcode.io/courses/openai-codex-masterclass
 

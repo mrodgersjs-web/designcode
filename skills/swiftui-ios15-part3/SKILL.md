@@ -1,6 +1,6 @@
 ---
 name: designcode-swiftui-ios15-part3
-description: "DesignCode course: BuildaSwiftUIappforiOS15Part3 by Meng To. Design and code a SwiftUI 3 app with custom layouts, animations and gestures using Xcode 13, SF Symbols 3, Canvas, Concurrency, Searchable and a whole lot more"
+description: "DesignCode course: Build a SwiftUI app for iOS 15 Part 3 by Meng To. Design and code a SwiftUI 3 app with custom layouts, animations and gestures using Xcode 13, SF Symbols 3, Canvas, Concurrency, Searchable and a whole lot more"
 metadata:
   source: "https://designcode.io/courses/swiftui-ios15-part3"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "swiftui, ios, swift, animation, motion"
 ---
 
-# BuildaSwiftUIappforiOS15Part3
+# Build a SwiftUI app for iOS 15 Part 3
 
 > Course by **Meng To** on DesignCode (21 lessons, ~3h). Source: https://designcode.io/courses/swiftui-ios15-part3
 

@@ -1,6 +1,6 @@
 ---
 name: designcode-swift4-advanced
-description: "DesignCode course: SwiftAdvanced by Meng To. Learn Swift a robust and intuitive programming language created by Apple for building apps for iOS, Mac, Apple TV and Apple Watch"
+description: "DesignCode course: Swift Advanced by Meng To. Learn Swift a robust and intuitive programming language created by Apple for building apps for iOS, Mac, Apple TV and Apple Watch"
 metadata:
   source: "https://designcode.io/courses/swift4-advanced"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "swift, ios"
 ---
 
-# SwiftAdvanced
+# Swift Advanced
 
 > Course by **Meng To** on DesignCode (22 lessons, ~10h). Source: https://designcode.io/courses/swift4-advanced
 

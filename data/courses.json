@@ -7,7 +7,7 @@
  "courses": [
   {
    "slug": "threejs-landing-pages",
-   "title": "Buildinsanethree.jslandingpages,gamesandappswithAI",
+   "title": "Build insane three.js landing pages, games and apps with AI",
    "description": "In this course Meng To shows how he built Saltmere, a three.js landing page for a made-up coastal observatory, without writing the code himself.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Fthreejs-landing-pages%2Ff88b2b7652746a3e.png?alt=media&token=1ec78e67-90a1-41f0-a677-d832e9e0a8f0",
    "canonical": "https://designcode.io/courses/threejs-landing-pages",
@@ -496,7 +496,7 @@
   },
   {
    "slug": "designcode-webinars",
-   "title": "DesignCodeWebinars:BuildwithAI",
+   "title": "DesignCode Webinars: Build with AI",
    "description": "Explore AI tools and practical design and development workflows with Codex, Claude Code, and Framer in this DesignCode webinar course.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Fdesigncode-webinars%2Fc44080ab41f3afc6%2F02-portrait-hook-1600w.webp?alt=media&token=b781bb72-b827-41b4-8a8d-f2a0681c00e1",
    "canonical": "https://designcode.io/courses/designcode-webinars",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "build-a-threejs-game-with-fable-5-1",
-   "title": "BuildaThree.jsGamewithFable5.1",
+   "title": "Build a Three.js Game with Fable 5.1",
    "description": "Follow Meng as he refines Ashfall, a playable Three.js action RPG, with Fable 5.1. Use visual references and specific prompts to improve the interface,...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Fbuild-a-threejs-game-with-fable-5-1-e3288b8ed9a4d7e0-1600w.webp?alt=media&token=1bdfce75-fcf5-40b3-b7b1-7c5f1f6d5cae",
    "canonical": "https://designcode.io/courses/build-a-threejs-game-with-fable-5-1",
@@ -994,7 +994,7 @@
   },
   {
    "slug": "openai-codex-masterclass",
-   "title": "CodexMasterclass:BuildStunningWebsitesandAppswithAI",
+   "title": "Codex Masterclass: Build Stunning Websites and Apps with AI",
    "description": "Build polished websites and apps with an end-to-end Codex workflow. Set up projects, choose the right models, research stronger references, connect MCP...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Fopenai-codex-masterclass-780da9d86ed95c22-1600w.webp?alt=media&token=8c22fb23-ba00-4ee8-a04c-000dc0891dbe",
    "canonical": "https://designcode.io/courses/openai-codex-masterclass",
@@ -1146,7 +1146,7 @@
   },
   {
    "slug": "landing-pages-and-ai-tools",
-   "title": "LandingPagesandAITools",
+   "title": "Landing Pages and AI Tools",
    "description": "Design and build distinctive landing pages with Aura, Neuform, and Codex using practical AI workflows.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Flanding-pages-and-ai-tools-888f116aabf57766-1600w.webp?alt=media&token=9b7d4bcc-11bf-4ace-981b-2951fb4c33be",
    "canonical": "https://designcode.io/courses/landing-pages-and-ai-tools",
@@ -1897,7 +1897,7 @@
   },
   {
    "slug": "prompt-ui",
-   "title": "MasterAIPromptingforStunningUI",
+   "title": "Master AI Prompting for Stunning UI",
    "description": "Learn how to leverage AI tools like Aura for creating beautiful designs, working with templates, and experimenting with advanced prompts. A concise guide...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Fprompt-ui-8f3439629d14ff8d-1600w.webp?alt=media&token=a9b9ef99-21a6-43f5-8e64-1c655794128e",
    "canonical": "https://designcode.io/courses/prompt-ui",
@@ -2666,7 +2666,7 @@
   },
   {
    "slug": "swiftui-ios18",
-   "title": "BuildSwiftUIappsforiOS18withCursorandXcode",
+   "title": "Build SwiftUI apps for iOS 18 with Cursor and Xcode",
    "description": "In this course, we'll explore the exciting new features of SwiftUI 6 and Xcode 16 for building iOS 18 apps. From mesh gradients and text animations to...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2F5t8k90KIUBKW1P2FkwPs5b%2Fvariants%2FSwiftUI18Cover-1600w.webp?alt=media&token=b265f546-467a-489a-97fe-c0e919a4dfae",
    "canonical": "https://designcode.io/courses/swiftui-ios18",
@@ -2951,7 +2951,7 @@
   },
   {
    "slug": "cursor",
-   "title": "CreateyourDreamAppswithCursorandClaudeAI",
+   "title": "Create your Dream Apps with Cursor and Claude AI",
    "description": "Learn to build your dream web apps from the ground up using Cursor, Claude AI, and a suite of powerful AI tools. This course covers everything you need,...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2F12LOZMVpqQ8BMuhPC5uxuw%2Fvariants%2FCursorCourse-1600w.webp?alt=media&token=e49658aa-173a-4aaa-afd8-32e0a91ab3cd",
    "canonical": "https://designcode.io/courses/cursor",
@@ -3336,7 +3336,7 @@
   },
   {
    "slug": "codux",
-   "title": "BuildaReactSitefromFigmatoCodux",
+   "title": "Build a React Site from Figma to Codux",
    "description": "In this course, you'll learn to build a website from scratch using Codux, starting with a Figma template. You\u2019ll master responsive design, collaborate with...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Fcodux-07ab9286b5c66270-1600w.webp?alt=media&token=f7a48beb-b02e-4361-a309-3b082d6df3e8",
    "canonical": "https://designcode.io/courses/codux",
@@ -3569,7 +3569,7 @@
   },
   {
    "slug": "framer-web-design",
-   "title": "MasterNo-CodeWebDesignwithFramer",
+   "title": "Master No-Code Web Design with Framer",
    "description": "In this free Framer course, you'll learn to create modern, user-friendly interfaces. Start with dark mode and glass designs, then move from Figma to Framer,...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Fframer-web-design-b31e81c3711cabcc-1600w.webp?alt=media&token=1867a49d-b476-44d5-a4c9-fee68c51eb08",
    "canonical": "https://designcode.io/courses/framer-web-design",
@@ -3975,7 +3975,7 @@
   },
   {
    "slug": "swiftui-ios17",
-   "title": "BuildSwiftUIAppsforiOS17",
+   "title": "Build SwiftUI Apps for iOS 17",
    "description": "In this course, we\u2019ll be exploring the fresh and exciting features of SwiftUI 5! As we craft a variety of iOS apps from the ground up, we'll delve deep into...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Fswiftui-ios17-5954450e73b8231f-1600w.webp?alt=media&token=961ebc76-6e41-4f07-8356-fd5ef9dcdca6",
    "canonical": "https://designcode.io/courses/swiftui-ios17",
@@ -4237,7 +4237,7 @@
   },
   {
    "slug": "gpt4",
-   "title": "BuildBeautifulAppswithGPT-4andMidjourney",
+   "title": "Build Beautiful Apps with GPT-4 and Midjourney",
    "description": "Design and develop apps using GPT-4 and Midjourney with prompts for SwiftUI, React, CSS, app concepts, icons, and copywriting",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2F1QJxfr9aayHJhiJQkhiiMP%2Fvariants%2FGPT4-1600w.webp?alt=media&token=6ca82707-e9ee-46c7-8b42-7f9bb17fd2e2",
    "canonical": "https://designcode.io/courses/gpt4",
@@ -4487,7 +4487,7 @@
   },
   {
    "slug": "swiftui-ios16",
-   "title": "BuildSwiftUIappsforiOS16",
+   "title": "Build SwiftUI apps for iOS 16",
    "description": "Create animated and interactive apps using new iOS 16 techniques using SwiftUI 4 and Xcode 14",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2F6nOqw81xPKbXG0cRfKhZjF%2FSwiftUI_iOS16_800x600.png?alt=media&token=b743cfb5-fbe7-48f4-b052-e04d289c474d",
    "canonical": "https://designcode.io/courses/swiftui-ios16",
@@ -5040,7 +5040,7 @@
   },
   {
    "slug": "framer-3d-site",
-   "title": "Builda3DSiteWithoutCodewithFramer",
+   "title": "Build a 3D Site Without Code with Framer",
    "description": "Design and publish a responsive site with 3D animation without writing a single line of code",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2F4hDcE8znFXLNQ4GSsgWS5u%2Fvariants%2FFramer-1600w.webp?alt=media&token=3f6eedd8-7372-4c01-972f-821d075e643a",
    "canonical": "https://designcode.io/courses/framer-3d-site",
@@ -5232,7 +5232,7 @@
   },
   {
    "slug": "spline",
-   "title": "Create3DSitewithSplineandReact",
+   "title": "Create 3D Site with Spline and React",
    "description": "Design and code a landing page with an interactive 3D asset using Spline and CodeSandbox",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2F6mIcwSRcb9VuN0QwZKCiWC%2FSpline_with_React_800x600.png?alt=media&token=f2926030-9dac-41a1-9997-c2f218b0e8e7",
    "canonical": "https://designcode.io/courses/spline",
@@ -5406,7 +5406,7 @@
   },
   {
    "slug": "swiftui-rive",
-   "title": "BuildanAnimatedAppwithRiveandSwiftUI",
+   "title": "Build an Animated App with Rive and SwiftUI",
    "description": "Design and code an iOS app with Rive animated assets, icon animations, custom layouts and interactions",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Fswiftui-rive-81b86a13d19b1838-1600w.webp?alt=media&token=088f3871-a8ca-486a-ac5c-a49f618b7b29",
    "canonical": "https://designcode.io/courses/swiftui-rive",
@@ -5692,7 +5692,7 @@
   },
   {
    "slug": "swiftui-ios15-part3",
-   "title": "BuildaSwiftUIappforiOS15Part3",
+   "title": "Build a SwiftUI app for iOS 15 Part 3",
    "description": "Design and code a SwiftUI 3 app with custom layouts, animations and gestures using Xcode 13, SF Symbols 3, Canvas, Concurrency, Searchable and a whole lot more",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2F3FxBGHOwekFk2ThPyTThmH%2FSwiftUI_iOS15_800x600_cover.png?alt=media&token=5acb39c8-a1e7-4c41-ab73-250a49cbdb04",
    "canonical": "https://designcode.io/courses/swiftui-ios15-part3",
@@ -6034,7 +6034,7 @@
   },
   {
    "slug": "swiftui-ios15-part2",
-   "title": "BuildaSwiftUIappforiOS15Part2",
+   "title": "Build a SwiftUI app for iOS 15 Part 2",
    "description": "Design and code a SwiftUI 3 app with custom layouts, animations and gestures using Xcode 13, SF Symbols 3, Canvas, Concurrency, Searchable and a whole lot more",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2F39ChHqWpTKEYB2fpWnNeUu%2FBuild_an_iOS_app_for_iOS_15_Part_2_800x600_cover.png?alt=media&token=8d65487a-5640-4a13-8102-7fe97229564f",
    "canonical": "https://designcode.io/courses/swiftui-ios15-part2",
@@ -6342,7 +6342,7 @@
   },
   {
    "slug": "swiftui-ios15",
-   "title": "BuildaSwiftUIappforiOS15",
+   "title": "Build a SwiftUI app for iOS 15",
    "description": "Design and code a SwiftUI 3 app with custom layouts, animations and gestures using Xcode 13, SF Symbols 3, Canvas, Concurrency, Searchable and a whole lot more",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2F5mBWBV4vUv4hAFHkXQXgsA%2FBuild_an_iOS_app_for_iOS_15_800x600_cover.png?alt=media&token=85e1a606-9573-4546-9cda-a55e1438807c",
    "canonical": "https://designcode.io/courses/swiftui-ios15",
@@ -6679,7 +6679,7 @@
   },
   {
    "slug": "react-hooks",
-   "title": "BuildawebappwithReactHooks",
+   "title": "Build a web app with React Hooks",
    "description": "Learn how we built the new Design+Code site with React Hooks using Gatsby, Netlify, and advanced CSS techniques with Styled Components.",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Freact-hooks-1c39d9af3271973e-1600w.webp?alt=media&token=bf179165-d7e7-4680-8c30-07eda5cd52a5",
    "canonical": "https://designcode.io/courses/react-hooks",
@@ -7001,7 +7001,7 @@
   },
   {
    "slug": "swiftui-ios14",
-   "title": "SwiftUIforiOS14",
+   "title": "SwiftUI for iOS 14",
    "description": "Build a multi-platform app from scratch using the new techniques in iOS 14. We'll use the Sidebar and Lazy Grids to make the layout adaptive for iOS,...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Fswiftui-ios14-7679997419c91d97-1600w.webp?alt=media&token=adf28ca3-9e8d-47bd-8a16-e1f3d7adff8d",
    "canonical": "https://designcode.io/courses/swiftui-ios14",
@@ -7339,7 +7339,7 @@
   },
   {
    "slug": "ui-design",
-   "title": "UIDesignforDevelopers",
+   "title": "UI Design for Developers",
    "description": "In this course we'll learn how to use design systems, set up break points, typography, spacing, navigation, size rules for adapting to the iPad, mobile and...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2F2Q7hihqJ0CZYg6i5BUx4fg%2FUI_Design_for_Developers.jpg?alt=media&token=12d59e86-6b45-4914-bae5-ca5e23a3a233",
    "canonical": "https://designcode.io/courses/ui-design",
@@ -7701,7 +7701,7 @@
   },
   {
    "slug": "swiftui3",
-   "title": "BuildanappwithSwiftUIPart3",
+   "title": "Build an app with SwiftUI Part 3",
    "description": "This course was written for designers and developers who are passionate about design and about building real apps for iOS, iPadOS, macOS, tvOS and watchOS....",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2F3nWofd1bAByvHrtnvnEuXR%2FSwiftui3.jpg?alt=media&token=cb064faf-3d0e-4d8a-a72e-b1a0be08b297",
    "canonical": "https://designcode.io/courses/swiftui3",
@@ -8024,7 +8024,7 @@
   },
   {
    "slug": "swiftui2",
-   "title": "BuildanappwithSwiftUIPart2",
+   "title": "Build an app with SwiftUI Part 2",
    "description": "This course was written for designers and developers who are passionate about design and about building real apps for iOS, iPadOS, macOS, tvOS and watchOS....",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2FKRoh3tQ96As1xyoFaiHYj%2FSwiftui2.jpg?alt=media&token=e3c29f6b-260d-44b3-8fe6-e6107a3b7744",
    "canonical": "https://designcode.io/courses/swiftui2",
@@ -8357,7 +8357,7 @@
   },
   {
    "slug": "webflow",
-   "title": "BuildafullsiteinWebflow",
+   "title": "Build a full site in Webflow",
    "description": "Webflow is a design tool that can build production-ready experiences without code. You can implement CSS-driven adaptive layouts, build complex interactions...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2F50348bogbK93UjINBPljjU%2Fvariants%2F1._Webflow-1600w.webp?alt=media&token=c57b60d9-7012-4dc6-b38e-f81b457faae5",
    "canonical": "https://designcode.io/courses/webflow",
@@ -8697,7 +8697,7 @@
   },
   {
    "slug": "protopie",
-   "title": "AdvancedPrototypinginProtoPie",
+   "title": "Advanced Prototyping in ProtoPie",
    "description": "ProtoPie is a cross-platform prototyping tool that creates prototypes nearly as powerful as those made with code, with half of the efforts, and zero code....",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Fprotopie-958e7e56ab939f87-1600w.webp?alt=media&token=95bf64e6-45a5-402e-820c-f3a2bec72a0f",
    "canonical": "https://designcode.io/courses/protopie",
@@ -8999,7 +8999,7 @@
   },
   {
    "slug": "swiftui",
-   "title": "BuildanappwithSwiftUIPart1",
+   "title": "Build an app with SwiftUI Part 1",
    "description": "This course was written for designers and developers who are passionate about design and about building real apps for iOS, iPadOS, macOS, tvOS and watchOS....",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcontentful%2Fassets%2F3atoVUu5jW3MIz18LdiwUg%2Fvariants%2Fswiftui-1600w.webp?alt=media&token=49fcb9a3-9518-4622-ac24-fadfc021704c",
    "canonical": "https://designcode.io/courses/swiftui",
@@ -9358,7 +9358,7 @@
   },
   {
    "slug": "react-native-2",
-   "title": "ReactNativeforDesignersPart2",
+   "title": "React Native for Designers Part 2",
    "description": "React Native is a popular Javascript framework that builds on top of React by using native components to create a real mobile app indistinguishable from one...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Freact-native-2-b4d0a4438b99095a-1440w.webp?alt=media&token=ceff2b1b-56c6-431b-9bb7-1836e14cb43e",
    "canonical": "https://designcode.io/courses/react-native-2",
@@ -9561,7 +9561,7 @@
   },
   {
    "slug": "react-native",
-   "title": "ReactNativeforDesigners",
+   "title": "React Native for Designers",
    "description": "React Native is a popular Javascript framework that builds on top of React by using native components to create a real mobile app indistinguishable from one...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Freact-native-0b654b804bfa17f8-1600w.webp?alt=media&token=115da3f6-9ad7-4dde-b8ed-6ce9e4024ef3",
    "canonical": "https://designcode.io/courses/react-native",
@@ -9760,7 +9760,7 @@
   },
   {
    "slug": "figma",
-   "title": "DesignSysteminFigma",
+   "title": "Design System in Figma",
    "description": "Learn how to use and design a collaborative and powerful design system in Figma. Design Systems provide a shared library of reusable components and...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Ffigma-c60c1bc0823c9197-1600w.webp?alt=media&token=e45b986c-6538-4f81-9c11-6985c9e9022f",
    "canonical": "https://designcode.io/courses/figma",
@@ -9993,7 +9993,7 @@
   },
   {
    "slug": "react",
-   "title": "ReactforDesigners",
+   "title": "React for Designers",
    "description": "Learn how to build a modern site using React and the most efficient libraries to get your site/product online. Get familiar with Grid CSS, animations,...",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Freact-e28e04d3b9b220c1-1600w.webp?alt=media&token=298e624c-38bb-4596-810d-a5d230ac21d6",
    "canonical": "https://designcode.io/courses/react",
@@ -10194,7 +10194,7 @@
   },
   {
    "slug": "swift4-advanced",
-   "title": "SwiftAdvanced",
+   "title": "Swift Advanced",
    "description": "Learn Swift a robust and intuitive programming language created by Apple for building apps for iOS, Mac, Apple TV and Apple Watch",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Fswift4-advanced-ae87a666fa8f94d9-1600w.webp?alt=media&token=77062d6e-9639-40a2-a1a3-e40c0ef9c627",
    "canonical": "https://designcode.io/courses/swift4-advanced",
@@ -10543,7 +10543,7 @@
   },
   {
    "slug": "swift4",
-   "title": "LearnSwift",
+   "title": "Learn Swift",
    "description": "Learn Swift a robust and intuitive programming language created by Apple for building apps for iOS, Mac, Apple TV and Apple Watch",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Fswift4-05421c8a4171cabb-1600w.webp?alt=media&token=1682721a-50c6-46cf-a1e1-ecfa87199f39",
    "canonical": "https://designcode.io/courses/swift4",
@@ -10850,7 +10850,7 @@
   },
   {
    "slug": "sketch",
-   "title": "LearnSketch",
+   "title": "Learn Sketch",
    "description": "Learn Sketch a design tool entirely vector-based and focused on user interface design",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Fsketch-0db88a73fe127629-1600w.webp?alt=media&token=e3530403-3262-4947-a337-6dd811f938d3",
    "canonical": "https://designcode.io/courses/sketch",
@@ -11221,7 +11221,7 @@
   },
   {
    "slug": "ios11-design",
-   "title": "LearniOS11Design",
+   "title": "Learn iOS 11 Design",
    "description": "Learn colors, typography and layout for iOS 8",
    "og_image": "https://firebasestorage.googleapis.com/v0/b/designcodeio.appspot.com/o/public%2Fcourse-covers%2Foptimized%2Fios11-design-ebf3121a45275b6b-1600w.webp?alt=media&token=26268f79-42de-424b-9426-1169e9a2cbda",
    "canonical": "https://designcode.io/courses/ios11-design",

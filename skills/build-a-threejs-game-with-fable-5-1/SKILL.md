@@ -1,6 +1,6 @@
 ---
 name: designcode-build-a-threejs-game-with-fable-5-1
-description: "DesignCode course: BuildaThree.jsGamewithFable5.1 by Meng To. Follow Meng as he refines Ashfall, a playable Three.js action RPG, with Fable 5.1. Use visual references and specific prompts to improve the interface,..."
+description: "DesignCode course: Build a Three.js Game with Fable 5.1 by Meng To. Follow Meng as he refines Ashfall, a playable Three.js action RPG, with Fable 5.1. Use visual references and specific prompts to improve the interface,..."
 metadata:
   source: "https://designcode.io/courses/build-a-threejs-game-with-fable-5-1"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "threejs, 3d, webgl, shaders, react, javascript, ui-design"
 ---
 
-# BuildaThree.jsGamewithFable5.1
+# Build a Three.js Game with Fable 5.1
 
 > Course by **Meng To** on DesignCode (10 lessons, ~1h). Source: https://designcode.io/courses/build-a-threejs-game-with-fable-5-1
 

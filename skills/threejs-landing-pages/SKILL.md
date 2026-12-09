@@ -1,6 +1,6 @@
 ---
 name: designcode-threejs-landing-pages
-description: "DesignCode course: Buildinsanethree.jslandingpages,gamesandappswithAI by Meng To. In this course Meng To shows how he built Saltmere, a three.js landing page for a made-up coastal observatory, without writing the code himself."
+description: "DesignCode course: Build insane three.js landing pages, games and apps with AI by Meng To. In this course Meng To shows how he built Saltmere, a three.js landing page for a made-up coastal observatory, without writing the code himself."
 metadata:
   source: "https://designcode.io/courses/threejs-landing-pages"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "threejs, 3d, webgl, shaders, ai, agents, automation, landing-pages"
 ---
 
-# Buildinsanethree.jslandingpages,gamesandappswithAI
+# Build insane three.js landing pages, games and apps with AI
 
 > Course by **Meng To** on DesignCode (19 lessons, ~3h). Source: https://designcode.io/courses/threejs-landing-pages
 

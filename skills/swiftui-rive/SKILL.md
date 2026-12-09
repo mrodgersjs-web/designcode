@@ -1,6 +1,6 @@
 ---
 name: designcode-swiftui-rive
-description: "DesignCode course: BuildanAnimatedAppwithRiveandSwiftUI by Meng To. Design and code an iOS app with Rive animated assets, icon animations, custom layouts and interactions"
+description: "DesignCode course: Build an Animated App with Rive and SwiftUI by Meng To. Design and code an iOS app with Rive animated assets, icon animations, custom layouts and interactions"
 metadata:
   source: "https://designcode.io/courses/swiftui-rive"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "swiftui, ios, swift, animation, rive, motion"
 ---
 
-# BuildanAnimatedAppwithRiveandSwiftUI
+# Build an Animated App with Rive and SwiftUI
 
 > Course by **Meng To** on DesignCode (15 lessons, ~3h). Source: https://designcode.io/courses/swiftui-rive
 

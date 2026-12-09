@@ -1,6 +1,6 @@
 ---
 name: designcode-ios11-design
-description: "DesignCode course: LearniOS11Design by Meng To. Learn colors, typography and layout for iOS 8"
+description: "DesignCode course: Learn iOS 11 Design by Meng To. Learn colors, typography and layout for iOS 8"
 metadata:
   source: "https://designcode.io/courses/ios11-design"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "ios, ui-design"
 ---
 
-# LearniOS11Design
+# Learn iOS 11 Design
 
 > Course by **Meng To** on DesignCode (11 lessons, ~2h). Source: https://designcode.io/courses/ios11-design
 

@@ -1,6 +1,6 @@
 ---
 name: designcode-swiftui-ios18
-description: "DesignCode course: BuildSwiftUIappsforiOS18withCursorandXcode by Meng To. In this course, we'll explore the exciting new features of SwiftUI 6 and Xcode 16 for building iOS 18 apps. From mesh gradients and text animations to..."
+description: "DesignCode course: Build SwiftUI apps for iOS 18 with Cursor and Xcode by Meng To. In this course, we'll explore the exciting new features of SwiftUI 6 and Xcode 16 for building iOS 18 apps. From mesh gradients and text animations to..."
 metadata:
   source: "https://designcode.io/courses/swiftui-ios18"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "swiftui, ios, swift, figma, design-system, cursor, ai-coding, ide"
 ---
 
-# BuildSwiftUIappsforiOS18withCursorandXcode
+# Build SwiftUI apps for iOS 18 with Cursor and Xcode
 
 > Course by **Meng To** on DesignCode (17 lessons, ~5h). Source: https://designcode.io/courses/swiftui-ios18
 

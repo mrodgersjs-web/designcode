@@ -1,6 +1,6 @@
 ---
 name: designcode-prompt-ui
-description: "DesignCode course: MasterAIPromptingforStunningUI by Meng To. Learn how to leverage AI tools like Aura for creating beautiful designs, working with templates, and experimenting with advanced prompts. A concise guide..."
+description: "DesignCode course: Master AI Prompting for Stunning UI by Meng To. Learn how to leverage AI tools like Aura for creating beautiful designs, working with templates, and experimenting with advanced prompts. A concise guide..."
 metadata:
   source: "https://designcode.io/courses/prompt-ui"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "figma, design-system, gpt, openai, ai, prompting, midjourney, ai-image"
 ---
 
-# MasterAIPromptingforStunningUI
+# Master AI Prompting for Stunning UI
 
 > Course by **Meng To** on DesignCode (49 lessons, ~9h). Source: https://designcode.io/courses/prompt-ui
 

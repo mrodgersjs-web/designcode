@@ -1,6 +1,6 @@
 ---
 name: designcode-swiftui-ios17
-description: "DesignCode course: BuildSwiftUIAppsforiOS17 by Meng To. In this course, we’ll be exploring the fresh and exciting features of SwiftUI 5! As we craft a variety of iOS apps from the ground up, we'll delve deep into..."
+description: "DesignCode course: Build SwiftUI Apps for iOS 17 by Meng To. In this course, we’ll be exploring the fresh and exciting features of SwiftUI 5! As we craft a variety of iOS apps from the ground up, we'll delve deep into..."
 metadata:
   source: "https://designcode.io/courses/swiftui-ios17"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "swiftui, ios, swift, animation, motion"
 ---
 
-# BuildSwiftUIAppsforiOS17
+# Build SwiftUI Apps for iOS 17
 
 > Course by **Meng To** on DesignCode (16 lessons, ~4h). Source: https://designcode.io/courses/swiftui-ios17
 

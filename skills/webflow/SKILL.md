@@ -1,6 +1,6 @@
 ---
 name: designcode-webflow
-description: "DesignCode course: BuildafullsiteinWebflow by Meng To. Webflow is a design tool that can build production-ready experiences without code. You can implement CSS-driven adaptive layouts, build complex interactions..."
+description: "DesignCode course: Build a full site in Webflow by Meng To. Webflow is a design tool that can build production-ready experiences without code. You can implement CSS-driven adaptive layouts, build complex interactions..."
 metadata:
   source: "https://designcode.io/courses/webflow"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "animation, lottie, webflow, no-code, motion"
 ---
 
-# BuildafullsiteinWebflow
+# Build a full site in Webflow
 
 > Course by **Meng To** on DesignCode (14 lessons, ~4h). Source: https://designcode.io/courses/webflow
 

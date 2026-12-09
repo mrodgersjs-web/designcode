@@ -1,6 +1,6 @@
 ---
 name: designcode-react
-description: "DesignCode course: ReactforDesigners by Meng To. Learn how to build a modern site using React and the most efficient libraries to get your site/product online. Get familiar with Grid CSS, animations,..."
+description: "DesignCode course: React for Designers by Meng To. Learn how to build a modern site using React and the most efficient libraries to get your site/product online. Get familiar with Grid CSS, animations,..."
 metadata:
   source: "https://designcode.io/courses/react"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "react, javascript, animation, motion"
 ---
 
-# ReactforDesigners
+# React for Designers
 
 > Course by **Meng To** on DesignCode (12 lessons, ~4h). Source: https://designcode.io/courses/react
 

@@ -1,6 +1,6 @@
 ---
 name: designcode-designcode-webinars
-description: "DesignCode course: DesignCodeWebinars:BuildwithAI by Meng To. Explore AI tools and practical design and development workflows with Codex, Claude Code, and Framer in this DesignCode webinar course."
+description: "DesignCode course: DesignCode Webinars: Build with AI by Meng To. Explore AI tools and practical design and development workflows with Codex, Claude Code, and Framer in this DesignCode webinar course."
 metadata:
   source: "https://designcode.io/courses/designcode-webinars"
   instructor: "Meng To"
@@ -9,7 +9,7 @@ metadata:
   topics: "framer, no-code, claude, ai, llm, codex, openai, gpt"
 ---
 
-# DesignCodeWebinars:BuildwithAI
+# DesignCode Webinars: Build with AI
 
 > Course by **Meng To** on DesignCode (13 lessons, ~10h). Source: https://designcode.io/courses/designcode-webinars
 
@@ -48,6 +48,7 @@ Explore AI tools and practical design and development workflows with Codex, Clau
 
 ## Free preview lessons
 
+- none
 
 ## Lesson topics in this course
 

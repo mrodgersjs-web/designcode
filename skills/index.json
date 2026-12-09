@@ -6,7 +6,7 @@
  "skills": [
   {
    "slug": "threejs-landing-pages",
-   "title": "Buildinsanethree.jslandingpages,gamesandappswithAI",
+   "title": "Build insane three.js landing pages, games and apps with AI",
    "source_url": "https://designcode.io/courses/threejs-landing-pages",
    "instructor": "Meng To",
    "skill_path": "skills/threejs-landing-pages/SKILL.md",
@@ -27,7 +27,7 @@
   },
   {
    "slug": "designcode-webinars",
-   "title": "DesignCodeWebinars:BuildwithAI",
+   "title": "DesignCode Webinars: Build with AI",
    "source_url": "https://designcode.io/courses/designcode-webinars",
    "instructor": "Meng To",
    "skill_path": "skills/designcode-webinars/SKILL.md",
@@ -48,7 +48,7 @@
   },
   {
    "slug": "build-a-threejs-game-with-fable-5-1",
-   "title": "BuildaThree.jsGamewithFable5.1",
+   "title": "Build a Three.js Game with Fable 5.1",
    "source_url": "https://designcode.io/courses/build-a-threejs-game-with-fable-5-1",
    "instructor": "Meng To",
    "skill_path": "skills/build-a-threejs-game-with-fable-5-1/SKILL.md",
@@ -68,7 +68,7 @@
   },
   {
    "slug": "openai-codex-masterclass",
-   "title": "CodexMasterclass:BuildStunningWebsitesandAppswithAI",
+   "title": "Codex Masterclass: Build Stunning Websites and Apps with AI",
    "source_url": "https://designcode.io/courses/openai-codex-masterclass",
    "instructor": "Meng To",
    "skill_path": "skills/openai-codex-masterclass/SKILL.md",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "landing-pages-and-ai-tools",
-   "title": "LandingPagesandAITools",
+   "title": "Landing Pages and AI Tools",
    "source_url": "https://designcode.io/courses/landing-pages-and-ai-tools",
    "instructor": "Meng To",
    "skill_path": "skills/landing-pages-and-ai-tools/SKILL.md",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "prompt-ui",
-   "title": "MasterAIPromptingforStunningUI",
+   "title": "Master AI Prompting for Stunning UI",
    "source_url": "https://designcode.io/courses/prompt-ui",
    "instructor": "Meng To",
    "skill_path": "skills/prompt-ui/SKILL.md",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "swiftui-ios18",
-   "title": "BuildSwiftUIappsforiOS18withCursorandXcode",
+   "title": "Build SwiftUI apps for iOS 18 with Cursor and Xcode",
    "source_url": "https://designcode.io/courses/swiftui-ios18",
    "instructor": "Meng To",
    "skill_path": "skills/swiftui-ios18/SKILL.md",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "cursor",
-   "title": "CreateyourDreamAppswithCursorandClaudeAI",
+   "title": "Create your Dream Apps with Cursor and Claude AI",
    "source_url": "https://designcode.io/courses/cursor",
    "instructor": "Meng To",
    "skill_path": "skills/cursor/SKILL.md",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "codux",
-   "title": "BuildaReactSitefromFigmatoCodux",
+   "title": "Build a React Site from Figma to Codux",
    "source_url": "https://designcode.io/courses/codux",
    "instructor": "Meng To",
    "skill_path": "skills/codux/SKILL.md",
@@ -189,7 +189,7 @@
   },
   {
    "slug": "framer-web-design",
-   "title": "MasterNo-CodeWebDesignwithFramer",
+   "title": "Master No-Code Web Design with Framer",
    "source_url": "https://designcode.io/courses/framer-web-design",
    "instructor": "Meng To",
    "skill_path": "skills/framer-web-design/SKILL.md",
@@ -210,7 +210,7 @@
   },
   {
    "slug": "swiftui-ios17",
-   "title": "BuildSwiftUIAppsforiOS17",
+   "title": "Build SwiftUI Apps for iOS 17",
    "source_url": "https://designcode.io/courses/swiftui-ios17",
    "instructor": "Meng To",
    "skill_path": "skills/swiftui-ios17/SKILL.md",
@@ -228,7 +228,7 @@
   },
   {
    "slug": "gpt4",
-   "title": "BuildBeautifulAppswithGPT-4andMidjourney",
+   "title": "Build Beautiful Apps with GPT-4 and Midjourney",
    "source_url": "https://designcode.io/courses/gpt4",
    "instructor": "Meng To",
    "skill_path": "skills/gpt4/SKILL.md",
@@ -249,7 +249,7 @@
   },
   {
    "slug": "swiftui-ios16",
-   "title": "BuildSwiftUIappsforiOS16",
+   "title": "Build SwiftUI apps for iOS 16",
    "source_url": "https://designcode.io/courses/swiftui-ios16",
    "instructor": "Meng To",
    "skill_path": "skills/swiftui-ios16/SKILL.md",
@@ -268,7 +268,7 @@
   },
   {
    "slug": "framer-3d-site",
-   "title": "Builda3DSiteWithoutCodewithFramer",
+   "title": "Build a 3D Site Without Code with Framer",
    "source_url": "https://designcode.io/courses/framer-3d-site",
    "instructor": "Meng To",
    "skill_path": "skills/framer-3d-site/SKILL.md",
@@ -286,7 +286,7 @@
   },
   {
    "slug": "spline",
-   "title": "Create3DSitewithSplineandReact",
+   "title": "Create 3D Site with Spline and React",
    "source_url": "https://designcode.io/courses/spline",
    "instructor": "Meng To",
    "skill_path": "skills/spline/SKILL.md",
@@ -306,7 +306,7 @@
   },
   {
    "slug": "swiftui-rive",
-   "title": "BuildanAnimatedAppwithRiveandSwiftUI",
+   "title": "Build an Animated App with Rive and SwiftUI",
    "source_url": "https://designcode.io/courses/swiftui-rive",
    "instructor": "Meng To",
    "skill_path": "skills/swiftui-rive/SKILL.md",
@@ -325,7 +325,7 @@
   },
   {
    "slug": "swiftui-ios15-part3",
-   "title": "BuildaSwiftUIappforiOS15Part3",
+   "title": "Build a SwiftUI app for iOS 15 Part 3",
    "source_url": "https://designcode.io/courses/swiftui-ios15-part3",
    "instructor": "Meng To",
    "skill_path": "skills/swiftui-ios15-part3/SKILL.md",
@@ -343,7 +343,7 @@
   },
   {
    "slug": "swiftui-ios15-part2",
-   "title": "BuildaSwiftUIappforiOS15Part2",
+   "title": "Build a SwiftUI app for iOS 15 Part 2",
    "source_url": "https://designcode.io/courses/swiftui-ios15-part2",
    "instructor": "Meng To",
    "skill_path": "skills/swiftui-ios15-part2/SKILL.md",
@@ -362,7 +362,7 @@
   },
   {
    "slug": "swiftui-ios15",
-   "title": "BuildaSwiftUIappforiOS15",
+   "title": "Build a SwiftUI app for iOS 15",
    "source_url": "https://designcode.io/courses/swiftui-ios15",
    "instructor": "Meng To",
    "skill_path": "skills/swiftui-ios15/SKILL.md",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "react-hooks",
-   "title": "BuildawebappwithReactHooks",
+   "title": "Build a web app with React Hooks",
    "source_url": "https://designcode.io/courses/react-hooks",
    "instructor": "Meng To",
    "skill_path": "skills/react-hooks/SKILL.md",
@@ -398,7 +398,7 @@
   },
   {
    "slug": "swiftui-ios14",
-   "title": "SwiftUIforiOS14",
+   "title": "SwiftUI for iOS 14",
    "source_url": "https://designcode.io/courses/swiftui-ios14",
    "instructor": "Meng To",
    "skill_path": "skills/swiftui-ios14/SKILL.md",
@@ -414,7 +414,7 @@
   },
   {
    "slug": "ui-design",
-   "title": "UIDesignforDevelopers",
+   "title": "UI Design for Developers",
    "source_url": "https://designcode.io/courses/ui-design",
    "instructor": "Meng To",
    "skill_path": "skills/ui-design/SKILL.md",
@@ -428,7 +428,7 @@
   },
   {
    "slug": "swiftui3",
-   "title": "BuildanappwithSwiftUIPart3",
+   "title": "Build an app with SwiftUI Part 3",
    "source_url": "https://designcode.io/courses/swiftui3",
    "instructor": "Meng To",
    "skill_path": "skills/swiftui3/SKILL.md",
@@ -447,7 +447,7 @@
   },
   {
    "slug": "swiftui2",
-   "title": "BuildanappwithSwiftUIPart2",
+   "title": "Build an app with SwiftUI Part 2",
    "source_url": "https://designcode.io/courses/swiftui2",
    "instructor": "Meng To",
    "skill_path": "skills/swiftui2/SKILL.md",
@@ -463,7 +463,7 @@
   },
   {
    "slug": "webflow",
-   "title": "BuildafullsiteinWebflow",
+   "title": "Build a full site in Webflow",
    "source_url": "https://designcode.io/courses/webflow",
    "instructor": "Meng To",
    "skill_path": "skills/webflow/SKILL.md",
@@ -481,7 +481,7 @@
   },
   {
    "slug": "protopie",
-   "title": "AdvancedPrototypinginProtoPie",
+   "title": "Advanced Prototyping in ProtoPie",
    "source_url": "https://designcode.io/courses/protopie",
    "instructor": "Meng To",
    "skill_path": "skills/protopie/SKILL.md",
@@ -498,7 +498,7 @@
   },
   {
    "slug": "swiftui",
-   "title": "BuildanappwithSwiftUIPart1",
+   "title": "Build an app with SwiftUI Part 1",
    "source_url": "https://designcode.io/courses/swiftui",
    "instructor": "Meng To",
    "skill_path": "skills/swiftui/SKILL.md",
@@ -517,7 +517,7 @@
   },
   {
    "slug": "react-native-2",
-   "title": "ReactNativeforDesignersPart2",
+   "title": "React Native for Designers Part 2",
    "source_url": "https://designcode.io/courses/react-native-2",
    "instructor": "Meng To",
    "skill_path": "skills/react-native-2/SKILL.md",
@@ -536,7 +536,7 @@
   },
   {
    "slug": "react-native",
-   "title": "ReactNativeforDesigners",
+   "title": "React Native for Designers",
    "source_url": "https://designcode.io/courses/react-native",
    "instructor": "Meng To",
    "skill_path": "skills/react-native/SKILL.md",
@@ -551,7 +551,7 @@
   },
   {
    "slug": "figma",
-   "title": "DesignSysteminFigma",
+   "title": "Design System in Figma",
    "source_url": "https://designcode.io/courses/figma",
    "instructor": "Meng To",
    "skill_path": "skills/figma/SKILL.md",
@@ -566,7 +566,7 @@
   },
   {
    "slug": "react",
-   "title": "ReactforDesigners",
+   "title": "React for Designers",
    "source_url": "https://designcode.io/courses/react",
    "instructor": "Meng To",
    "skill_path": "skills/react/SKILL.md",
@@ -583,7 +583,7 @@
   },
   {
    "slug": "swift4-advanced",
-   "title": "SwiftAdvanced",
+   "title": "Swift Advanced",
    "source_url": "https://designcode.io/courses/swift4-advanced",
    "instructor": "Meng To",
    "skill_path": "skills/swift4-advanced/SKILL.md",
@@ -598,7 +598,7 @@
   },
   {
    "slug": "swift4",
-   "title": "LearnSwift",
+   "title": "Learn Swift",
    "source_url": "https://designcode.io/courses/swift4",
    "instructor": "Meng To",
    "skill_path": "skills/swift4/SKILL.md",
@@ -616,7 +616,7 @@
   },
   {
    "slug": "sketch",
-   "title": "LearnSketch",
+   "title": "Learn Sketch",
    "source_url": "https://designcode.io/courses/sketch",
    "instructor": "Meng To",
    "skill_path": "skills/sketch/SKILL.md",
@@ -633,7 +633,7 @@
   },
   {
    "slug": "ios11-design",
-   "title": "LearniOS11Design",
+   "title": "Learn iOS 11 Design",
    "source_url": "https://designcode.io/courses/ios11-design",
    "instructor": "Meng To",
    "skill_path": "skills/ios11-design/SKILL.md",
