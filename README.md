@@ -26,11 +26,13 @@ Exit codes: `0` ok, `1` error, `2` bad usage, `3` not found, `4` blocked. Python
 
 | Tool | Purpose |
 |---|---|
-| `designcode_courses_list` | all courses, optional `instructor` filter |
-| `designcode_course_show` | one course, full outline |
-| `designcode_lessons_get` | lessons + notes text, optional single `lesson` |
+| `designcode_courses_list` | all courses (35), optional `instructor` filter |
+| `designcode_course_show` | one course + outline, paginated (`offset`/`limit`, `next_offset`) |
+| `designcode_lessons_get` | lessons + notes text (`offset`/`limit`, or single `lesson`) |
 | `designcode_search` | keyword ranking across titles/descriptions/notes |
 | `designcode_skills_list` | the `skills/index.json` routing manifest |
+
+Every response stays under the RIG gateway's ~19K-char text cap: pages are budgeted and oversized lesson text is clipped with `text_truncated: true` (full text is always on disk and via the local CLI).
 
 On the RIG MCP gateway (rig256gb, mcpproxy) this repo is registered as upstream **`designcode-courses`** so it cannot collide with Aside's paid `designcode` MCP entry. Register through the gateway meta-tools:
 

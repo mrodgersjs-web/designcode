@@ -34,6 +34,33 @@ def _load_lessons(course_slug):
     return rows
 
 
+def _fit_row(row, budget):
+    """Shrink a row's text so its JSON fits under budget chars."""
+    est = len(json.dumps(row, ensure_ascii=False))
+    if est <= budget or not row.get("text"):
+        return row
+    over = est - budget
+    text = row["text"]
+    keep = max(0, len(text) - over - 64)
+    return dict(row, text=text[:keep], text_truncated=True)
+
+
+def _budget_page(rows, offset, limit, budget):
+    """Take rows from offset while serialized size stays under budget chars."""
+    out, size = [], 0
+    for r in rows[offset:]:
+        r = _fit_row(r, budget - 500)
+        est = len(json.dumps(r, ensure_ascii=False))
+        if out and size + est > budget:
+            break
+        out.append(r)
+        size += est
+        if len(out) >= limit:
+            break
+    nxt = offset + len(out)
+    return out, (nxt if nxt < len(rows) else None)
+
+
 def _find_course(manifest, slug):
     for c in manifest["courses"]:
         if c["slug"] == slug:
@@ -77,56 +104,47 @@ def cmd_courses_list(manifest, argv):
     return E_OK
 
 
+def _cli_call(argv, tool, args, as_json):
+    try:
+        payload = _dispatch(tool, args)
+    except LookupError as exc:
+        print(str(exc), file=sys.stderr)
+        return E_NOT_FOUND
+    _out(payload, as_json)
+    return E_OK
+
+
 def cmd_courses_show(manifest, argv):
-    as_json = "--json" in argv
     rest = [a for a in argv if not a.startswith("--")]
     if len(rest) < 3:
         print("usage: designcode courses show <slug> [--json]", file=sys.stderr)
         return E_USAGE
-    c = _find_course(manifest, rest[2])
-    if c is None:
-        print(f"course not found: {rest[2]}", file=sys.stderr)
-        return E_NOT_FOUND
-    _out(c, as_json)
-    return E_OK
+    return _cli_call(argv, "designcode_course_show",
+                     {"slug": rest[2], "offset": _flag(argv, "--offset", "0"), "limit": _flag(argv, "--limit", "50")},
+                     "--json" in argv)
 
 
 def cmd_lessons_get(manifest, argv):
-    as_json = "--json" in argv
     rest = [a for a in argv if not a.startswith("--")]
     if len(rest) < 3:
         print("usage: designcode lessons get <course-slug> [--lesson <lesson-slug>] [--json]", file=sys.stderr)
         return E_USAGE
-    c = _find_course(manifest, rest[2])
-    if c is None:
-        print(f"course not found: {rest[2]}", file=sys.stderr)
-        return E_NOT_FOUND
-    texts = _load_lessons(c["slug"])
+    args = {"slug": rest[2], "offset": _flag(argv, "--offset", "0"), "limit": _flag(argv, "--limit", "50")}
     only = _flag(argv, "--lesson")
-    items = []
-    for l in c["lessons"]:
-        if only and l["lesson_slug"] != only:
-            continue
-        row = dict(l)
-        extra = texts.get(l["lesson_slug"], {})
-        if isinstance(extra, str):
-            extra = {"text": extra}
-        if extra:
-            row["text"] = extra.get("text", "")
-            row["og_image"] = extra.get("og_image") or l.get("og_image")
-            row["vimeo_url"] = extra.get("vimeo_url") or l.get("vimeo_url")
-        items.append(row)
-    if only and not items:
-        print(f"lesson not found: {only} in {rest[2]}", file=sys.stderr)
+    if only:
+        args["lesson"] = only
+    if "--json" in argv:
+        return _cli_call(argv, "designcode_lessons_get", args, True)
+    try:
+        payload = _dispatch("designcode_lessons_get", args)
+    except LookupError as exc:
+        print(str(exc), file=sys.stderr)
         return E_NOT_FOUND
-    if as_json:
-        _out({"course": c["slug"], "count": len(items), "lessons": items}, True)
-    else:
-        for it in items:
-            print(f"## {it['n']:02d}. {it['title']} ({it['minutes']} min) — {it['url']}")
-            print()
-            print(it.get("text") or it.get("description") or "")
-            print()
+    for it in payload["lessons"]:
+        print(f"## {it['n']:02d}. {it['title']} ({it['minutes']} min) — {it['url']}")
+        print()
+        print(it.get("text") or it.get("description") or "")
+        print()
     return E_OK
 
 
@@ -209,13 +227,13 @@ TOOLS = [
     },
     {
         "name": "designcode_course_show",
-        "description": "Show one DesignCode course by slug: full outline with lesson slugs, durations, free/Pro access, descriptions, chapters, source URLs.",
-        "inputSchema": {"type": "object", "properties": {"slug": {"type": "string"}}, "required": ["slug"], "additionalProperties": False},
+        "description": "Show one DesignCode course by slug: metadata + lesson outline, paginated (default 25 lessons per page; check lessons_total/next_offset).",
+        "inputSchema": {"type": "object", "properties": {"slug": {"type": "string"}, "offset": {"type": "integer"}, "limit": {"type": "integer", "maximum": 50}}, "required": ["slug"], "additionalProperties": False},
     },
     {
         "name": "designcode_lessons_get",
-        "description": "Get lessons for a course, optionally one lesson by lesson_slug, including scraped lesson notes text.",
-        "inputSchema": {"type": "object", "properties": {"slug": {"type": "string"}, "lesson": {"type": "string"}},
+        "description": "Get lessons for a course (paginated 20/page), optionally one lesson by lesson_slug, including scraped lesson notes text, chapters and source URLs.",
+        "inputSchema": {"type": "object", "properties": {"slug": {"type": "string"}, "lesson": {"type": "string"}, "offset": {"type": "integer"}, "limit": {"type": "integer", "maximum": 50}},
                        "required": ["slug"], "additionalProperties": False},
     },
     {
@@ -256,7 +274,14 @@ def _dispatch(name, args):
         if c is None:
             raise LookupError(f"course not found: {args.get('slug')}")
         slim = dict(c)
-        slim["lessons"] = [{k: v for k, v in l.items() if k not in ("og_image", "vimeo_url")} for l in c["lessons"]]
+        rows = [{k: v for k, v in l.items() if k not in ("og_image", "vimeo_url", "chapters", "sections")} for l in c["lessons"]]
+        offset = int(args.get("offset") or 0)
+        limit = int(args.get("limit") or 25)
+        page, nxt = _budget_page(rows, offset, limit, 12000)
+        slim["lessons"] = page
+        slim["lessons_total"] = len(rows)
+        slim["lessons_offset"] = offset
+        slim["next_offset"] = nxt
         return slim
     if name == "designcode_lessons_get":
         c = _find_course(manifest, args.get("slug", ""))
@@ -264,6 +289,8 @@ def _dispatch(name, args):
             raise LookupError(f"course not found: {args.get('slug')}")
         texts = _load_lessons(c["slug"])
         items = []
+        offset = int(args.get("offset") or 0)
+        limit = int(args.get("limit") or 20)
         for l in c["lessons"]:
             if args.get("lesson") and l["lesson_slug"] != args["lesson"]:
                 continue
@@ -274,10 +301,17 @@ def _dispatch(name, args):
             row["text"] = extra.get("text")
             row["og_image"] = extra.get("og_image") or l.get("og_image")
             row["vimeo_url"] = extra.get("vimeo_url") or l.get("vimeo_url")
+            row["chapters"] = extra.get("chapters", l.get("chapters", []))
+            row["sections"] = extra.get("sections", l.get("sections", []))
             items.append(row)
         if args.get("lesson") and not items:
             raise LookupError(f"lesson not found: {args.get('lesson')}")
-        return {"course": c["slug"], "count": len(items), "lessons": items}
+        if args.get("lesson"):
+            return {"course": c["slug"], "count": 1, "total_lessons": 1, "offset": 0, "next_offset": None,
+                    "lessons": [_fit_row(items[0], 16000)]}
+        page, nxt = _budget_page(items, offset, limit, 12000)
+        return {"course": c["slug"], "count": len(page), "total_lessons": len(items),
+                "offset": offset, "next_offset": nxt, "lessons": page}
     if name == "designcode_search":
         q = (args.get("query") or "").lower()
         terms = [t for t in re.split(r"\W+", q) if t]
