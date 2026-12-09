@@ -1,0 +1,109 @@
+{
+ "swiftui-rive": [
+  {
+   "n": 1,
+   "lesson_slug": "swiftui-rive-animated-app",
+   "title": "Build an Animated App with Rive and SwiftUI",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-animated-app",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 2,
+   "lesson_slug": "swiftui-rive-background-animation",
+   "title": "Background Animation in Rive",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-background-animation",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 3,
+   "lesson_slug": "swiftui-rive-button-animation",
+   "title": "Button Animation in Rive",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-button-animation",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 4,
+   "lesson_slug": "swiftui-rive-custom-fonts",
+   "title": "Custom Fonts",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-custom-fonts",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 5,
+   "lesson_slug": "swiftui-rive-custom-modal",
+   "title": "Custom Modal",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-custom-modal",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 6,
+   "lesson_slug": "swiftui-rive-modal-transition",
+   "title": "Modal Transition",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-modal-transition",
+   "text": "\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2826\u2827\u2807\u280f\u280b\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827"
+  },
+  {
+   "n": 7,
+   "lesson_slug": "swiftui-rive-loading-success-animation",
+   "title": "Loading and Success Animation",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-loading-success-animation",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 8,
+   "lesson_slug": "swiftui-rive-tabbar-animated-icons",
+   "title": "Tab Bar Animated Icons",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-tabbar-animated-icons",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 9,
+   "lesson_slug": "swiftui-rive-tabbar-selection",
+   "title": "Tab Bar Selection",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-tabbar-selection",
+   "text": "Free LessonTab Bar Selection    Add a selected tab bar animation using Enum and AppStorage7 minSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate20000 commentsLoading...Loading discussion...HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+  },
+  {
+   "n": 10,
+   "lesson_slug": "swiftui-rive-icon-animation",
+   "title": "Icon Animation in Rive",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-icon-animation",
+   "text": "Free LessonIcon Animation in RiveDesign an animated hamburger menu with Rive State Machine that transitions to a close button14 minSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate20000 commentsLoading...Loading discussion...HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+  },
+  {
+   "n": 11,
+   "lesson_slug": "swiftui-rive-layout-card-components",
+   "title": "Layout and Card Components",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-layout-card-components",
+   "text": "Free LessonLayout and Card ComponentsCreate a simple layout with card components and horizontal and vertical scrolls18 minSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate20000 commentsLoading...Loading discussion...HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+  },
+  {
+   "n": 12,
+   "lesson_slug": "swiftui-rive-side-menu-animated-icons",
+   "title": "Side Menu Animated Icons",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-side-menu-animated-icons",
+   "text": "Free LessonSide Menu Animated IconsCreate a side menu with multiple Rive animated icons11 minSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate20000 commentsLoading...Loading discussion...HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+  },
+  {
+   "n": 13,
+   "lesson_slug": "swiftui-rive-side-menu-selection",
+   "title": "Side Menu Selection",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-side-menu-selection",
+   "text": "Free LessonSide Menu SelectionAnimate the list item background during a tap gesture and add more lists and a toggle11 minSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate20000 commentsLoading...Loading discussion...HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+  },
+  {
+   "n": 14,
+   "lesson_slug": "swiftui-rive-side-menu-animation",
+   "title": "Side Menu Animation",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-side-menu-animation",
+   "text": "Free LessonSide Menu AnimationAnimate the side menu from a hamburger menu using 3D transform7 minAnimate Main View\nSince the menu is underneath, we\u2019ll get the main view out of the way and a corner radius to it. The state isOpen that we\u2019re using is already there, from the hamburger menu.\nSWIFT1// Group, before ignoreSafeArea2.mask(RoundedRectangle(cornerRadius: 30, style: .continuous))3.rotation3DEffect(.degrees(isOpen ? 30 : 0), axis: (x: 0, y: -1, z: 0))4.offset(x: isOpen ? 265 : 0)5.scaleEffect(isOpen ? 0.9 : 1)\nAlso, add a background color underneath everything.\nSWIFT1ZStack {2    Color(hex: \"17203A\").ignoresSafeArea()3\t\t4\t\t// Group5}\nAnimation Timing\nIn order to get a transition during the state change, we need to wrap inside withAnimation. Let\u2019s use the spring animation which gives a bounce back effect.\nSWIFT1withAnimation(.spring(response: 0.5, dampingFraction: 0.7)) {2    isOpen.toggle()3}\nAnimate Side Menu\nRight above the background color, we\u2019ll animate the side menu.\nSWIFT1// After Color2SideMenu()3    .opacity(isOpen ? 1 : 0)4    .offset(x: isOpen ? 0 : -300)5    .rotation3DEffect(.degrees(isOpen ? 0 : 30), axis: (x: 0, y: 1, z: 0))\nNext, move the Close button so that it doesn\u2019t overlaps with the content.\nSWIFT1// button before tap gesture2.offset(x: isOpen ? 216 : 0)\nAlso, with the same goal of not overlapping, we should hide the  Tab Bar.\nSWIFT1// TabBar2.offset(y: isOpen ? 300 : 0)Source filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate20000 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+  },
+  {
+   "n": 15,
+   "lesson_slug": "swiftui-rive-main-view-animation",
+   "title": "Main View Animation",
+   "url": "https://designcode.io/courses/swiftui-rive/swiftui-rive-main-view-animation",
+   "text": "Free LessonMain View AnimationAnimate the onboarding view, status bar and tab bar gradient mask15 minSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate20000 commentsLoading...Loading discussion...HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+  }
+ ]
+}

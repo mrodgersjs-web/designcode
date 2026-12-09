@@ -1,0 +1,116 @@
+{
+ "swiftui-ios17": [
+  {
+   "n": 1,
+   "lesson_slug": "swiftui-ios17-intro",
+   "title": "Build SwiftUI apps for iOS 17",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-intro",
+   "text": "\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u2827\u2807\u280f\u280b\u2819\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807"
+  },
+  {
+   "n": 2,
+   "lesson_slug": "swiftui-ios17-visual-editor",
+   "title": "Visual Editor in Xcode 15",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-visual-editor",
+   "text": "Course moduleVisual Editor in Xcode 15Getting started with SwiftUI: A guide for beginners on building an interactive and visually engaging app layout with Xcode 15Welcome to our comprehensive guide to SwiftUI, where we'll be exploring some of the latest features and improvements in Xcode 15, SwiftUI's interactive tools, and how to leverage them to build dynamic, efficient, and visually compelling applications. From understanding the nuances of Live Preview and the Selectable mode, mastering the Visual Editor, to harnessing the power of SF Symbols and dynamic colors, this guide has got you covered. We'll delve into modifying and controlling element properties, working with Dynamic Type, manipulating layouts with stacks, spacers, and dividers, and much more. Whether you're a beginner or a seasoned developer, you'll find insights and techniques to enhance your SwiftUI skills."
+  },
+  {
+   "n": 3,
+   "lesson_slug": "swiftui-ios17-material-and-preview-variants",
+   "title": "Material and Preview Variants",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-material-and-preview-variants",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 4,
+   "lesson_slug": "swiftui-ios17-outline-and-gradients",
+   "title": "Outline and Gradients",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-outline-and-gradients",
+   "text": "Course moduleOutline and GradientsWorking with overlay, stroke options, inner stroke, implementing gradients, and managing specific corner radiusIn this tutorial, we delve into some advanced UI design techniques using Swift and SwiftUI. We explore how to apply overlay gradients to create a modern glass UI, a trend that has grown increasingly popular over recent years. This technique gives your UI a dynamic, light-sensitive appearance that provides a rich, immersive user experience. Even if outlines aren't as common in iOS, we will see their practical applications in dividers and ghost buttons. It's also worth noting that the techniques we're going to cover are applicable across different platforms such as macOS and web interfaces. Let's dive in!"
+  },
+  {
+   "n": 5,
+   "lesson_slug": "swiftui-ios17-animated-sf-symbols-5",
+   "title": "Animated SF Symbols 5",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-animated-sf-symbols-5",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 6,
+   "lesson_slug": "swiftui-ios17-looping-animations",
+   "title": "Looping Animations",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-looping-animations",
+   "text": "Course moduleLooping AnimationsAnimating with SwiftUI: timers, loops, states, and moreIn this tutorial, we'll explore various animation techniques using SwiftUI. We'll cover timers, looping animations, state-driven changes, spring animations, blur and opacity effects, and frame animations."
+  },
+  {
+   "n": 7,
+   "lesson_slug": "swiftui-ios17-phase-animator",
+   "title": "Phase Animator",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-phase-animator",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 8,
+   "lesson_slug": "swiftui-ios17-keyframe-animator",
+   "title": "Keyframe Animator",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-keyframe-animator",
+   "text": "Course moduleKeyframe AnimatorSwiftUI keyframe animator tutorial: how to create and trigger complex animationsSwiftUI brings a new level of control and customization to animations. With the introduction of keyframe animator, you can now create complex animations with ease. In this tutorial, we'll explore how to create a circle, set up animation values, use the keyframe animator, and trigger the animation."
+  },
+  {
+   "n": 9,
+   "lesson_slug": "swiftui-ios17-metal-shaders",
+   "title": "Metal Shaders",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-metal-shaders",
+   "text": "Course moduleMetal ShadersLearn how to apply color, layer and distortion effects in SwiftUI with Metal shadersMetal shaders in SwiftUI allow you to apply stunning visual effects to your UI, such as patterns, pixelation animations, noise animations, and more. These effects can be applied not just to images, but also to outlines, icons, and other UI elements. With Metal shaders, you can tap into the power of gaming frameworks and create immersive experiences in your SwiftUI apps. In this tutorial, we'll explore how to add Metal shaders to SwiftUI views and leverage the amazing effects they offer."
+  },
+  {
+   "n": 10,
+   "lesson_slug": "swiftui-ios17-advanced-shaders",
+   "title": "Advanced Shaders",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-advanced-shaders",
+   "text": "Course moduleAdvanced ShadersCreate stunning visual effects in SwiftUI with Metal shadersLearn how to create advanced shaders and customize visual effects in SwiftUI using Metal. Enable or disable shaders based on user interactions to add depth and dimension to your interface."
+  },
+  {
+   "n": 11,
+   "lesson_slug": "swiftui-ios17-pixellate-animation",
+   "title": "Pixellate Animation",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-pixellate-animation",
+   "text": "Course modulePixellate AnimationAnimate the Pixellate Metal Shader and learn how to use conditional modifiers and AnyViewIn this tutorial, we will learn how to create a pixelate animation effect using SwiftUI. We'll explore different techniques to animate the pixelation and how to reverse the animation. Additionally, we'll learn about conditional modifiers and how to enable or disable a modifier based on a condition. Let's get started!"
+  },
+  {
+   "n": 12,
+   "lesson_slug": "swiftui-ios17-scroll-transition",
+   "title": "Scroll Transition",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-scroll-transition",
+   "text": "Course moduleScroll TransitionLearn how to create scroll animations with effects using the new scroll transition feature in SwiftUIIn this tutorial, we will explore the new scroll transition feature in SwiftUI, which allows us to easily create scroll animations with various effects. By applying the scroll transition modifier to our views, we can add effects to items as they come into view or disappear while scrolling. This tutorial will guide you through the process of organizing your code, creating a scroll view, applying the scroll transition, and exploring different effects."
+  },
+  {
+   "n": 13,
+   "lesson_slug": "swiftui-ios17-data-loop-performance",
+   "title": "Data Loop and Performance",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-data-loop-performance",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 14,
+   "lesson_slug": "swiftui-ios17-text-size-animation",
+   "title": "Text Size Animation",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-text-size-animation",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 15,
+   "lesson_slug": "swiftui-ios17-scroll-view-paging",
+   "title": "Scroll View Paging",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-scroll-view-paging",
+   "text": "Course moduleScroll View PagingCreate a scrollable view with paging behavior using SwiftUIIn this tutorial, we will explore how to create a scrollable view with paging behavior, allowing you to snap items to the right position within the scroll view, regardless of where they stop scrolling."
+  },
+  {
+   "n": 16,
+   "lesson_slug": "swiftui-ios17-adaptive-layout",
+   "title": "Adaptive Layout in SwiftUI",
+   "url": "https://designcode.io/courses/swiftui-ios17/swiftui-ios17-adaptive-layout",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  }
+ ]
+}

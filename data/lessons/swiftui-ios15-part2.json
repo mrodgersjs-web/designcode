@@ -1,0 +1,137 @@
+{
+ "swiftui-ios15-part2": [
+  {
+   "n": 1,
+   "lesson_slug": "swiftui-ios15-part2-custom-navbar",
+   "title": "Build a Custom Nav Bar",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-custom-navbar",
+   "text": "Course moduleBuild a Custom Nav BarLearn how to build your own Navigation Bar with custom stylingIn Part 1 , we learned a lot about the fundamental layout techniques, including how to create a custom Tab Bar with animation. We worked with the new SF Symbols 3 and learned how import SVGs from Figma, then use the new Canvas API with TimelineView. We explored the new List options, set up the project structure and so much more."
+  },
+  {
+   "n": 2,
+   "lesson_slug": "swiftui-ios15-part2-safe-area-inset",
+   "title": "Safe Area Inset and Nav Buttons",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-safe-area-inset",
+   "text": "Course moduleSafe Area Inset and Nav ButtonsCreate a Safe Area for your custom Nav Bar, Tab Bar and buttons to avoid overlapping with the contentLet's learn about Safe Area Inset in SwiftUI because it's essential when you create a custom Nav Bar and Tab Bar since your content needs an offset to avoid overlapping with the bars. You could use the offset modifier or create a fake spacing using a rectangle with clear color, but that can lead to more issues for adapting your layout. Also, the scroll bars will be in the way of the Navigation Bar during scroll. Safe Area Inset is going to solve that problem."
+  },
+  {
+   "n": 3,
+   "lesson_slug": "swiftui-ios15-part2-detect-scroll",
+   "title": "Detect Scroll with Coordinate Space",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-detect-scroll",
+   "text": "\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u2827\u2807\u280f\u280b\u2819\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807"
+  },
+  {
+   "n": 4,
+   "lesson_slug": "swiftui-ios15-part2-sync-states-binding",
+   "title": "Sync States with Binding",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-sync-states-binding",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 5,
+   "lesson_slug": "swiftui-ios15-part2-animatable-font",
+   "title": "Animatable Font",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-animatable-font",
+   "text": "Course moduleAnimatable FontCreate a custom animatable modifier to smoothly animate a text sizeIn this section, we're going to learn how to animate a text. I know it sounds simple, but it's definitely a little complex in any platform, including CSS and SwiftUI. You're probably asking, why don't I just animate the size in the font modifier. Unfortunately, the text size won't animate smoothly. You could use scaleEffect , but it tends to pixelate if you scale up and it won't take a real space in the layout. In SwiftUI, you can use the AnimatableModifier to perfectly animate the font size."
+  },
+  {
+   "n": 6,
+   "lesson_slug": "swiftui-ios15-part2-tab-view-pagination",
+   "title": "Tab View Pagination",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-tab-view-pagination",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 7,
+   "lesson_slug": "swiftui-ios15-part2-parallax-rotation-3d",
+   "title": "Parallax and Rotation 3D Effect",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-parallax-rotation-3d",
+   "text": "Course moduleParallax and Rotation 3D EffectUse GeometryReader to detect the X position and apply a 3D perspective with parallax to your UIAs a follow-up to the previous session, we're going to start animating the Cards with parallax. We're going to use Geometry Reader to detect the X position and apply rotation3DEffect, blur and offset to create some nice effects."
+  },
+  {
+   "n": 8,
+   "lesson_slug": "swiftui-ios15-part2-matched-geometry-effect",
+   "title": "Matched Geometry Effect",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-matched-geometry-effect",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 9,
+   "lesson_slug": "swiftui-ios15-part2-transition-between-views",
+   "title": "Transition Between Views",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-transition-between-views",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 10,
+   "lesson_slug": "swiftui-ios15-part2-passing-namespace",
+   "title": "Passing Namespace",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-passing-namespace",
+   "text": "Course modulePassing NamespaceCreate separate components for your Matched Geometry Effect and synchronize the namespace between multiple viewsIn this session, we're going to restructure the custom transition to work with multiple views instead of a single file. To achieve that we'll need to pass the namespace and synchronize between those views."
+  },
+  {
+   "n": 11,
+   "lesson_slug": "swiftui-ios15-part2-status-bar",
+   "title": "Status Bar and onChange",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-status-bar",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 12,
+   "lesson_slug": "swiftui-ios15-part2-transition-chaining-animation",
+   "title": "Transition and Chaining Animation",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-transition-chaining-animation",
+   "text": "Course moduleTransition and Chaining AnimationCustomize the transition insertion and removal and learn to chain animations with onAppearWhen you transition between two views, there will be elements that didn\u2019t exist before in the full view. Those elements will use the default fade transition and will yield unwanted results. As a result, we should animate them separately with some delay. We can also chain them to make the transition more interesting."
+  },
+  {
+   "n": 13,
+   "lesson_slug": "swiftui-ios15-part2-matched-geometry",
+   "title": "Matched Geometry with Data",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-matched-geometry",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 14,
+   "lesson_slug": "swiftui-ios15-part2-selected-car",
+   "title": "Selected Card",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-selected-car",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 15,
+   "lesson_slug": "swiftui-ios15-part2-environment-objects",
+   "title": "Environment Objects",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-environment-objects",
+   "text": "Course moduleEnvironment ObjectsSynchronize a non-persistent state across the app using environment objects and CombineIn this session, we're going to cover environment objects and it's going to use Combine. The reason why we're doing this is because we want to hide the tab bar when we press on the cards and show it back again when tapping on the close button."
+  },
+  {
+   "n": 16,
+   "lesson_slug": "swiftui-ios15-part2-scroll-parallax",
+   "title": "Scroll Parallax",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-scroll-parallax",
+   "text": "Course moduleScroll ParallaxApply offset and effects at different speed to create a parallax effect during scrollFor a lot of detail screens, when you scroll up, you're going to see a blank space. If you want to make that space more interesting, you can add nice effects like parallax, blur and scale."
+  },
+  {
+   "n": 17,
+   "lesson_slug": "swiftui-ios15-part2-drag-gesture",
+   "title": "Drag Gesture",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-drag-gesture",
+   "text": "Course moduleDrag GestureUse the DragGesture to apply a scale animation to your viewDrag gestures can be a powerful way to perform quick actions like opening or dismissing a view without having to reach a close button that is often located at the far top of the screen. In this session, we\u2019ll learn how to use the DragGesture and set a scale effect using a horizontal pan gesture."
+  },
+  {
+   "n": 18,
+   "lesson_slug": "swiftui-ios15-part2-edge-pan-gesture",
+   "title": "Edge Pan Gesture",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-edge-pan-gesture",
+   "text": "Course moduleEdge Pan GestureLimit the swipe zone and add a dismiss animation with distance configurationsIn this session, we're going to learn how to set the edge pan gesture, which restricts the swipe in the left zone of your screen. Also, we\u2019ll learn to configure the dismiss animation properly by limiting the distance and enable/disable the drag gesture when needed."
+  },
+  {
+   "n": 19,
+   "lesson_slug": "swiftui-ios15-part2-lazy-grid",
+   "title": "Lazy Grid",
+   "url": "https://designcode.io/courses/swiftui-ios15-part2/swiftui-ios15-part2-lazy-grid",
+   "text": "\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u2827\u2807\u280f\u280b\u2819\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807"
+  }
+ ]
+}

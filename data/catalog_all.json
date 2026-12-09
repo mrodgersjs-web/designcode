@@ -1,0 +1,700 @@
+{
+ "source": "designcode.io/courses",
+ "scraped_at": "2026-12-09",
+ "course_count": 99,
+ "courses": [
+  {
+   "slug": "threejs-landing-pages",
+   "title": "Build insane three.js landing pages, games and apps with AI",
+   "instructor": "Meng To",
+   "lessons": 19,
+   "hours": null
+  },
+  {
+   "slug": "designcode-webinars",
+   "title": "DesignCode Webinars: Build with AI",
+   "instructor": "Meng To",
+   "lessons": 13,
+   "hours": null
+  },
+  {
+   "slug": "3d-landing-pages",
+   "title": "Build Interactive 3D Landing Pages with Claude Code and Codex",
+   "instructor": "Samnang Aing",
+   "lessons": 16,
+   "hours": null
+  },
+  {
+   "slug": "blender-with-ai",
+   "title": "Blender with AI",
+   "instructor": "Vanh Roeung",
+   "lessons": 11,
+   "hours": null
+  },
+  {
+   "slug": "claude-web-app",
+   "title": "Build a Web App with Claude",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 12,
+   "hours": null
+  },
+  {
+   "slug": "framer-with-ai",
+   "title": "Framer with Codex and Claude",
+   "instructor": "Sourany Phomhome",
+   "lessons": 8,
+   "hours": 1.1
+  },
+  {
+   "slug": "build-a-threejs-game-with-fable-5-1",
+   "title": "Build a Three.js Game with Fable 5.1",
+   "instructor": "Meng To",
+   "lessons": 10,
+   "hours": 1.1
+  },
+  {
+   "slug": "openai-codex-masterclass",
+   "title": "Codex Masterclass: Build Stunning Websites and Apps with AI",
+   "instructor": "Meng To",
+   "lessons": 8,
+   "hours": 1.1
+  },
+  {
+   "slug": "claude-code-for-vibe-coders",
+   "title": "Claude Code for Vibe Coders: Build Advanced Websites",
+   "instructor": "Vanh Roeung",
+   "lessons": 15,
+   "hours": 2.1
+  },
+  {
+   "slug": "from-inspiration-to-landing-page-with-codex",
+   "title": "From Inspiration to Landing Page with Codex",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 13,
+   "hours": 2.3
+  },
+  {
+   "slug": "claude-design-for-creative-landing-pages",
+   "title": "Claude Design for Creative Landing Pages",
+   "instructor": "Sourany Phomhome",
+   "lessons": 13,
+   "hours": 2.5
+  },
+  {
+   "slug": "ai-website-builders-pick-the-right-tool",
+   "title": "AI Website Builders: Pick the Right Tool",
+   "instructor": "Samnang Aing",
+   "lessons": 11,
+   "hours": 1.7
+  },
+  {
+   "slug": "landing-pages-and-ai-tools",
+   "title": "Landing Pages and AI Tools",
+   "instructor": "Meng To",
+   "lessons": 37,
+   "hours": 12.6
+  },
+  {
+   "slug": "claude-code-and-design",
+   "title": "Claude Code and Claude Design",
+   "instructor": "Vanh Roeung",
+   "lessons": 6,
+   "hours": 3.8
+  },
+  {
+   "slug": "claude-code",
+   "title": "Claude Code Crash Course on Agentic Workflows",
+   "instructor": "Vanh Roeung",
+   "lessons": 8,
+   "hours": null
+  },
+  {
+   "slug": "prompt-ui",
+   "title": "Master AI Prompting for Stunning UI",
+   "instructor": "Meng To",
+   "lessons": 49,
+   "hours": 10.0
+  },
+  {
+   "slug": "agentic-workflows",
+   "title": "Master Agentic Workflows",
+   "instructor": "Vanh Roeung",
+   "lessons": 14,
+   "hours": 2.0
+  },
+  {
+   "slug": "design-multiple-apps-with-figma-and-ai",
+   "title": "Design Multiple Apps with Figma and AI",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 33,
+   "hours": 4.0
+  },
+  {
+   "slug": "ideogram",
+   "title": "AI Design with Ideogram",
+   "instructor": "Akson Phomhome",
+   "lessons": 5,
+   "hours": null
+  },
+  {
+   "slug": "galileo-and-claude-ai",
+   "title": "Design and Code User Interfaces with Galileo and Claude AI",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 27,
+   "hours": 4.0
+  },
+  {
+   "slug": "swiftui-ios18",
+   "title": "Build SwiftUI apps for iOS 18 with Cursor and Xcode",
+   "instructor": "Meng To",
+   "lessons": 17,
+   "hours": 5.0
+  },
+  {
+   "slug": "react-native-ai",
+   "title": "Build a React Native app with Claude AI",
+   "instructor": "Vanh Roeung",
+   "lessons": 64,
+   "hours": 14.0
+  },
+  {
+   "slug": "swiftui-and-claude-ai",
+   "title": "Build a SwiftUI app with Claude AI",
+   "instructor": "Akson Phomhome",
+   "lessons": 35,
+   "hours": 9.0
+  },
+  {
+   "slug": "cursor",
+   "title": "Create your Dream Apps with Cursor and Claude AI",
+   "instructor": "Meng To",
+   "lessons": 24,
+   "hours": 6.0
+  },
+  {
+   "slug": "design-and-prototype-for-ios-18",
+   "title": "Design and Prototype for iOS 18",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 21,
+   "hours": 3.0
+  },
+  {
+   "slug": "prototype-and-code",
+   "title": "Prototype and Code iOS apps in Figma and SwiftUI",
+   "instructor": "Akson Phomhome",
+   "lessons": 20,
+   "hours": 3.0
+  },
+  {
+   "slug": "codux",
+   "title": "Build a React Site from Figma to Codux",
+   "instructor": "Meng To",
+   "lessons": 14,
+   "hours": 2.0
+  },
+  {
+   "slug": "figma-responsive-layouts",
+   "title": "Master Responsive Layouts in Figma",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 15,
+   "hours": 2.0
+  },
+  {
+   "slug": "mobbin-design",
+   "title": "UI UX Design with Mobbin and Figma",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 11,
+   "hours": 2.0
+  },
+  {
+   "slug": "wix-studio",
+   "title": "Build an Interactive Site with Wix Studio",
+   "instructor": "Sourany Phomhome",
+   "lessons": 5,
+   "hours": null
+  },
+  {
+   "slug": "spline-ios",
+   "title": "Create 3D UI for iOS and visionOS in Spline",
+   "instructor": "Akson Phomhome",
+   "lessons": 12,
+   "hours": 3.0
+  },
+  {
+   "slug": "framer-web-design",
+   "title": "Master No-Code Web Design with Framer",
+   "instructor": "Meng To",
+   "lessons": 20,
+   "hours": 4.0
+  },
+  {
+   "slug": "spline-ui",
+   "title": "3D UI Interactive Web Design with Spline",
+   "instructor": "Akson Phomhome",
+   "lessons": 14,
+   "hours": 3.0
+  },
+  {
+   "slug": "swiftui-ios17",
+   "title": "Build SwiftUI Apps for iOS 17",
+   "instructor": "Meng To",
+   "lessons": 16,
+   "hours": 4.0
+  },
+  {
+   "slug": "ios17",
+   "title": "Design and Prototype for iOS 17 in Figma",
+   "instructor": "Akson Phomhome",
+   "lessons": 21,
+   "hours": 6.0
+  },
+  {
+   "slug": "midjourney",
+   "title": "Design and Prototype Apps with Midjourney",
+   "instructor": "Akson Phomhome",
+   "lessons": 33,
+   "hours": 8.0
+  },
+  {
+   "slug": "gpt4",
+   "title": "Build Beautiful Apps with GPT-4 and Midjourney",
+   "instructor": "Meng To",
+   "lessons": 15,
+   "hours": 4.0
+  },
+  {
+   "slug": "app-ui",
+   "title": "iOS Design with Midjourney and Figma",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 9,
+   "hours": null
+  },
+  {
+   "slug": "web-app",
+   "title": "Web App Design using Midjourney and Figma",
+   "instructor": "Akson Phomhome",
+   "lessons": 12,
+   "hours": 2.0
+  },
+  {
+   "slug": "figma-prototyping",
+   "title": "Learn Figma Prototyping",
+   "instructor": "Sourany Phomhome",
+   "lessons": 10,
+   "hours": null
+  },
+  {
+   "slug": "sketch-design",
+   "title": "UI Design for iOS, Android and Web in Sketch",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 9,
+   "hours": null
+  },
+  {
+   "slug": "swiftui-ios16",
+   "title": "Build SwiftUI apps for iOS 16",
+   "instructor": "Meng To",
+   "lessons": 35,
+   "hours": 5.0
+  },
+  {
+   "slug": "play",
+   "title": "Design and Prototype an App with Play",
+   "instructor": "Willie Yam",
+   "lessons": 10,
+   "hours": 3.0
+  },
+  {
+   "slug": "ui-camera",
+   "title": "UI Design a Camera App in Figma",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 5,
+   "hours": null
+  },
+  {
+   "slug": "spline2",
+   "title": "Create a 3D site with game controls in Spline",
+   "instructor": "Willie Yam",
+   "lessons": 10,
+   "hours": 2.0
+  },
+  {
+   "slug": "swiftui-movie-booking",
+   "title": "Build a Movie Booking App in SwiftUI",
+   "instructor": "Willie Yam",
+   "lessons": 12,
+   "hours": null
+  },
+  {
+   "slug": "ios16",
+   "title": "UI Design for iOS 16 in Sketch",
+   "instructor": "Akson Phomhome",
+   "lessons": 12,
+   "hours": 3.0
+  },
+  {
+   "slug": "framer-3d-site",
+   "title": "Build a 3D Site Without Code with Framer",
+   "instructor": "Meng To",
+   "lessons": 10,
+   "hours": 3.0
+  },
+  {
+   "slug": "prototyping-figma",
+   "title": "Prototyping in Figma",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 3,
+   "hours": null
+  },
+  {
+   "slug": "spline",
+   "title": "Create 3D Site with Spline and React",
+   "instructor": "Meng To",
+   "lessons": 9,
+   "hours": null
+  },
+  {
+   "slug": "swiftui-rive",
+   "title": "Build an Animated App with Rive and SwiftUI",
+   "instructor": "Meng To",
+   "lessons": 15,
+   "hours": 3.0
+  },
+  {
+   "slug": "jetpack-compose",
+   "title": "Jetpack Compose for Designers",
+   "instructor": "Sai Kambampati",
+   "lessons": 20,
+   "hours": 4.0
+  },
+  {
+   "slug": "swiftui-ui-animations",
+   "title": "UI and Animations in SwiftUI",
+   "instructor": "Dara To",
+   "lessons": 19,
+   "hours": 4.0
+  },
+  {
+   "slug": "ui-websites",
+   "title": "UI Design Quick Websites in Figma",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 3,
+   "hours": null
+  },
+  {
+   "slug": "quick-apps-android-figma",
+   "title": "UI Design Android Apps in Figma",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 9,
+   "hours": 2.0
+  },
+  {
+   "slug": "ui-smart-home",
+   "title": "UI Design Smart Home App in Figma",
+   "instructor": "Akson Phomhome",
+   "lessons": 7,
+   "hours": 2.0
+  },
+  {
+   "slug": "swiftui-expense-tracker",
+   "title": "Build an Expense Tracker App in SwiftUI",
+   "instructor": "Dara To",
+   "lessons": 10,
+   "hours": 3.0
+  },
+  {
+   "slug": "swiftui-ios15-part3",
+   "title": "Build a SwiftUI app for iOS 15 Part 3",
+   "instructor": "Meng To",
+   "lessons": 21,
+   "hours": 4.0
+  },
+  {
+   "slug": "quick-apps-figma",
+   "title": "UI Design Quick Apps in Figma",
+   "instructor": "Sourasith Phomhome",
+   "lessons": 50,
+   "hours": 12.0
+  },
+  {
+   "slug": "uikit-ios15-part2",
+   "title": "UIKit for iOS 15 Part 2",
+   "instructor": "Sai Kambampati",
+   "lessons": 20,
+   "hours": 3.0
+  },
+  {
+   "slug": "quick-apps-swiftui",
+   "title": "Build Quick Apps with SwiftUI",
+   "instructor": "Stephanie Diep",
+   "lessons": 47,
+   "hours": 11.0
+  },
+  {
+   "slug": "uikit-ios15",
+   "title": "UIKit for iOS 15",
+   "instructor": "Sai Kambampati",
+   "lessons": 20,
+   "hours": 5.0
+  },
+  {
+   "slug": "swiftui-ios15-part2",
+   "title": "Build a SwiftUI app for iOS 15 Part 2",
+   "instructor": "Meng To",
+   "lessons": 19,
+   "hours": 3.0
+  },
+  {
+   "slug": "swiftui-ios15",
+   "title": "Build a SwiftUI app for iOS 15",
+   "instructor": "Meng To",
+   "lessons": 21,
+   "hours": 4.0
+  },
+  {
+   "slug": "advanced-react-hooks",
+   "title": "Advanced React Hooks",
+   "instructor": "Willie Yam",
+   "lessons": 20,
+   "hours": 5.0
+  },
+  {
+   "slug": "swiftui-concurrency",
+   "title": "SwiftUI Concurrency",
+   "instructor": "Stephanie Diep",
+   "lessons": 20,
+   "hours": 3.0
+  },
+  {
+   "slug": "swiftui-combine",
+   "title": "SwiftUI Combine and Data",
+   "instructor": "Stephanie Diep",
+   "lessons": 18,
+   "hours": 3.0
+  },
+  {
+   "slug": "swiftui-advanced",
+   "title": "Advanced Development in SwiftUI",
+   "instructor": "Sai Kambampati",
+   "lessons": 20,
+   "hours": 4.0
+  },
+  {
+   "slug": "flutter-part-2",
+   "title": "Flutter for Designers Part 2",
+   "instructor": "Sai Kambampati",
+   "lessons": 20,
+   "hours": 4.0
+  },
+  {
+   "slug": "react-hooks",
+   "title": "Build a web app with React Hooks",
+   "instructor": "Meng To",
+   "lessons": 20,
+   "hours": 4.0
+  },
+  {
+   "slug": "flutter",
+   "title": "Flutter for Designers",
+   "instructor": "Sai Kambampati",
+   "lessons": 23,
+   "hours": 4.0
+  },
+  {
+   "slug": "swiftui-ios14",
+   "title": "SwiftUI for iOS 14",
+   "instructor": "Meng To",
+   "lessons": 20,
+   "hours": 3.0
+  },
+  {
+   "slug": "ui-design",
+   "title": "UI Design for Developers",
+   "instructor": "Meng To",
+   "lessons": 22,
+   "hours": 3.0
+  },
+  {
+   "slug": "after-effects-promo-video",
+   "title": "Create a Promo Video in After Effects",
+   "instructor": "Daniel Nisttahuz",
+   "lessons": 12,
+   "hours": 2.0
+  },
+  {
+   "slug": "swiftui3",
+   "title": "Build an app with SwiftUI Part 3",
+   "instructor": "Meng To",
+   "lessons": 20,
+   "hours": 4.0
+  },
+  {
+   "slug": "swiftui2",
+   "title": "Build an app with SwiftUI Part 2",
+   "instructor": "Meng To",
+   "lessons": 20,
+   "hours": 4.0
+  },
+  {
+   "slug": "webflow",
+   "title": "Build a full site in Webflow",
+   "instructor": "Meng To",
+   "lessons": 14,
+   "hours": 3.0
+  },
+  {
+   "slug": "protopie",
+   "title": "Advanced Prototyping in ProtoPie",
+   "instructor": "Meng To",
+   "lessons": 14,
+   "hours": 3.0
+  },
+  {
+   "slug": "greensock",
+   "title": "SVG Animations with GreenSock",
+   "instructor": "Christina Gorton",
+   "lessons": 9,
+   "hours": 2.0
+  },
+  {
+   "slug": "swiftui",
+   "title": "Build an app with SwiftUI Part 1",
+   "instructor": "Meng To",
+   "lessons": 20,
+   "hours": 4.0
+  },
+  {
+   "slug": "css",
+   "title": "CSS Layout and Animations",
+   "instructor": "Christina Gorton",
+   "lessons": 9,
+   "hours": 5.0
+  },
+  {
+   "slug": "react-native-2",
+   "title": "React Native for Designers Part 2",
+   "instructor": "Meng To",
+   "lessons": 12,
+   "hours": 3.0
+  },
+  {
+   "slug": "unity",
+   "title": "Unity for Designers",
+   "instructor": "Willie Yam",
+   "lessons": 15,
+   "hours": 5.0
+  },
+  {
+   "slug": "react-native",
+   "title": "React Native for Designers",
+   "instructor": "Meng To",
+   "lessons": 12,
+   "hours": 5.0
+  },
+  {
+   "slug": "vue",
+   "title": "Vue for Designers",
+   "instructor": "Thomas Wang",
+   "lessons": 11,
+   "hours": 4.0
+  },
+  {
+   "slug": "phaser",
+   "title": "Create a Javascript Game",
+   "instructor": "Willie Yam",
+   "lessons": 6,
+   "hours": 2.0
+  },
+  {
+   "slug": "principle",
+   "title": "Animating in Principle",
+   "instructor": "Daniel Nisttahuz",
+   "lessons": 5,
+   "hours": null
+  },
+  {
+   "slug": "figma",
+   "title": "Design System in Figma",
+   "instructor": "Meng To",
+   "lessons": 10,
+   "hours": 3.0
+  },
+  {
+   "slug": "react",
+   "title": "React for Designers",
+   "instructor": "Meng To",
+   "lessons": 12,
+   "hours": 3.0
+  },
+  {
+   "slug": "screenflow",
+   "title": "Video Editing in ScreenFlow",
+   "instructor": "Daniel Nisttahuz",
+   "lessons": 4,
+   "hours": null
+  },
+  {
+   "slug": "sound-design",
+   "title": "Sound Design with Cubase",
+   "instructor": "Ricky Campanelli",
+   "lessons": 5,
+   "hours": 2.0
+  },
+  {
+   "slug": "arkit",
+   "title": "Build an ARKit 2 App",
+   "instructor": "Dara To",
+   "lessons": 11,
+   "hours": 4.0
+  },
+  {
+   "slug": "after-effects-motion-design",
+   "title": "Motion Design in After Effects",
+   "instructor": "Daniel Nisttahuz",
+   "lessons": 8,
+   "hours": 3.0
+  },
+  {
+   "slug": "sketch-plugin",
+   "title": "Create a Sketch Plugin",
+   "instructor": null,
+   "lessons": 7,
+   "hours": 2.0
+  },
+  {
+   "slug": "spritekit",
+   "title": "Create a SpriteKit Game",
+   "instructor": "Willie Yam",
+   "lessons": 9,
+   "hours": 3.0
+  },
+  {
+   "slug": "swift4-advanced",
+   "title": "Swift Advanced",
+   "instructor": "Meng To",
+   "lessons": 22,
+   "hours": 9.0
+  },
+  {
+   "slug": "swift4",
+   "title": "Learn Swift",
+   "instructor": "Meng To",
+   "lessons": 19,
+   "hours": 4.0
+  },
+  {
+   "slug": "sketch",
+   "title": "Learn Sketch",
+   "instructor": "Meng To",
+   "lessons": 21,
+   "hours": 5.0
+  },
+  {
+   "slug": "ios11-design",
+   "title": "Learn iOS 11 Design",
+   "instructor": "Meng To",
+   "lessons": 11,
+   "hours": null
+  }
+ ]
+}

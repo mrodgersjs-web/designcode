@@ -1,0 +1,158 @@
+{
+ "swift4-advanced": [
+  {
+   "n": 1,
+   "lesson_slug": "swift4-tab-bar",
+   "title": "Tab Bar",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-tab-bar",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 2,
+   "lesson_slug": "swift4-navigation-bar",
+   "title": "Navigation Bar",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-navigation-bar",
+   "text": "Course moduleNavigation BarThe anchor of the layoutOf the many ways of building navigation in iOS, there\u2019s a few stock options that come with a lot of convenience and built-in functionalities. Among those is the Navigation Controller. Although fundamental to most of the apps, the Navigation Controller is almost invisible apart from its bar. In this section, we are going to learn about it as a UX pattern and how to apply and customize it."
+  },
+  {
+   "n": 3,
+   "lesson_slug": "swift4-table-view-controller",
+   "title": "Table View Controller",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-table-view-controller",
+   "text": "Course moduleTable View ControllerContacts, messages, bookmarks and all other vertical dataThe iPhone can be used as a one-handed device because of its physical properties but also because it uses some interface conventions. The one convention we are talking about in this section is the vertical scrolling list. Like most brilliant design decisions, the Table View seems a bit too obvious. Nonetheless, its elements and behavior have been tinkered and enhanced throughout the years to become something really recognizable from a UX perspective. In this section, we are going to learn how to setup and place elements in a Table View using its controller class Table View Controller."
+  },
+  {
+   "n": 4,
+   "lesson_slug": "swift4-web-view",
+   "title": "Web View Controller",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-web-view",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 5,
+   "lesson_slug": "swift4-default-transitions",
+   "title": "Default Transitions",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-default-transitions",
+   "text": "Course moduleDefault TransitionsAdd an animation between your screensSingle page apps are no longer a thing in the App Store. Almost every app has multiple screens that cover a lot of different functionalities. Apple supplies us with a wide variety of different APIs to implement various types of transitions when moving from one screen to another. They even provide us an API to create our own transition animations, giving us endless options. We\u2019ll be replicating all of the transitions found on the app, from the very basic ones to the interactive transition when dismissing a section."
+  },
+  {
+   "n": 6,
+   "lesson_slug": "swift4-custom-transitions",
+   "title": "Custom Transitions",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-custom-transitions",
+   "text": "Course moduleCustom TransitionsCreate a seamless animation from one screen to anotherSo far, we covered the default transitions. Although UI Kit offers many of those, these are not expressive enough for our app. The Design+Code app is full of custom transitions that give rise to a much more lively look and feel to the navigation flow. We will review some core concepts of how iOS offers extensibility so you can build transitions."
+  },
+  {
+   "n": 7,
+   "lesson_slug": "swift4-gesture-interactions",
+   "title": "Gesture Interactions",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-gesture-interactions",
+   "text": "Course moduleGesture InteractionsInterface that follows your fingerAt this point, we have fantastic transitions with multiple animations going on. But we want to go even further and have the interface perform interactively. Gestural interactions let you manipulate back and forth by just updating the percentage of the animation."
+  },
+  {
+   "n": 8,
+   "lesson_slug": "swift4-cocoapods",
+   "title": "CocoaPods",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-cocoapods",
+   "text": "Course moduleCocoaPodsDependency manager for your Xcode projectsCocoapods is a dependency manager for your Swift and Objective-C projects. It lets you manage third party code and use it in your own app in a simple way. Currently, it has over 38 thousand libraries and is used in over 2.7 million apps."
+  },
+  {
+   "n": 9,
+   "lesson_slug": "swift4-keyboard-interactions",
+   "title": "Keyboard Interactions",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-keyboard-interactions",
+   "text": "Course moduleKeyboard InteractionsCoordinating avoidance, appearance, and styleThe iOS on-screen keyboard was a breakthrough in mobile user experience. It survived the test of time and the criticism, proving that convenience and versatility prevail in everyday use. In the process of building a UI, dealing with keyboard interaction can be a bit of a hassle. The on-screen keyboard takes up a lot of space and can move in front of your interface obstructing the very view it is editing. To deal with that, Apple has built into the latest iOS release keyboard avoidance for Collection and Table. Nonetheless, there are several cases in which the custom UI does not derive from those. In those special cases, there is always the TPKeyboardAvoiding library for iOS. It offers keyboard avoidance functionality on a minimal setup. In this tutorial, we are going to use this library as a helper to build the Design+Code custom login interface."
+  },
+  {
+   "n": 10,
+   "lesson_slug": "swift4-progress-rings",
+   "title": "Progress Rings",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-progress-rings",
+   "text": "Course moduleProgress RingsUsing third-party components and core animationIn the Design+Code app layout, there are three colored progress rings in the More Scene. In this section, we are going to use the MKRingProgressView library to display progress. Apart from that, we will also use some Core Animation to animate the progress rings from an initial state."
+  },
+  {
+   "n": 11,
+   "lesson_slug": "swift4-delegation",
+   "title": "Delegation",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-delegation",
+   "text": "Course moduleDelegationOne object acting on behalf of anotherBy now, you must be curious about this word. If you search the whole project, you will find a lot of it. Delegation is the pattern by which two halves coordinate behavior by sending messages back and forth and fulfilling each other\u2019s needs. It\u2019s a coupling pattern, and it\u2019s mainly tied to local events. Don\u2019t be skeptical, once you get the concept, you will recognize it everywhere, and you will apply it yourself."
+  },
+  {
+   "n": 12,
+   "lesson_slug": "swift4-multiple-storyboards",
+   "title": "Multiple Storyboards",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-multiple-storyboards",
+   "text": "Course moduleMultiple StoryboardsDivide and conquerStoryboards are an excellent way to visualize and encapsulate user flows. In small projects, one storyboard can be more than enough to display all you app scenes. Just like we do in code, it\u2019s good practice to segregate functionality so it can be easily shared across the app. It is easy to do it using Storyboard References. One of the main advantages of this technique is that it makes it feasible to use Storyboard in a project that involves multiple developers. In this tutorial, we are going to use the refactor feature to split the user interface between many files while also enhancing the Home Scene."
+  },
+  {
+   "n": 13,
+   "lesson_slug": "swift4-dynamic-type",
+   "title": "Dynamic Type",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-dynamic-type",
+   "text": "Course moduleDynamic TypeAccessibility made easyiOS is the pinnacle of Apple\u2019s research on User Experience. It comes from the legacy of OS X and inherits many of its features and characteristics. Among those is the interest in inclusion. In this platform, respect for the needs of the many and the few comes built-in. In this tutorial, we are going to learn how to benefit the interface by leveraging automatic user-configurable font resizing."
+  },
+  {
+   "n": 14,
+   "lesson_slug": "swift4-dark-mode",
+   "title": "Implementing Dark Mode",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-dark-mode",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 15,
+   "lesson_slug": "swift4-json-parsing",
+   "title": "JSON Parsing",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-json-parsing",
+   "text": "Course moduleJSON ParsingYour data in an interchange formatJSON (JavaScript Object Notation) is a data interchange format easy to read and parse for both humans and machines. It\u2019s useful as a general format for sending data over a network connection, saving data to disk, or submitting data to APIs and services from different sources which may have different programming languages. Generating or reading from this format requires the data to be encoded or decoded before using it. Prior to Swift 4 working with JSON in our apps was not a simple straightforward task. Most developers integrated 3rd party libraries or pods that handled the JSON parsing encoding and decoding the data automatically for example ObjectMapper, or libraries where navigating through the JSON data structure was simplified like SwiftyJSON. The other option was to work with the JSONSerialization class that comes in Foundation. This approach required a lot of boilerplate code and parsing a simple JSON data structure could require multiple lines of code which was unnecessary and time-consuming. Luckily in Swift 4 we were introduced to the Encodable and Decodable protocols which make working with JSON a breeze. Introducing Type Safety for our parsing and reducing boilerplate code. These protocols are joined into the Codable typealias as most types will adopt both protocols. The approach discussed in this section can be used to serialize our data into different formats that conform to the Encoder or Decoder protocols, but we\u2019ll focus on the JSON Encoder and JSON Decoder objects for now."
+  },
+  {
+   "n": 16,
+   "lesson_slug": "swift4-core-data",
+   "title": "Core Data",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-core-data",
+   "text": "Course moduleCore DataPersist your data using the built-in frameworkCore Data is an object graph management and persistence framework that you use to manage the model layer objects in your application. Core Data comes with a series of functionalities out of the box that let us save us a lot of time while implementing persistence in our app. We'll be reviewing these functionalities in this section. Being developed by Apple Core Data has a native Xcode integration which allows us to create our model objects in Core Data\u2019s editor."
+  },
+  {
+   "n": 17,
+   "lesson_slug": "swift4-realm",
+   "title": "Realm",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-realm",
+   "text": "Course moduleRealmA simpler, cross-platform databaseIn the previous section, we looked into Apple's persistence framework called Core Data. In this chapter, we'll dive into other solution for adding a local persistence to our apps called Realm. Realm Database is an alternative to Core Data. The Realm Database is a full-featured, object-oriented, cross-platform database that persists data locally on a device. It was built from the ground up to run directly inside phones, tablets, and wearables. It's available for major mobile languages which provides a significant advantage against other solutions if we plan on supporting multiple platforms. Its lightweight and highly performant, capable of handling substantial data loads and running queries in fractions of a second."
+  },
+  {
+   "n": 18,
+   "lesson_slug": "swift4-networking",
+   "title": "Networking Images and HTML",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-networking",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 19,
+   "lesson_slug": "swift4-implementing-search",
+   "title": "Implementing Search",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-implementing-search",
+   "text": "\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2826\u2827\u2807\u280f\u280b\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827"
+  },
+  {
+   "n": 20,
+   "lesson_slug": "swift4-posting-storing",
+   "title": "Posting and Storing Data",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-posting-storing",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 21,
+   "lesson_slug": "swift4-testflight",
+   "title": "TestFlight",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-testflight",
+   "text": "Course moduleTestFlightDistribute your app to beta testersOne of the most important aspects of app development is being able to publish your app and share it with the world. The App Store is the best place to do this but sometimes we need a step in between, and we need to beta test our apps. TestFlight is a beta testing platform which quickly enables users to test your apps by only opening the TestFlight app on their devices. TestFlight is a solution provided by Apple which means that it\u2019s integrated into its whole ecosystem. It works inside iTunesConnect which let developers upload builds directly from Xcode and distribute the app among the testers just by having their email addresses."
+  },
+  {
+   "n": 22,
+   "lesson_slug": "swift4-publish-app-store",
+   "title": "Publish to the App Store",
+   "url": "https://designcode.io/courses/swift4-advanced/swift4-publish-app-store",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  }
+ ]
+}

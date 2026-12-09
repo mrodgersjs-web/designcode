@@ -1,0 +1,144 @@
+{
+ "swiftui": [
+  {
+   "n": 1,
+   "lesson_slug": "swiftui-course",
+   "title": "Learn SwiftUI for iOS 13",
+   "url": "https://designcode.io/courses/swiftui/swiftui-course",
+   "text": "Free LessonLearn SwiftUI for iOS 13 Learn how to code custom UIs, animations, gestures and components in Xcode 1112 minThis Course\nThis course is unlike any other. We care about design and want to make sure that you get better at it in the process. It was written for designers and developers who are passionate about collaborating and building real apps for iOS and macOS. While it's not one codebase for all apps, you learn once and can apply the techniques and controls to all platforms with incredible quality, consistency and performance. It's beginner-friendly, but it's also packed with design tricks and efficient workflows for building great user interfaces and interactions.\nSwiftUI makes it super easy to animate and add gestures to your app. The code is lightweight and easy to understand, even for newcomers who come from React or Flutter.\nRequirements\nMinimal coding experience required, such as in HTML and CSS. Please note that Xcode 11 and Catalina are essential. Once you get everything installed, it'll get a lot friendlier! I added a bunch of troubleshoots at the end of this page to help you navigate the issues you might encounter.\nStates and Animations\nTransitions are like Magic Move in Keynote. You only need to set the states and SwiftUI will figure out for you the transition between the two states.\nSWIFT1@State var show = true2 3.onTapGesture {4    self.show.toggle()5}\nAnimations\nSwiftUI provides a number of ways to animate your transitions. They even have their own physics-based built-in functions that allows you to use overshoot and apply bounciness to your animations.\nSWIFT1// Linear2.animation(.linear)3 4// Ease Animation5.animation(.easeInOut(duration: 0.3))6 7// Animation with Delay8.animation(Animation.easeOut(duration: 0.6).delay(0.1))9 10// Spring11.animation(.spring())\nStacks\nIf you're new to stacks in SwiftUI, I suggest using Spacer a lot. By default, views take min size of child elements. This is an image I made to help you understand.\n\nHere are some of the tricks I've learned while using Stacks in SwiftUI.\nSWIFT1// Stack views vertically and take full height2VStack {3  Spacer()4}5 6// Stack views horizontally and take full width7HStack {8  Spacer()9}10 11// Gap between views12VStack(spacing: 20) {}13 14// Stack views on top of each other in a Z (depth) unit15ZStack { 16    VStack {}17    HStack {}18}19 20// Take maximum width without Spacer()21.frame(minWidth: 0, maxWidth: .infinity)22 23// Align elements to the top left24ZStack(alignment: .topLeading) {}\nSwiftUI for All Devices\nSwiftUI works for iPad, Mac, Apple TV and Watch. There are minimal code changes and you can reuse a lot of the same components. The Stacks, Controls and Layout system will work the same, with a few adjustments. The philosophy for SwiftUI is not to write once, apply everywhere, but to learn once, apply anywhere.\nFor example, modals are automatically contextual giving you the dismiss gesture and sizing them properly for you. Most controls and data work across all platforms, with some minor layout changes and navigation. Those controls will be automatically translated for you, using the appropriate UI for their specific platform. For example, a Picker will look like a List in iOS, but it'll look like a drop-down for Mac.\nSWIFT1// All2ZStack, VStack, HStack, TabView3NavigationView, Picker, Stepper, Slider, etc.4SF Symbols5 6// iPad / Mac7TabView8 9// Mac10Keyboard Shortcuts\nDrag and Drop UI\nViews, Modifiers and Images can be dragged to the Preview and to the code. Everything you build are automatically translated to production code.\nIn code just like in the Preview, you can Command + Click to get a contextual menu where you can Inspect the element and access a bunch of useful options like Embed in VStack or Extract to Subview.\nModifiers\nYou can easily drag and drop Modifiers next to your Views and they can be enhanced with new properties such as colors, transforms, visual effects, built-in controls and gestures.\nSWIFT1.frame(width: 100, height: 100)2.background(Color.blue)3.shadow(radius: 10)4.offset(x: 10, y:10)5.blur()6.padding()\nSF Symbols\nYou'll need to download the newest San Francisco fonts from Apple to open the design files. Apple provides 1000 icons in their new SF Symbols app which can be used as a vector asset in Xcode or in the design tool.\nIn SwiftUI, you can easily generate icons from SF Symbols using their name. Make sure to download the app. Additionally, you can customize the size (small, medium, large) and change the icon color.\nSWIFT1Image(systemName: item.icon)2    .imageScale(.large)3    .foregroundColor(.blue)4    .frame(width: 32, height: 32)\nViews and Controls\nBasic elements you'd find in design tools or more complex and interactive controls like the Toggle, Slider and Data picker are available for free in SwiftUI. They're extremely easy to style and to customize the functionalities and the data.\nSWIFT1Text2Image3Rectangle4Toggle5Picker6Stepper7Slider\nVisual Effects\nSwiftUI gives you a bunch of visual effects for free so that you can play with them. Most importantly, you can even animate them and it'll transition nicely for you!\nSWIFT1.rotationEffect(Angle(degrees: 30))2.rotation3DEffect(Angle(degrees: 60), axis: (x: 0, y: 10, z: 0))3.scaleEffect(0.9)4.blendMode(.hardLight)5.blur(radius: 20)\nUI Components\nJust like in your design system or in React, you should break down your UI as much you can into components. To create a new component, Command + Click on a container like a VStack and select Extract to Subview.\nSWIFT1VStack {2    Text(\"Card Back\")3}4.frame(width: 340, height: 220.0)\nReference the component by writing its name. Components are Views and can still receive additional Modifiers without even passing properties!\nSWIFT1CardView()2    .background(show ? Color.red : Color.blue)3    .cornerRadius(10)\nLive Preview\nWhat's interesting about SwiftUI is that all the changes that you make is live, including the data that you work with. The Debug code allows you to quickly test data and preview environments in Swift UI. It's really powerful for quick iterations.\nYou can preview your SwiftUI design on multiple devices at the same time. You have to Group your Content Views first and you can the preview and data settings. In this case, we're making the Preview window to be adaptive. On top of that, you can Pin your preview so that you'll always see the same screen as you make code changes.\nSWIFT1Group {2    ContentView()3    ContentView()4        .previewLayout(.sizeThatFits) // Preview components5        .environment(\\.sizeCategory, .extraExtraExtraLarge) // Accessibility6        .previewDevice(\"iPhone 8\")  // Specific device7}\nDark Mode\nTo preview your layout in Dark Mode, you need to add a modifier to the Content View in the Debug area. Please note that to make your design work well with Dark mode, you should use their default colors and controls like the Navigation View as much as possible.\nSWIFT1ContentView(courses: testData)2    .environment(\\.colorScheme, .dark)\nDeclarative Code\nIn SwiftUI, you'll write shorter code that's declarative, so it's all about telling what the UI should do. It's readable and straight to the point.\nAuto Indent Code\nAs you edit your code, it will eventually become hard to read, so you can use Re-Indent in Xcode to keep everything clean. This is a bit similar to Prettier, but you have to select the code and press Control + I.\nRound to Nearest Pixel\nSwiftUI does the pixel fitting for you so that your views will look sharp all the time.\n\nSwift Packages\nSwift now has a package manager that lets you easily install third-party libraries from the community. To install a Library, go to your Project Settings > Swift Packages.\n\nInstall Catalina and Xcode 11\nCatalina and Xcode 11 are required to run SwiftUI with the live preview features. To download Xcode, go to the Mac App Store and search for Xcode. Once everything is installed, you'll have to install a bunch of new components and follow the instructions.\n\nYour First SwiftUI App\nTo create an app, click on Create a new Xcode project. Then, select Single-View app. After, you have to set the project settings. The identifier is typically your domain name in reverse. Finally, make sure to check Use SwiftUI.\n\nAfter you finish setting up your app, you'll be greeted with the SwiftUI code editor alongside the Preview. Make sure to click on Resume at the top right to see the results in real-time. You can also hide the Left navigation and right inspector by clicking on the top right buttons.\n\nImporting Assets\nIf you use images or glyphs, you have to import PNG, JPG or PDF assets. Photos are usually saved as JPG while vector glyphs like icons should be in PDF. PNG are used for more complex transparent images that require a level of accuracy and pixel perfection that can't be replicated in PDF, like gradients, drop shadows infused with bitmaps.\nApp Icon\nIn Sketch, you can find a template to create your App Icon. Once you customize the visual, you can export everything to a folder. Then, drag and drop the images into the App Icon inside the Assets. Make sure to remove the unassigned images and move the missing 3 images: Icon.png to 1024, icon_83.5@2x.png to iPad 83.5pt (2x), icon_76@2x.png to iPad 76pt 2x.\n\nColor Sets in Assets\nI recommend setting the colors for your app in advance directly in the Assets. Like this, you can easily reference those colors from the Inspect and from the code. On top of that, those colors will support Light/Dark modes. I prepared an Assets.xcassets folder where you can expand and drag and drop the Colors folder to your assets.\n\nColors set in Assets can be referenced in code like this.\nSWIFT1Color(\"accent\")\nKeyboard Shortcuts\nThe most important Xcode keyboard shortcuts are the following:\n\nCmd + Click: Contextual menu for code or UI.\nOption + Click: Quick info for code.\nCmd + 0: Show/hide Navigator.\nCmd + Shift + L: Insert new element.\nCmd + R: Run the app.\nCmd + . : Stop the app.\n\nApp Name\nTo change your App Name that appears next to your App Icon, you need to go to your Project Settings > Info > Bundle Name.\nTest on Device\nUsing your app on your device is a magical experience. Keep in mind that what you're building is fully native and extremely performant. To be able to test your app on your phone, you'll need a free developer account, and to connect via USB.\nTutorials\nThe tutorials made by Apple are fantastic and extremely well-executed. They tend to speak more to developers though and the complexity jumps VERY quickly. But after you take my course, I believe that you'll be able to go back to those tutorials and understand them a lot better.\nSwiftUI by example\nIf you want quick references to how you do certain things in SwiftUI, I suggest the excellent quick tutorials by Paul Hudson from Hacking with Swift.\nResources\nIt would be impossible to cover everything within such a short period, so it's important to continue your journey with awesome resources. This is an excellent list.\nNewsletters\nThere are excellent newsletters for getting the latest resources about iOS: iOS Dev Weekly and iOS Goodies.\nMore Videos\nIn my YouTube channel, I post a bunch of shorts experiments and new techniques, so if you want to take your SwiftUI skills further, you can check them out.Source filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+  },
+  {
+   "n": 2,
+   "lesson_slug": "swiftui-layout-and-stacks",
+   "title": "Layout and Stacks",
+   "url": "https://designcode.io/courses/swiftui/swiftui-layout-and-stacks",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 3,
+   "lesson_slug": "swiftui-components-and-visual-effects",
+   "title": "Components and Visual Effects 2",
+   "url": "https://designcode.io/courses/swiftui/swiftui-components-and-visual-effects",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 4,
+   "lesson_slug": "swiftui-animations-and-states",
+   "title": "Animations and States",
+   "url": "https://designcode.io/courses/swiftui/swiftui-animations-and-states",
+   "text": "Course moduleAnimations and StatesCreate beautiful animations using states, transitions and actions.Animations in SwiftUI are automatically responsive, interruptible and automatic. There is virtually no set up \u2014 only customizations. Transitions are like Magic Move in Keynote. You only need to set the states and SwiftUI will figure out for you the transition between the two states."
+  },
+  {
+   "n": 5,
+   "lesson_slug": "swiftui-gestures-and-events",
+   "title": "Gestures and Events",
+   "url": "https://designcode.io/courses/swiftui/swiftui-gestures-and-events",
+   "text": "Course moduleGestures and EventsMake your app interactive and animated with the Drag gesture and events in SwiftUI.Since the iPhone X, gestures have become an essential part of the iOS user experience. The drag gesture especially is now more used than ever. You can really elevate your design by allowing people to manipulate your interface like real objects."
+  },
+  {
+   "n": 6,
+   "lesson_slug": "swiftui-timing-curve-and-delay-animation",
+   "title": "Timing Curve and Delay Animation",
+   "url": "https://designcode.io/courses/swiftui/swiftui-timing-curve-and-delay-animation",
+   "text": "Course moduleTiming Curve and Delay AnimationUse bezier curve animation with delay and repeat valuesLearn how to apply multiple transforms to show a screen sliding from the bottom using timing curve values, delay, speed and repeat methods. We'll also use smooth corners for our bottom card animation."
+  },
+  {
+   "n": 7,
+   "lesson_slug": "swiftui-dismiss-and-drag-anchors",
+   "title": "Dismiss and Drag Anchors",
+   "url": "https://designcode.io/courses/swiftui/swiftui-dismiss-and-drag-anchors",
+   "text": "Course moduleDismiss and Drag AnchorsSnap the card to different positions using multiple conditions and operators in SwiftUILet's dive deeper into the gesture events and add conditions to create different anchors for our bottom card UI. We\u2019ll replicate the card interactions found in apps like Apple Maps."
+  },
+  {
+   "n": 8,
+   "lesson_slug": "swiftui-sf-symbols-and-props",
+   "title": "SF Symbols and Props",
+   "url": "https://designcode.io/courses/swiftui/swiftui-sf-symbols-and-props",
+   "text": "Course moduleSF Symbols and PropsHow to use Apple's iOS icons and pass values to componentsWith SF Symbols, you have access to thousands of free icons that are consistent with Apple's system icons. You can even implement them easily in the code and they come with different sizes and outline weight. In this section, we'll learn how to use them and customize. We'll also learn how to pass values to our components."
+  },
+  {
+   "n": 9,
+   "lesson_slug": "swiftui-color-literal-gradient-and-overlay",
+   "title": "Color Literal, Gradient and Overlay",
+   "url": "https://designcode.io/courses/swiftui/swiftui-color-literal-gradient-and-overlay",
+   "text": "Course moduleColor Literal, Gradient and OverlayQuickly edit colors and add gradients and use the overlay modifierXcode has the ability to embed colors directly in code. These colors are called Color Literal and allows you to use a GUI for editing the colors quickly using preset colors or the Mac color picker. We'll also learn how to create a Gradient and use an Overlay modifier to float an element on top."
+  },
+  {
+   "n": 10,
+   "lesson_slug": "swiftui-animation-between-screens",
+   "title": "Animation Between Screens",
+   "url": "https://designcode.io/courses/swiftui/swiftui-animation-between-screens",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 11,
+   "lesson_slug": "swiftui-drag-progress-and-tap-background",
+   "title": "Drag Progress and Tap Background",
+   "url": "https://designcode.io/courses/swiftui/swiftui-drag-progress-and-tap-background",
+   "text": "Course moduleDrag Progress and Tap BackgroundUse the drag values and use them as a progress to animate views in SwiftUIThe Drag Gesture gives us values in real-time. We can use those values and use operators to transform them into a progress that we can translate to animations. In this section, we'll use the position Y and translate it to values that make sense for 3D rotation."
+  },
+  {
+   "n": 12,
+   "lesson_slug": "swiftui-binding-and-screen-size",
+   "title": "Binding and Screen Size",
+   "url": "https://designcode.io/courses/swiftui/swiftui-binding-and-screen-size",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 13,
+   "lesson_slug": "swiftui-scrollview-and-repeat",
+   "title": "ScrollView and Repeat",
+   "url": "https://designcode.io/courses/swiftui/swiftui-scrollview-and-repeat",
+   "text": "Course moduleScrollView and RepeatAdd a horizontal ScrollView to a list of cards in SwiftUIWhen you start having a lot of content, you'll need to allow scrolling. In this section, we'll learn how to design a bunch of cards and wrap them inside a ScrollView so that we can scroll horizontally. You can use this technique to apply scrolling to the rest of your app as well."
+  },
+  {
+   "n": 14,
+   "lesson_slug": "swiftui-data-and-image-literal",
+   "title": "Data and Image Literal",
+   "url": "https://designcode.io/courses/swiftui/swiftui-data-and-image-literal",
+   "text": "Course moduleData and Image LiteralWork with arrays and data models to create a loop of components in SwiftUIWorking with data is necessary for keeping your code clean and separating large amounts of content from the styling. It allows you to loop through multiple items without having to manually code them. Also, as you get more familiar with data, you can manipulate it with powerful functions."
+  },
+  {
+   "n": 15,
+   "lesson_slug": "swiftui-3d-scroll-animation",
+   "title": "3D Scroll Animation",
+   "url": "https://designcode.io/courses/swiftui/swiftui-3d-scroll-animation",
+   "text": "Course module3D Scroll AnimationUse GeometryReader to detect the scroll position and apply 3D animationsThe GeometryReader is very powerful for detecting the size and position of your views. In this section, we'll use the scroll position to apply a 3D transformation to scrolling items."
+  },
+  {
+   "n": 16,
+   "lesson_slug": "swiftui-modal-presentation",
+   "title": "Modal Presentation",
+   "url": "https://designcode.io/courses/swiftui/swiftui-modal-presentation",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 17,
+   "lesson_slug": "swiftui-navigation-view-and-list",
+   "title": "Navigation View and List",
+   "url": "https://designcode.io/courses/swiftui/swiftui-navigation-view-and-list",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 18,
+   "lesson_slug": "swiftui-navigation-style-and-passing-data",
+   "title": "Navigation Style and Passing Data",
+   "url": "https://designcode.io/courses/swiftui/swiftui-navigation-style-and-passing-data",
+   "text": "Course moduleNavigation Style and Passing DataCreate a detail screen for your navigation list itemsWhen you navigate to another screen, you can easily pass data in the destination just like with components. In this section, we're going to add an image to our List and create a detail screen with some layout challenges."
+  },
+  {
+   "n": 19,
+   "lesson_slug": "swiftui-combine-and-edit-data",
+   "title": "Combine and Edit Data",
+   "url": "https://designcode.io/courses/swiftui/swiftui-combine-and-edit-data",
+   "text": "Course moduleCombine and Edit DataLearn how to manipulate external data with built-in functionsAdvanced interactions like swipe to delete and edit mode come for free with NavigationView. Combine allows you to manipulate your data by listening to changes and apply them across components. They're like states, except that they exist externally. In this section, we'll learn how to create a basic store for your data and add records, apply swipe to delete and drag to re-order in a navigation list."
+  },
+  {
+   "n": 20,
+   "lesson_slug": "swiftui-tab-bar-and-test-on-device",
+   "title": "Tab Bar and Test on Device",
+   "url": "https://designcode.io/courses/swiftui/swiftui-tab-bar-and-test-on-device",
+   "text": "Course moduleTab Bar and Test on DeviceIterate your designs quickly with previews and test directly on your device or using the iOS simulatorThe Tab Bar is the recommended way to set up the main navigation for your app. When you have important sections in your app, you should put them in the Tab Bar menu. In this section, we'll learn how to easily set up your tab bar menu and configure the initial screen."
+  }
+ ]
+}

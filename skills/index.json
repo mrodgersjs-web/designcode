@@ -1,0 +1,650 @@
+{
+ "generated": "2026-12-09",
+ "source": "designcode.io",
+ "instructor": "Meng To",
+ "count": 35,
+ "skills": [
+  {
+   "slug": "threejs-landing-pages",
+   "title": "Buildinsanethree.jslandingpages,gamesandappswithAI",
+   "source_url": "https://designcode.io/courses/threejs-landing-pages",
+   "instructor": "Meng To",
+   "skill_path": "skills/threejs-landing-pages/SKILL.md",
+   "lessons": 19,
+   "minutes": 168,
+   "free_lessons": 1,
+   "topics": [
+    "threejs",
+    "3d",
+    "webgl",
+    "shaders",
+    "ai",
+    "agents",
+    "automation",
+    "landing-pages"
+   ],
+   "description": "In this course Meng To shows how he built Saltmere, a three.js landing page for a made-up coastal observatory, without writing the code himself."
+  },
+  {
+   "slug": "designcode-webinars",
+   "title": "DesignCodeWebinars:BuildwithAI",
+   "source_url": "https://designcode.io/courses/designcode-webinars",
+   "instructor": "Meng To",
+   "skill_path": "skills/designcode-webinars/SKILL.md",
+   "lessons": 13,
+   "minutes": 609,
+   "free_lessons": 0,
+   "topics": [
+    "framer",
+    "no-code",
+    "claude",
+    "ai",
+    "llm",
+    "codex",
+    "openai",
+    "gpt"
+   ],
+   "description": "Explore AI tools and practical design and development workflows with Codex, Claude Code, and Framer in this DesignCode webinar course."
+  },
+  {
+   "slug": "build-a-threejs-game-with-fable-5-1",
+   "title": "BuildaThree.jsGamewithFable5.1",
+   "source_url": "https://designcode.io/courses/build-a-threejs-game-with-fable-5-1",
+   "instructor": "Meng To",
+   "skill_path": "skills/build-a-threejs-game-with-fable-5-1/SKILL.md",
+   "lessons": 10,
+   "minutes": 65,
+   "free_lessons": 1,
+   "topics": [
+    "threejs",
+    "3d",
+    "webgl",
+    "shaders",
+    "react",
+    "javascript",
+    "ui-design"
+   ],
+   "description": "Follow Meng as he refines Ashfall, a playable Three.js action RPG, with Fable 5.1. Use visual references and specific prompts to improve the interface,..."
+  },
+  {
+   "slug": "openai-codex-masterclass",
+   "title": "CodexMasterclass:BuildStunningWebsitesandAppswithAI",
+   "source_url": "https://designcode.io/courses/openai-codex-masterclass",
+   "instructor": "Meng To",
+   "skill_path": "skills/openai-codex-masterclass/SKILL.md",
+   "lessons": 8,
+   "minutes": 66,
+   "free_lessons": 1,
+   "topics": [
+    "codex",
+    "ai",
+    "openai",
+    "mcp",
+    "agents"
+   ],
+   "description": "Build polished websites and apps with an end-to-end Codex workflow. Set up projects, choose the right models, research stronger references, connect MCP..."
+  },
+  {
+   "slug": "landing-pages-and-ai-tools",
+   "title": "LandingPagesandAITools",
+   "source_url": "https://designcode.io/courses/landing-pages-and-ai-tools",
+   "instructor": "Meng To",
+   "skill_path": "skills/landing-pages-and-ai-tools/SKILL.md",
+   "lessons": 37,
+   "minutes": 760,
+   "free_lessons": 3,
+   "topics": [
+    "threejs",
+    "3d",
+    "webgl",
+    "shaders",
+    "ios",
+    "react",
+    "javascript",
+    "codex"
+   ],
+   "description": "Design and build distinctive landing pages with Aura, Neuform, and Codex using practical AI workflows."
+  },
+  {
+   "slug": "prompt-ui",
+   "title": "MasterAIPromptingforStunningUI",
+   "source_url": "https://designcode.io/courses/prompt-ui",
+   "instructor": "Meng To",
+   "skill_path": "skills/prompt-ui/SKILL.md",
+   "lessons": 49,
+   "minutes": 554,
+   "free_lessons": 1,
+   "topics": [
+    "figma",
+    "design-system",
+    "gpt",
+    "openai",
+    "ai",
+    "prompting",
+    "midjourney",
+    "ai-image"
+   ],
+   "description": "Learn how to leverage AI tools like Aura for creating beautiful designs, working with templates, and experimenting with advanced prompts. A concise guide..."
+  },
+  {
+   "slug": "swiftui-ios18",
+   "title": "BuildSwiftUIappsforiOS18withCursorandXcode",
+   "source_url": "https://designcode.io/courses/swiftui-ios18",
+   "instructor": "Meng To",
+   "skill_path": "skills/swiftui-ios18/SKILL.md",
+   "lessons": 17,
+   "minutes": 276,
+   "free_lessons": 1,
+   "topics": [
+    "swiftui",
+    "ios",
+    "swift",
+    "figma",
+    "design-system",
+    "cursor",
+    "ai-coding",
+    "ide"
+   ],
+   "description": "In this course, we'll explore the exciting new features of SwiftUI 6 and Xcode 16 for building iOS 18 apps. From mesh gradients and text animations to..."
+  },
+  {
+   "slug": "cursor",
+   "title": "CreateyourDreamAppswithCursorandClaudeAI",
+   "source_url": "https://designcode.io/courses/cursor",
+   "instructor": "Meng To",
+   "skill_path": "skills/cursor/SKILL.md",
+   "lessons": 24,
+   "minutes": 380,
+   "free_lessons": 1,
+   "topics": [
+    "figma",
+    "design-system",
+    "react",
+    "javascript",
+    "cursor",
+    "ai-coding",
+    "ide",
+    "claude"
+   ],
+   "description": "Learn to build your dream web apps from the ground up using Cursor, Claude AI, and a suite of powerful AI tools. This course covers everything you need,..."
+  },
+  {
+   "slug": "codux",
+   "title": "BuildaReactSitefromFigmatoCodux",
+   "source_url": "https://designcode.io/courses/codux",
+   "instructor": "Meng To",
+   "skill_path": "skills/codux/SKILL.md",
+   "lessons": 14,
+   "minutes": 139,
+   "free_lessons": 1,
+   "topics": [
+    "figma",
+    "design-system",
+    "react",
+    "javascript",
+    "ai",
+    "web-design"
+   ],
+   "description": "In this course, you'll learn to build a website from scratch using Codux, starting with a Figma template. You\u2019ll master responsive design, collaborate with..."
+  },
+  {
+   "slug": "framer-web-design",
+   "title": "MasterNo-CodeWebDesignwithFramer",
+   "source_url": "https://designcode.io/courses/framer-web-design",
+   "instructor": "Meng To",
+   "skill_path": "skills/framer-web-design/SKILL.md",
+   "lessons": 20,
+   "minutes": 243,
+   "free_lessons": 20,
+   "topics": [
+    "figma",
+    "design-system",
+    "framer",
+    "no-code",
+    "ai",
+    "animation",
+    "motion",
+    "3d"
+   ],
+   "description": "In this free Framer course, you'll learn to create modern, user-friendly interfaces. Start with dark mode and glass designs, then move from Figma to Framer,..."
+  },
+  {
+   "slug": "swiftui-ios17",
+   "title": "BuildSwiftUIAppsforiOS17",
+   "source_url": "https://designcode.io/courses/swiftui-ios17",
+   "instructor": "Meng To",
+   "skill_path": "skills/swiftui-ios17/SKILL.md",
+   "lessons": 16,
+   "minutes": 228,
+   "free_lessons": 1,
+   "topics": [
+    "swiftui",
+    "ios",
+    "swift",
+    "animation",
+    "motion"
+   ],
+   "description": "In this course, we\u2019ll be exploring the fresh and exciting features of SwiftUI 5! As we craft a variety of iOS apps from the ground up, we'll delve deep into..."
+  },
+  {
+   "slug": "gpt4",
+   "title": "BuildBeautifulAppswithGPT-4andMidjourney",
+   "source_url": "https://designcode.io/courses/gpt4",
+   "instructor": "Meng To",
+   "skill_path": "skills/gpt4/SKILL.md",
+   "lessons": 15,
+   "minutes": 230,
+   "free_lessons": 1,
+   "topics": [
+    "swiftui",
+    "ios",
+    "swift",
+    "react",
+    "javascript",
+    "gpt",
+    "openai",
+    "ai"
+   ],
+   "description": "Design and develop apps using GPT-4 and Midjourney with prompts for SwiftUI, React, CSS, app concepts, icons, and copywriting"
+  },
+  {
+   "slug": "swiftui-ios16",
+   "title": "BuildSwiftUIappsforiOS16",
+   "source_url": "https://designcode.io/courses/swiftui-ios16",
+   "instructor": "Meng To",
+   "skill_path": "skills/swiftui-ios16/SKILL.md",
+   "lessons": 35,
+   "minutes": 321,
+   "free_lessons": 1,
+   "topics": [
+    "swiftui",
+    "ios",
+    "swift",
+    "animation",
+    "motion",
+    "3d"
+   ],
+   "description": "Create animated and interactive apps using new iOS 16 techniques using SwiftUI 4 and Xcode 14"
+  },
+  {
+   "slug": "framer-3d-site",
+   "title": "Builda3DSiteWithoutCodewithFramer",
+   "source_url": "https://designcode.io/courses/framer-3d-site",
+   "instructor": "Meng To",
+   "skill_path": "skills/framer-3d-site/SKILL.md",
+   "lessons": 10,
+   "minutes": 167,
+   "free_lessons": 10,
+   "topics": [
+    "framer",
+    "no-code",
+    "animation",
+    "motion",
+    "3d"
+   ],
+   "description": "Design and publish a responsive site with 3D animation without writing a single line of code"
+  },
+  {
+   "slug": "spline",
+   "title": "Create3DSitewithSplineandReact",
+   "source_url": "https://designcode.io/courses/spline",
+   "instructor": "Meng To",
+   "skill_path": "skills/spline/SKILL.md",
+   "lessons": 9,
+   "minutes": 66,
+   "free_lessons": 1,
+   "topics": [
+    "react",
+    "javascript",
+    "3d",
+    "spline",
+    "ui-design",
+    "landing-pages",
+    "web-design"
+   ],
+   "description": "Design and code a landing page with an interactive 3D asset using Spline and CodeSandbox"
+  },
+  {
+   "slug": "swiftui-rive",
+   "title": "BuildanAnimatedAppwithRiveandSwiftUI",
+   "source_url": "https://designcode.io/courses/swiftui-rive",
+   "instructor": "Meng To",
+   "skill_path": "skills/swiftui-rive/SKILL.md",
+   "lessons": 15,
+   "minutes": 174,
+   "free_lessons": 15,
+   "topics": [
+    "swiftui",
+    "ios",
+    "swift",
+    "animation",
+    "rive",
+    "motion"
+   ],
+   "description": "Design and code an iOS app with Rive animated assets, icon animations, custom layouts and interactions"
+  },
+  {
+   "slug": "swiftui-ios15-part3",
+   "title": "BuildaSwiftUIappforiOS15Part3",
+   "source_url": "https://designcode.io/courses/swiftui-ios15-part3",
+   "instructor": "Meng To",
+   "skill_path": "skills/swiftui-ios15-part3/SKILL.md",
+   "lessons": 21,
+   "minutes": 204,
+   "free_lessons": 1,
+   "topics": [
+    "swiftui",
+    "ios",
+    "swift",
+    "animation",
+    "motion"
+   ],
+   "description": "Design and code a SwiftUI 3 app with custom layouts, animations and gestures using Xcode 13, SF Symbols 3, Canvas, Concurrency, Searchable and a whole lot more"
+  },
+  {
+   "slug": "swiftui-ios15-part2",
+   "title": "BuildaSwiftUIappforiOS15Part2",
+   "source_url": "https://designcode.io/courses/swiftui-ios15-part2",
+   "instructor": "Meng To",
+   "skill_path": "skills/swiftui-ios15-part2/SKILL.md",
+   "lessons": 19,
+   "minutes": 170,
+   "free_lessons": 0,
+   "topics": [
+    "swiftui",
+    "ios",
+    "swift",
+    "animation",
+    "motion",
+    "3d"
+   ],
+   "description": "Design and code a SwiftUI 3 app with custom layouts, animations and gestures using Xcode 13, SF Symbols 3, Canvas, Concurrency, Searchable and a whole lot more"
+  },
+  {
+   "slug": "swiftui-ios15",
+   "title": "BuildaSwiftUIappforiOS15",
+   "source_url": "https://designcode.io/courses/swiftui-ios15",
+   "instructor": "Meng To",
+   "skill_path": "skills/swiftui-ios15/SKILL.md",
+   "lessons": 21,
+   "minutes": 258,
+   "free_lessons": 1,
+   "topics": [
+    "swiftui",
+    "ios",
+    "swift",
+    "animation",
+    "motion"
+   ],
+   "description": "Design and code a SwiftUI 3 app with custom layouts, animations and gestures using Xcode 13, SF Symbols 3, Canvas, Concurrency, Searchable and a whole lot more"
+  },
+  {
+   "slug": "react-hooks",
+   "title": "BuildawebappwithReactHooks",
+   "source_url": "https://designcode.io/courses/react-hooks",
+   "instructor": "Meng To",
+   "skill_path": "skills/react-hooks/SKILL.md",
+   "lessons": 20,
+   "minutes": 255,
+   "free_lessons": 1,
+   "topics": [
+    "react",
+    "javascript",
+    "animation",
+    "motion",
+    "3d"
+   ],
+   "description": "Learn how we built the new Design+Code site with React Hooks using Gatsby, Netlify, and advanced CSS techniques with Styled Components."
+  },
+  {
+   "slug": "swiftui-ios14",
+   "title": "SwiftUIforiOS14",
+   "source_url": "https://designcode.io/courses/swiftui-ios14",
+   "instructor": "Meng To",
+   "skill_path": "skills/swiftui-ios14/SKILL.md",
+   "lessons": 20,
+   "minutes": 185,
+   "free_lessons": 1,
+   "topics": [
+    "swiftui",
+    "ios",
+    "swift"
+   ],
+   "description": "Build a multi-platform app from scratch using the new techniques in iOS 14. We'll use the Sidebar and Lazy Grids to make the layout adaptive for iOS,..."
+  },
+  {
+   "slug": "ui-design",
+   "title": "UIDesignforDevelopers",
+   "source_url": "https://designcode.io/courses/ui-design",
+   "instructor": "Meng To",
+   "skill_path": "skills/ui-design/SKILL.md",
+   "lessons": 22,
+   "minutes": 255,
+   "free_lessons": 1,
+   "topics": [
+    "ui-design"
+   ],
+   "description": "In this course we'll learn how to use design systems, set up break points, typography, spacing, navigation, size rules for adapting to the iPad, mobile and..."
+  },
+  {
+   "slug": "swiftui3",
+   "title": "BuildanappwithSwiftUIPart3",
+   "source_url": "https://designcode.io/courses/swiftui3",
+   "instructor": "Meng To",
+   "skill_path": "skills/swiftui3/SKILL.md",
+   "lessons": 20,
+   "minutes": 248,
+   "free_lessons": 1,
+   "topics": [
+    "ios",
+    "animation",
+    "lottie",
+    "motion",
+    "3d",
+    "ui-design"
+   ],
+   "description": "This course was written for designers and developers who are passionate about design and about building real apps for iOS, iPadOS, macOS, tvOS and watchOS...."
+  },
+  {
+   "slug": "swiftui2",
+   "title": "BuildanappwithSwiftUIPart2",
+   "source_url": "https://designcode.io/courses/swiftui2",
+   "instructor": "Meng To",
+   "skill_path": "skills/swiftui2/SKILL.md",
+   "lessons": 20,
+   "minutes": 227,
+   "free_lessons": 1,
+   "topics": [
+    "ios",
+    "animation",
+    "motion"
+   ],
+   "description": "This course was written for designers and developers who are passionate about design and about building real apps for iOS, iPadOS, macOS, tvOS and watchOS...."
+  },
+  {
+   "slug": "webflow",
+   "title": "BuildafullsiteinWebflow",
+   "source_url": "https://designcode.io/courses/webflow",
+   "instructor": "Meng To",
+   "skill_path": "skills/webflow/SKILL.md",
+   "lessons": 14,
+   "minutes": 219,
+   "free_lessons": 14,
+   "topics": [
+    "animation",
+    "lottie",
+    "webflow",
+    "no-code",
+    "motion"
+   ],
+   "description": "Webflow is a design tool that can build production-ready experiences without code. You can implement CSS-driven adaptive layouts, build complex interactions..."
+  },
+  {
+   "slug": "protopie",
+   "title": "AdvancedPrototypinginProtoPie",
+   "source_url": "https://designcode.io/courses/protopie",
+   "instructor": "Meng To",
+   "skill_path": "skills/protopie/SKILL.md",
+   "lessons": 14,
+   "minutes": 171,
+   "free_lessons": 14,
+   "topics": [
+    "prototyping",
+    "animation",
+    "motion",
+    "3d"
+   ],
+   "description": "ProtoPie is a cross-platform prototyping tool that creates prototypes nearly as powerful as those made with code, with half of the efforts, and zero code...."
+  },
+  {
+   "slug": "swiftui",
+   "title": "BuildanappwithSwiftUIPart1",
+   "source_url": "https://designcode.io/courses/swiftui",
+   "instructor": "Meng To",
+   "skill_path": "skills/swiftui/SKILL.md",
+   "lessons": 20,
+   "minutes": 245,
+   "free_lessons": 1,
+   "topics": [
+    "swiftui",
+    "ios",
+    "swift",
+    "animation",
+    "motion",
+    "3d"
+   ],
+   "description": "This course was written for designers and developers who are passionate about design and about building real apps for iOS, iPadOS, macOS, tvOS and watchOS...."
+  },
+  {
+   "slug": "react-native-2",
+   "title": "ReactNativeforDesignersPart2",
+   "source_url": "https://designcode.io/courses/react-native-2",
+   "instructor": "Meng To",
+   "skill_path": "skills/react-native-2/SKILL.md",
+   "lessons": 12,
+   "minutes": 221,
+   "free_lessons": 1,
+   "topics": [
+    "ios",
+    "react",
+    "javascript",
+    "animation",
+    "lottie",
+    "motion"
+   ],
+   "description": "React Native is a popular Javascript framework that builds on top of React by using native components to create a real mobile app indistinguishable from one..."
+  },
+  {
+   "slug": "react-native",
+   "title": "ReactNativeforDesigners",
+   "source_url": "https://designcode.io/courses/react-native",
+   "instructor": "Meng To",
+   "skill_path": "skills/react-native/SKILL.md",
+   "lessons": 12,
+   "minutes": 322,
+   "free_lessons": 1,
+   "topics": [
+    "react",
+    "javascript"
+   ],
+   "description": "React Native is a popular Javascript framework that builds on top of React by using native components to create a real mobile app indistinguishable from one..."
+  },
+  {
+   "slug": "figma",
+   "title": "DesignSysteminFigma",
+   "source_url": "https://designcode.io/courses/figma",
+   "instructor": "Meng To",
+   "skill_path": "skills/figma/SKILL.md",
+   "lessons": 10,
+   "minutes": 177,
+   "free_lessons": 10,
+   "topics": [
+    "figma",
+    "design-system"
+   ],
+   "description": "Learn how to use and design a collaborative and powerful design system in Figma. Design Systems provide a shared library of reusable components and..."
+  },
+  {
+   "slug": "react",
+   "title": "ReactforDesigners",
+   "source_url": "https://designcode.io/courses/react",
+   "instructor": "Meng To",
+   "skill_path": "skills/react/SKILL.md",
+   "lessons": 12,
+   "minutes": 210,
+   "free_lessons": 1,
+   "topics": [
+    "react",
+    "javascript",
+    "animation",
+    "motion"
+   ],
+   "description": "Learn how to build a modern site using React and the most efficient libraries to get your site/product online. Get familiar with Grid CSS, animations,..."
+  },
+  {
+   "slug": "swift4-advanced",
+   "title": "SwiftAdvanced",
+   "source_url": "https://designcode.io/courses/swift4-advanced",
+   "instructor": "Meng To",
+   "skill_path": "skills/swift4-advanced/SKILL.md",
+   "lessons": 22,
+   "minutes": 603,
+   "free_lessons": 1,
+   "topics": [
+    "swift",
+    "ios"
+   ],
+   "description": "Learn Swift a robust and intuitive programming language created by Apple for building apps for iOS, Mac, Apple TV and Apple Watch"
+  },
+  {
+   "slug": "swift4",
+   "title": "LearnSwift",
+   "source_url": "https://designcode.io/courses/swift4",
+   "instructor": "Meng To",
+   "skill_path": "skills/swift4/SKILL.md",
+   "lessons": 19,
+   "minutes": 286,
+   "free_lessons": 1,
+   "topics": [
+    "swift",
+    "ios",
+    "animation",
+    "motion",
+    "3d"
+   ],
+   "description": "Learn Swift a robust and intuitive programming language created by Apple for building apps for iOS, Mac, Apple TV and Apple Watch"
+  },
+  {
+   "slug": "sketch",
+   "title": "LearnSketch",
+   "source_url": "https://designcode.io/courses/sketch",
+   "instructor": "Meng To",
+   "skill_path": "skills/sketch/SKILL.md",
+   "lessons": 21,
+   "minutes": 349,
+   "free_lessons": 21,
+   "topics": [
+    "ios",
+    "framer",
+    "no-code",
+    "sketch"
+   ],
+   "description": "Learn Sketch a design tool entirely vector-based and focused on user interface design"
+  },
+  {
+   "slug": "ios11-design",
+   "title": "LearniOS11Design",
+   "source_url": "https://designcode.io/courses/ios11-design",
+   "instructor": "Meng To",
+   "skill_path": "skills/ios11-design/SKILL.md",
+   "lessons": 11,
+   "minutes": 123,
+   "free_lessons": 1,
+   "topics": [
+    "ios",
+    "ui-design"
+   ],
+   "description": "Learn colors, typography and layout for iOS 8"
+  }
+ ]
+}

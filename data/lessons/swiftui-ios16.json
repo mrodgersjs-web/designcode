@@ -1,0 +1,249 @@
+{
+ "swiftui-ios16": [
+  {
+   "n": 1,
+   "lesson_slug": "swiftui-ios16-features",
+   "title": "Build SwiftUI apps for iOS 16",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-features",
+   "text": "Free LessonBuild SwiftUI apps for iOS 16Create animated and interactive apps using new iOS 16 techniques using SwiftUI 4 and Xcode 1616 minSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate20000 commentsLoading...Loading discussion...HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+  },
+  {
+   "n": 2,
+   "lesson_slug": "swiftui-ios16-xcode14",
+   "title": "Xcode 14 Visual Editor",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-xcode14",
+   "text": "\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u2827\u2807\u280f\u280b\u2819\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807"
+  },
+  {
+   "n": 3,
+   "lesson_slug": "swiftui-ios16-sf-symbols4",
+   "title": "Basic Layout and SF Symbols 4",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-sf-symbols4",
+   "text": "Course moduleBasic Layout and SF Symbols 4Build a basic layout in code using SwiftUI styles and SF Symbols 4In this section, we\u2019ll start coding in SwiftUI and build a user interface from the Figma design and animate the variable color of an icon from SF Symbols 4."
+  },
+  {
+   "n": 4,
+   "lesson_slug": "swiftui-ios16-width-styles-gradients",
+   "title": "SF Width Styles and Gradients",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-width-styles-gradients",
+   "text": "Course moduleSF Width Styles and GradientsImplement SF Font Expanded, Condensed, Compressed and apply beautiful gradients to your UIIn this section, we\u2019ll learn how to apply vibrancy colors inside a Material sheet, code the new SF Pro font width styles and create beautiful gradients for your backgrounds and borders."
+  },
+  {
+   "n": 5,
+   "lesson_slug": "swiftui-ios16-variable-color-animation",
+   "title": "Variable Color and Animation",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-variable-color-animation",
+   "text": "Course moduleVariable Color and AnimationCreating a simple animated SF symbol with variable colorIn this tutorial, we\u2019ll create a simple animation of an SF Symbol 4 with variable color using states and a timer. Also, we\u2019ll learn how to create a dismiss animation using a variety of effects."
+  },
+  {
+   "n": 6,
+   "lesson_slug": "swiftui-ios16-navigation-stack",
+   "title": "Navigation Stack",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-navigation-stack",
+   "text": "Course moduleNavigation StackCreate a menu using the navigation stack and customize the list style and labelsThe Navigation Stack allows you to wrap your UI inside a navigation container that lets you use essential features like the native navigation bar and links that transition to new views using the push transition. The new Navigation Stack replaces the deprecated Navigation View. It works almost the same way, except it can now programmatically pass values for the destination."
+  },
+  {
+   "n": 7,
+   "lesson_slug": "swiftui-ios16-navigation-destination-data",
+   "title": "Navigation Destination and Data",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-navigation-destination-data",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 8,
+   "lesson_slug": "swiftui-ios16-half-sheet-binding",
+   "title": "Half Sheet and Binding",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-half-sheet-binding",
+   "text": "Course moduleHalf Sheet and BindingPresent a bottom sheet UI natively and control the sizes and drag zonesThe bottom sheet UI that is used on popular apps like Apple Maps and Google Maps can now be implemented natively in SwiftUI using a few lines of code. While on the surface level, this interaction seems easy to implement, in reality it\u2019s actually not trivial because of the drag zones and velocity. Thankfully, you get access to all that power by using the sheet modifier and presentationDetents."
+  },
+  {
+   "n": 9,
+   "lesson_slug": "swiftui-ios16-long-press-appstorage",
+   "title": "Long Press and AppStorage",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-long-press-appstorage",
+   "text": "Course moduleLong Press and AppStorageUsing the long press gesture to open a menu and switch between screensThe long press gesture in SwiftUI is a way to detect when the user holds their finger down on an element for a certain amount of time. This gesture can be used to trigger actions or events within your app, such as displaying a context menu or activating a particular feature."
+  },
+  {
+   "n": 10,
+   "lesson_slug": "swiftui-ios16-charts",
+   "title": "Charts",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-charts",
+   "text": "Course moduleChartsSwiftUI provide easy and straightforward ways to create and customize different types of charts in your app, including Bar and Line chartsWith SwiftUI Charts , you can create rich visuals for your data without relying on a third-party library. Moreover, it looks great on other platforms, such as watchOS and macOS. It's rarely worthwhile to create a custom system due to its complexity. Creating charts in SwiftUI 4 is a simple and straightforward process, thanks to the built-in Chart view available in the SwiftUI framework. In this tutorial, we'll explore how to use the Chart view to create different types of charts in your SwiftUI app."
+  },
+  {
+   "n": 11,
+   "lesson_slug": "swiftui-ios16-grid-layout",
+   "title": "Grid Layout",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-grid-layout",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 12,
+   "lesson_slug": "swiftui-ios16-svg",
+   "title": "SVG to SwiftUI",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-svg",
+   "text": "Course moduleSVG to SwiftUIHow to use SVG code from Figma shapes to create custom Hexagon Shapes and customize their background and stroke gradients in SwiftUI.For custom vector shapes designed in Figma, you can gain more control by using SVG code. An SVG asset is treated as an image, whereas a Shape allows you to edit and animate the vector's properties. It is important to convert the SVG code to SwiftUI."
+  },
+  {
+   "n": 13,
+   "lesson_slug": "swiftui-ios16-view-that-fits",
+   "title": "View That Fits",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-view-that-fits",
+   "text": "Course moduleView That FitsViewThatFits in iOS 16 allows developers to create adaptable layouts with simple conditionsSwiftUI 4 brings a new feature called ViewThatFits which makes it easier to create layouts that can fit different screen sizes. ViewThatFits works by selecting the first view that fits the screen. If the first view doesn\u2019t fit, then it will try the second view, then the third, and so on. This means you can create complex layouts without having to manually adjust for different screens."
+  },
+  {
+   "n": 14,
+   "lesson_slug": "swiftui-ios16-custom-layout",
+   "title": "Custom Layout",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-custom-layout",
+   "text": "Course moduleCustom LayoutCreate complex layouts by placing subviews and transforming valuesYou can create highly customized layouts using the Layout protocol which allows you to get views information and insert new subviews."
+  },
+  {
+   "n": 15,
+   "lesson_slug": "swiftui-ios16-radial-layout",
+   "title": "Radial Layout",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-radial-layout",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 16,
+   "lesson_slug": "swiftui-ios16-anylayout-transition",
+   "title": "AnyLayout Transition",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-anylayout-transition",
+   "text": "Course moduleAnyLayout TransitionCreate a seamless transition between custom layouts using AnyLayout and animation statesThanks to the new Custom Layout, you can switch and animate between different layouts while keeping the same structure and content."
+  },
+  {
+   "n": 17,
+   "lesson_slug": "swiftui-ios16-inner-shadows",
+   "title": "Inner Shadows",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-inner-shadows",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 18,
+   "lesson_slug": "swiftui-ios16-onappear-animation",
+   "title": "OnAppear Animation",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-onappear-animation",
+   "text": "\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2826\u2827\u2807\u280f\u280b\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827"
+  },
+  {
+   "n": 19,
+   "lesson_slug": "swiftui-ios16-holo-effect",
+   "title": "3D Card with Holo Effect",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-holo-effect",
+   "text": "Course module3D Card with Holo EffectCreate a 3D card with a holographic effect using reflections and parallax in SwiftUIIn this tutorial, we'll build a 3D card with a holographic effect using reflections and parallax in SwiftUI. We'll learn how to import elements from Figma, layer them in SwiftUI, and add outline reflections that move based on gestures."
+  },
+  {
+   "n": 20,
+   "lesson_slug": "swiftui-ios16-reflections-and-blending",
+   "title": "Reflections and Blending",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-reflections-and-blending",
+   "text": "\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2826\u2827\u2807\u280f\u280b\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827"
+  },
+  {
+   "n": 21,
+   "lesson_slug": "swiftui-ios16-drag-gesture",
+   "title": "Drag Gesture on X and Y",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-drag-gesture",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 22,
+   "lesson_slug": "swiftui-ios16-holographic-effect",
+   "title": "Holographic Effect",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-holographic-effect",
+   "text": "Course moduleHolographic EffectHow to create a 3D parallax effect, interactive holographic effect, and reflection movements with gesture controlThis tutorial outlines how to create a 3D parallax effect by placing elements at different speeds and applying an interactive holographic effect with gesture control. Reflections of the gradient and strokeBorder are also moved based on the gesture translation."
+  },
+  {
+   "n": 23,
+   "lesson_slug": "swiftui-ios16-liquid-action-button",
+   "title": "Liquid Action Button",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-liquid-action-button",
+   "text": "Course moduleLiquid Action ButtonHow to create an interactive action button using SwiftUI's Canvas to add morph animations, materials, and shadowsIn this section, we\u2019re going to learn how to create a really cool action button that uses canvas to create a morph animation that you can see in Apple\u2019s dynamic Island. We\u2019re going to use canvas to draw a shape and use that as a mask to apply effects, such as material and drop shadows."
+  },
+  {
+   "n": 24,
+   "lesson_slug": "swiftui-ios16-canvas-filters",
+   "title": "Canvas Filters",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-canvas-filters",
+   "text": "Course moduleCanvas FiltersHow to use Canvas symbols, filters and animation to create a liquid action buttonIn this section, we\u2019re going to learn how to create multiple canvas symbols, and loop them. We will be exploring various techniques, such as copy and paste, to create multiple symbols at once, which can be used to create a stunning and unique animation. We will also discover how to animate the symbols and apply filters to create a liquid effect."
+  },
+  {
+   "n": 25,
+   "lesson_slug": "swiftui-ios16-blur-animation",
+   "title": "Blur Animation",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-blur-animation",
+   "text": "\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u2827\u2807\u280f\u280b\u2819\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807"
+  },
+  {
+   "n": 26,
+   "lesson_slug": "swiftui-ios16-motion-manager",
+   "title": "Motion Manager",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-motion-manager",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 27,
+   "lesson_slug": "swiftui-ios16-compass-app",
+   "title": "Compass App",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-compass-app",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 28,
+   "lesson_slug": "swiftui-ios16-circular-text-path",
+   "title": "Circular Text on Path",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-circular-text-path",
+   "text": "Course moduleCircular Text on PathTurn text into an array and create a circular path with the help of GeometryReader, PreferenceKey and Rotation Effects.This tutorial explains how to create a circular text component using a VStack and ZStack to spread the text vertically and rotate each letter by its index value, respectively. Additionally, the component can be customized by declaring the diameter and text width values."
+  },
+  {
+   "n": 29,
+   "lesson_slug": "swiftui-ios16-flashlight-gesture",
+   "title": "Flashlight Gesture",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-flashlight-gesture",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 30,
+   "lesson_slug": "swiftui-ios16-flashlight-masking",
+   "title": "Flashlight Masking",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-flashlight-masking",
+   "text": "Course moduleFlashlight MaskingUse masking and drag gesture in SwiftUI to show or hide elements of the user interface, including circles, waypoints and flashlight effectsMasking is a powerful technique in SwiftUI that allows you to easily clip shapes or large groups of elements. In this lesson, we will learn how to combine masking and the drag gesture to show or hide elements of the user interface."
+  },
+  {
+   "n": 31,
+   "lesson_slug": "swiftui-ios16-core-location",
+   "title": "Core Location",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-core-location",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 32,
+   "lesson_slug": "swiftui-ios16-custom-sheet",
+   "title": "Custom Sheet",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-custom-sheet",
+   "text": "Course moduleCustom SheetCreate a custom sheet in SwiftUI with Markdown and add a tap gesture using 3D transformsLearn how to create a custom sheet in SwiftUI. It includes examples for managing text with Markdown, applying a dark theme, adding a tap gesture, and using 3D transforms and scaling for perspective transitions."
+  },
+  {
+   "n": 33,
+   "lesson_slug": "swiftui-ios16-radial-button-animation",
+   "title": "Radial Button Animation",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-radial-button-animation",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 34,
+   "lesson_slug": "swiftui-ios16-long-press-button-animation",
+   "title": "Long Press Button Animation",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-long-press-button-animation",
+   "text": "Course moduleLong Press Button AnimationUtilizing Long Press Gesture and Progressive Animation in SwiftUIIn this tutorial, we will guide you through implementing long press gestures and progressive animations in SwiftUI. Our focus is to improve user interface interactions specifically for button actions. The skills and techniques you learn here can be applied throughout your application to enhance usability. Here's what you'll learn: 1. Long Press Gesture: We'll start by creating a long press gesture, and link it to a button. This gesture is ideal for cancellable actions and can be used to trigger a progressive animation. 2. Animation & Transition: You'll learn how to set up a scale animation for the button using transaction and animation modifiers. This animation will be responsive to the long press gesture, providing a visual cue of interaction to users. 3. Press Animation: We will change the gradient and shadow properties of the button when it is pressed. This technique enables us to create different visual states for the button depending on user interaction. 4. Progress Animation: Next, we will create a progress animation using stroke trimming. This animation, triggered by a long press gesture, provides users with a visual indication of their interaction progress. 5. Conditional Glow Animation: Lastly, we will create a glow animation that appears only when the button is active. This gives the button additional visual prominence when in use."
+  },
+  {
+   "n": 35,
+   "lesson_slug": "swiftui-ios16-tooltip-glow-animation",
+   "title": "Tooltip Glow Animation",
+   "url": "https://designcode.io/courses/swiftui-ios16/swiftui-ios16-tooltip-glow-animation",
+   "text": "Course moduleTooltip Glow AnimationCreate a floating tooltip with glow animations, angular gradients and blend modesIn this tutorial, we'll be exploring various facets of SwiftUI to create custom UI elements. We'll learn how to design reusable components, enhance previews, craft semi-transparent buttons, and apply blend modes. Additionally, we'll look at adding eye-catching stroke designs and implementing exciting animations. Lastly, we'll add a touch of finesse with tooltips. 1. SF Symbol: We'll kick things off by creating a new TooltipView file with an SF Symbol, which will serve as a reusable component. This method will be advantageous when we need to apply multiple effects to the same symbol. 2. Preview Background: Next, we'll work on enhancing our preview by setting a dark theme and a background image. 3. Buttons: We'll then design two semi-transparent buttons with gradient backgrounds. By applying a blending mode, these buttons will adapt nicely to various backgrounds, enhancing the overall aesthetics of your design. 4. Material and Blend Mode: We'll be mixing a material system with a blend mode to increase contrast, especially when in dark mode. 5. Strokes: We will make our button outlines more intriguing using angular gradients and blend modes. These strokes will give your design a unique and distinctive look. 6. Appear Animation: We will apply a looping glow animation that will start rotating as soon as the view appears. This effect can make your app feel more dynamic and responsive to the user. 7. Tooltip: Finally, we'll add a tooltip next to the button within ButtonView to provide users with additional information."
+  }
+ ]
+}

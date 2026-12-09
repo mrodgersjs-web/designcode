@@ -1,0 +1,158 @@
+{
+ "ui-design": [
+  {
+   "n": 1,
+   "lesson_slug": "ui-design-for-developers",
+   "title": "UI Design for Developers",
+   "url": "https://designcode.io/courses/ui-design/ui-design-for-developers",
+   "text": "Free LessonUI Design for DevelopersLearn just enough visual design  to be dangerous as a developer4 minThis Course\nAs a developer, your goal should be to create designs that are as objectively good as possible, using design systems, well-established principles and techniques that translate well to code. You should work on your speed, since you don\u2019t want to steal away from your coding time. My goal is to get you to be satisfied with your designs and to find a system to consistently improve over time by not only explaining the foundations of UI design, but my personal insights on how it's feasible to divide your time between design and code. We'll be using free icons and illustrations from shape.so and mockups from angle.sh.\n\nWhat you'll design\nStarting from the dreaded blank page, we'll work our way through UI patterns, inspiration, colors, typography and practice in the design tool for every step. In this course, you'll design an entire app from scratch, from the landing page to the mobile version and we'll create a design system that will bring everything together.\n\nDesign System\nUltimately, at the end of this course, we'll build a design system that connects designers, coders and stakeholders. This is an effort that has become increasingly popular in teams for the past few years. A design system is a language that bridges design and code, and is a perfect starting point for developers learning more about design and vice versa.\n\nAdapting for iPad and Mobile\nWe'll learn how to set up break points and typography, spacing, navigation and size rules for adapting to the iPad and mobile web versions.\n\nFigma Design Tool\nI believe that practice is key and it's important to get context from the current state of design tools. While the techniques will be performed in Figma, most of the steps can translate to other design tools like Sketch, XD and Framer. Figma has a bunch of really useful resources, plugins and Auto Layout techniques that will make your experience designing extremely efficient. On top of that, you'll have access to all the design files to compare your progress, downloadable from section 2.\n\nWireframe and UI Patterns\nStarting a design from scratch is one of the most daunting things for developers. But just like code, you don't have to think of it like an art canvas. Rather, you can use known patterns to solve user experience problems. I will be sharing my own process for searching for the right inspiration and designing user interfaces in a pragmatic way.\n\nIcons and Illustrations\nOften times, teams have to rely on pre-made icon sets and illustrations to speed up the design process. As developers, this is key for starting on the right foot and build on top of the expertise of designers. It's important to learn how to customize the icons, illustrations and mockups properly to fit your product. We'll be using a free version of Shape.so  -  you won't need to purchase anything and it's all in this course's source files.\n\nApp Mockups\nOne of the sure way to get your audience excited is to show your product in action, or in a context. App screenshots can be useful for landing pages, submitting to the app store, keynote presentations and promotional materials. We'll use a free version of Angle.sh, included in the asset files.\n\nApp Flow and Prototyping\nIn the design tool, you can quickly prototype app flow and interactions in minutes. Before even getting into the code, I'll show you how to you can set things up and to avoid complicating your design file.\nSource filesDownloadsDownload the files that belong to this section and keep them nearby while you follow the lesson.DiscussionRate and discuss this lesson0.00 ratingsSign in to rate2000Please sign in to join the discussion.0 commentsNo comments yet.HomeworkBuild from this lessonCopy the prompt, build on this lesson, and submit your project image and source.Watched 0%0 visual goalsSign in to generate homework.Your assignment, submission, verification, and public project card attach to your profile.Knowledge checkTest this lessonA personalized single-answer test based on this lesson, your progress, and the latest verified course notes.Watched 0%Read 0%DesignCode ScannerD-padControlReadyAI questionsReadySign in to generate a test and keep your attempts in your learning history."
+  },
+  {
+   "n": 2,
+   "lesson_slug": "ui-design-patterns-and-inspiration",
+   "title": "UI Patterns and Inspiration",
+   "url": "https://designcode.io/courses/ui-design/ui-design-patterns-and-inspiration",
+   "text": "Course moduleUI Patterns and InspirationDesign from scratch using known patterns and create wireframesWireframing is an important aspect of designing webpages. A wireframe is like a blueprint of how the application's structure will look like. In this section, we'll create a wireframe and then add elements to it."
+  },
+  {
+   "n": 3,
+   "lesson_slug": "ui-design-colors-and-branding",
+   "title": "Colors and Branding",
+   "url": "https://designcode.io/courses/ui-design/ui-design-colors-and-branding",
+   "text": "Course moduleColors and BrandingCreate your color palette using monochromatic, analogous and complimentary colorsChoosing a color theme for your web application can be daunting. This section starts off with going through some amazing resources that make the task of selecting colors easier. Then, we move on to applying said colors to the wireframes we added previously."
+  },
+  {
+   "n": 4,
+   "lesson_slug": "ui-design-gradients-and-backgrounds",
+   "title": "Gradients and Backgrounds",
+   "url": "https://designcode.io/courses/ui-design/ui-design-gradients-and-backgrounds",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 5,
+   "lesson_slug": "ui-design-stroke-and-blobs",
+   "title": "Stroke and Blobs",
+   "url": "https://designcode.io/courses/ui-design/ui-design-stroke-and-blobs",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 6,
+   "lesson_slug": "ui-design-illustrations-and-mockups",
+   "title": "Illustrations and Mockups",
+   "url": "https://designcode.io/courses/ui-design/ui-design-illustrations-and-mockups",
+   "text": "\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2826\u2827\u2807\u280f\u280b\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827"
+  },
+  {
+   "n": 7,
+   "lesson_slug": "ui-design-typography-and-accessibility",
+   "title": "Typography and Accessibility",
+   "url": "https://designcode.io/courses/ui-design/ui-design-typography-and-accessibility",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 8,
+   "lesson_slug": "ui-design-text-styles-and-buttons",
+   "title": "Text Styles and Buttons",
+   "url": "https://designcode.io/courses/ui-design/ui-design-text-styles-and-buttons",
+   "text": "Course moduleText Styles and ButtonsSet consistent font styles and create buttons with auto layoutFigma gives us the ability to save styles, colors and other components that can be re-used at a later time. This ensures consistency for when multiple designers work on the same design file."
+  },
+  {
+   "n": 9,
+   "lesson_slug": "ui-design-grid-and-spacing",
+   "title": "Grid and Spacing",
+   "url": "https://designcode.io/courses/ui-design/ui-design-grid-and-spacing",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 10,
+   "lesson_slug": "ui-design-navigation-and-components",
+   "title": "Navigation and Components",
+   "url": "https://designcode.io/courses/ui-design/ui-design-navigation-and-components",
+   "text": "\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2807\u280f\u280b\u2819\u2839\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f"
+  },
+  {
+   "n": 11,
+   "lesson_slug": "ui-design-visual-hierarchy-and-depth",
+   "title": "Visual Hierarchy and Depth",
+   "url": "https://designcode.io/courses/ui-design/ui-design-visual-hierarchy-and-depth",
+   "text": "Course moduleVisual Hierarchy and DepthApply colors, shadows and background blur to give priority and increase clarityNow, that we've added a navigation bar at the top, let's also add a menu for smaller screens. Before we do that, we'll add a drop shadow effect to the text as well as the button."
+  },
+  {
+   "n": 12,
+   "lesson_slug": "ui-design-cards-and-content",
+   "title": "Cards and Content",
+   "url": "https://designcode.io/courses/ui-design/ui-design-cards-and-content",
+   "text": "Course moduleCards and ContentDesign the content using a flexible card UIAfter adding navigation bar and the hero section, it's now time to add in more content to the desgin. In this section, we'll add more text content and then, create a card layout that will contain information about a particular course."
+  },
+  {
+   "n": 13,
+   "lesson_slug": "ui-design-flexible-list-layout",
+   "title": "Flexible List Layout",
+   "url": "https://designcode.io/courses/ui-design/ui-design-flexible-list-layout",
+   "text": "Course moduleFlexible List LayoutCreate list rows and columns that are flexible and reusableIn the previous section, we added a card that displays information about a particular course. In this section, we'll add a list layout next to the card. Each of the list items will have title, a subtitle, a timestamp and lastly, a progress bar to track the progress of the user."
+  },
+  {
+   "n": 14,
+   "lesson_slug": "ui-design-icons-and-customizations",
+   "title": "Icons and Customizations",
+   "url": "https://designcode.io/courses/ui-design/ui-design-icons-and-customizations",
+   "text": "Course moduleIcons and CustomizationsCustomize complex icons and font icons like SF SymbolsIn this section, we'll work on adding more text content to the layout. We'll also customize the layers and add a background as well as a separator."
+  },
+  {
+   "n": 15,
+   "lesson_slug": "ui-design-vectors-and-booleans",
+   "title": "Vectors and Booleans",
+   "url": "https://designcode.io/courses/ui-design/ui-design-vectors-and-booleans",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 16,
+   "lesson_slug": "ui-design-design-transformations",
+   "title": "Design Transformations",
+   "url": "https://designcode.io/courses/ui-design/ui-design-design-transformations",
+   "text": "\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u283c\u2834\u2826\u2827\u2807\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834"
+  },
+  {
+   "n": 17,
+   "lesson_slug": "ui-design-forms-and-modals",
+   "title": "Forms and Modals",
+   "url": "https://designcode.io/courses/ui-design/ui-design-forms-and-modals",
+   "text": "\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2834\u2826\u2827\u2807\u280f\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826"
+  },
+  {
+   "n": 18,
+   "lesson_slug": "ui-design-ui-states-and-background-blur",
+   "title": "UI States and Background Blur",
+   "url": "https://designcode.io/courses/ui-design/ui-design-ui-states-and-background-blur",
+   "text": "Course moduleUI States and Background BlurDesign button states and error messagesUI states are very important as these highlight the action a user is performing. While designing it's important to keep in mind to design iterations of buttons or inputs fields that specify how an elements looks like in different states."
+  },
+  {
+   "n": 19,
+   "lesson_slug": "ui-design-success-modal-and-confetti",
+   "title": "Success Modal and Confetti",
+   "url": "https://designcode.io/courses/ui-design/ui-design-success-modal-and-confetti",
+   "text": "Course moduleSuccess Modal and ConfettiDesign a floating modal with a success message and confettiOnce a user is done filling a form such as the sign up form or once they've made a payment, it's good to show them a message either thanking them or showing them how to proceed next. In this section, we'll be adding a success modal that shows up when a user completes the sign up form."
+  },
+  {
+   "n": 20,
+   "lesson_slug": "ui-design-redesign-and-iterations",
+   "title": "Redesign and Iterations",
+   "url": "https://designcode.io/courses/ui-design/ui-design-redesign-and-iterations",
+   "text": "Course moduleRedesign and IterationsRevisiting backgrounds, content and design systemIn this section, we'll work on editing the existing iterations as well as the elements such as the course cards. Furthermore, we'll be creating specific pages like the tutorials page."
+  },
+  {
+   "n": 21,
+   "lesson_slug": "ui-design-organizing-your-layers",
+   "title": "Organizing your Layers",
+   "url": "https://designcode.io/courses/ui-design/ui-design-organizing-your-layers",
+   "text": "Course moduleOrganizing your LayersOrganizing your LayersOrganizing your design file makes it easier for other people who'll be working in the same file. Having components also makes the overall design more consistent."
+  },
+  {
+   "n": 22,
+   "lesson_slug": "ui-design-pages-and-nested-components",
+   "title": "Pages and Nested Components",
+   "url": "https://designcode.io/courses/ui-design/ui-design-pages-and-nested-components",
+   "text": "\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2826\u2827\u2807\u280f\u280b\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827\u2807\u280f\u280b\u2819\u2839\u2838\u283c\u2834\u2826\u2827"
+  }
+ ]
+}
